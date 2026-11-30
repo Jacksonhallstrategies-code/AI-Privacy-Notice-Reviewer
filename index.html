@@ -1,0 +1,1631 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Privacy Notice Reviewer</title>
+<style>
+  :root {
+    --paper: #f3f3ef;
+    --panel: #fbfbf9;
+    --ink: #1c1f22;
+    --ink-soft: #4a4e53;
+    --muted: #90948f;
+    --border: #dcdad2;
+    --accent: #2c4a72;
+    --accent-soft: #e4ebf1;
+    --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+    --sans: "Public Sans", -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", "SF Mono", Menlo, monospace;
+
+    --shadow-sm: 0 1px 2px rgba(30,28,22,0.07);
+    --shadow-md: 0 2px 4px rgba(30,28,22,0.05), 0 10px 22px rgba(30,28,22,0.09);
+    --shadow-lg: 0 4px 10px rgba(30,28,22,0.07), 0 22px 48px rgba(30,28,22,0.14);
+    --shadow-drawer: -4px 0 12px rgba(30,28,22,0.08), -18px 0 44px rgba(30,28,22,0.16);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #17191b;
+      --panel: #1e2124;
+      --ink: #e9e7e1;
+      --ink-soft: #b7b4ac;
+      --muted: #74776f;
+      --border: #33352f;
+      --accent: #85a4c9;
+      --accent-soft: #253038;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.45);
+      --shadow-md: 0 2px 4px rgba(0,0,0,0.4), 0 10px 24px rgba(0,0,0,0.5);
+      --shadow-lg: 0 4px 10px rgba(0,0,0,0.4), 0 24px 52px rgba(0,0,0,0.6);
+      --shadow-drawer: -4px 0 12px rgba(0,0,0,0.4), -18px 0 46px rgba(0,0,0,0.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #17191b;
+    --panel: #1e2124;
+    --ink: #e9e7e1;
+    --ink-soft: #b7b4ac;
+    --muted: #74776f;
+    --border: #33352f;
+    --accent: #85a4c9;
+    --accent-soft: #253038;
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.45);
+    --shadow-md: 0 2px 4px rgba(0,0,0,0.4), 0 10px 24px rgba(0,0,0,0.5);
+    --shadow-lg: 0 4px 10px rgba(0,0,0,0.4), 0 24px 52px rgba(0,0,0,0.6);
+    --shadow-drawer: -4px 0 12px rgba(0,0,0,0.4), -18px 0 46px rgba(0,0,0,0.6);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    padding-inline: 0;
+    padding-block: 0;
+  }
+
+  .page {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 28px 20px 64px;
+  }
+
+  .state-message {
+    font-size: 14px;
+    color: var(--ink-soft);
+    text-align: center;
+    padding: 48px 20px;
+  }
+
+  header.masthead {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 36px;
+    padding: 24px 28px 22px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: var(--shadow-md);
+    z-index: 0;
+  }
+  /* Two paper edges peeking from behind the masthead card, echoed by the
+     disclaimer below - the review is a stack of documents, not one page. */
+  header.masthead::before, header.masthead::after {
+    content: "";
+    position: absolute;
+    right: 26px;
+    width: 88px;
+    height: 16px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+  }
+  header.masthead::before { top: -13px; right: 42px; transform: rotate(-3deg); z-index: -2; opacity: 0.55; }
+  header.masthead::after { top: -7px; right: 26px; transform: rotate(2deg); z-index: -1; opacity: 0.85; }
+  .provider-name {
+    font-family: var(--serif);
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .review-summary {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ink-soft);
+    max-width: 62ch;
+    line-height: 1.5;
+  }
+  .review-summary .doc-link {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--muted);
+  }
+  .review-summary .doc-link:hover { border-bottom-color: var(--accent); color: var(--accent); }
+  .doc-link-hint {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin: 2px 0 0;
+  }
+  .regional-note {
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin: 6px 0 0;
+    line-height: 1.5;
+  }
+  .regional-note a {
+    color: inherit;
+    text-decoration: underline;
+  }
+  .regional-note a:hover { color: var(--accent); }
+
+  /* ---- Provider tabs (which company's notices) ---- */
+  .provider-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+  .provider-tab {
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink-soft);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 9px 16px;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .provider-tab[aria-selected="true"] {
+    color: var(--panel);
+    border-color: var(--accent);
+    background: var(--accent);
+  }
+
+  /* ---- Tier tabs ---- */
+  .tier-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 14px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+  }
+  .tier-tab {
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-soft);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 7px 14px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .tier-tab[aria-selected="true"] {
+    color: var(--ink);
+    border-color: var(--ink-soft);
+    background: var(--panel);
+    font-weight: 600;
+  }
+
+  /* ---- Matrix ---- */
+  .matrix-wrap {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+  table.matrix {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--panel);
+  }
+  .matrix th, .matrix td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    transition: background-color 0.12s ease, box-shadow 0.12s ease;
+  }
+  .matrix th.dim-label, .matrix td.dim-label {
+    border-right: 1px solid var(--border);
+    font-size: 13px;
+    font-weight: 600;
+    width: 190px;
+    color: var(--ink);
+  }
+  .dim-label-wrap { display: flex; align-items: center; gap: 6px; }
+
+  /* ---- Heading help popovers ---- */
+  .dim-help-btn {
+    all: unset;
+    box-sizing: border-box;
+    cursor: pointer;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid var(--muted);
+    color: var(--muted);
+    font-family: var(--serif);
+    font-size: 11px;
+    font-style: italic;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    line-height: 1;
+    transition: color 0.12s ease, border-color 0.12s ease;
+  }
+  .dim-help-btn:hover, .dim-help-btn[aria-expanded="true"] {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  .dim-help-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  #dimHelpPopover {
+    position: fixed;
+    max-width: 260px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: var(--shadow-md);
+    padding: 10px 12px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    z-index: 60;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-4px);
+    transition: opacity 0.12s ease, transform 0.12s ease;
+  }
+  #dimHelpPopover.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+  .col-head {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-soft);
+    background: var(--panel);
+  }
+  /* .matrix th.dim-label otherwise outranks .col-head on the shared
+     "Dimension" header, leaving it out of step with its sibling headers. */
+  .matrix th.dim-label.col-head {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-soft);
+  }
+  .doc-row td, .doc-row th {
+    background: var(--accent-soft);
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    line-height: 1.4;
+  }
+  .doc-row .doc-line { margin-bottom: 4px; }
+  .doc-row .doc-line:last-child { margin-bottom: 0; }
+  .doc-row .doc-repeat { opacity: 0.55; }
+  .matrix tbody tr:last-child td { border-bottom: none; }
+
+  /* Whenever two or more tiers turn out to have byte-identical answers
+     (computed live from the fetched data - never assumed), a quiet,
+     content-independent group cue marks it: same tint whatever the shared
+     answer says, never a verdict colour. Lower specificity than the
+     cell-hover rule below on purpose, so hover always wins. */
+  .matrix thead tr:first-child th.tier-group-repeat,
+  .matrix tbody td.tier-group-repeat {
+    background: color-mix(in srgb, var(--panel) 97%, var(--ink) 3%);
+  }
+  .matrix tbody td.tier-group-start { border-left: 2px solid var(--border); }
+
+  .cell-btn {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    color: var(--ink);
+    cursor: pointer;
+    line-height: 1.4;
+    transition: color 0.12s ease;
+  }
+  .cell-btn:hover, .cell-btn:focus-visible {
+    color: var(--accent);
+    outline: none;
+  }
+  .cell-btn:focus-visible { text-decoration: underline; }
+  .cell-btn .arrow {
+    opacity: 0;
+    margin-left: 4px;
+    font-family: var(--mono);
+  }
+  .cell-btn:hover .arrow, .cell-btn:focus-visible .arrow { opacity: 0.6; }
+  /* Lift the whole cell, not just the text, so hover reads as a surface
+     change rather than a colour verdict. */
+  td:has(.cell-btn:hover), td:has(.cell-btn:focus-visible) {
+    background: var(--accent-soft);
+    box-shadow: inset 0 0 0 1px var(--border);
+  }
+
+  .ans-muted { color: var(--muted); font-style: italic; }
+  .cell-doc-tag {
+    display: block;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--muted);
+    margin-bottom: 3px;
+    line-height: 1.3;
+  }
+  .cell-doc-answer {
+    display: block;
+    margin-bottom: 8px;
+  }
+  .cell-compare-note {
+    display: block;
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: 2px;
+    line-height: 1.3;
+  }
+  .ans-changed::after {
+    content: "•";
+    color: var(--accent);
+    margin-left: 6px;
+    font-size: 10px;
+    vertical-align: super;
+  }
+
+  td[data-tier], th[data-tier] { min-width: 168px; }
+
+  /* Only the tier picked in the tabs above shows, at any width - "All
+     tiers" marks every column active at once (see selectTier). */
+  td[data-tier], th[data-tier] { display: none; }
+  td[data-tier].tier-active, th[data-tier].tier-active { display: table-cell; }
+
+  /* ---- Disclaimer ---- */
+  .disclaimer {
+    position: relative;
+    margin-top: 28px;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--accent-soft);
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    box-shadow: var(--shadow-sm);
+    z-index: 0;
+  }
+  .disclaimer::before {
+    content: "";
+    position: absolute;
+    left: 22px;
+    top: -8px;
+    width: 64px;
+    height: 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    transform: rotate(-2deg);
+    z-index: -1;
+    opacity: 0.7;
+  }
+  .disclaimer strong { color: var(--ink); }
+
+  /* ---- Drawer ---- */
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 20, 18, 0.32);
+    backdrop-filter: blur(1.5px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+    z-index: 40;
+  }
+  .backdrop.open { opacity: 1; pointer-events: auto; }
+
+  .drawer {
+    position: fixed;
+    top: 10px;
+    right: 0;
+    height: calc(100% - 20px);
+    width: min(420px, 92vw);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+    box-shadow: var(--shadow-drawer);
+    transform: translateX(100%);
+    transition: transform 0.2s cubic-bezier(.22, 1, .36, 1);
+    z-index: 41;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
+  }
+  .drawer.open { transform: translateX(0); }
+  @media (max-width: 720px) {
+    .drawer { top: 0; height: 100%; border-radius: 0; border: none; border-left: 1px solid var(--border); }
+  }
+
+  .drawer-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px 22px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-head .titles { display: flex; flex-direction: column; gap: 3px; }
+  .drawer-dim { font-family: var(--serif); font-size: 18px; font-weight: 600; }
+  .drawer-tier { font-family: var(--mono); font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.04em; }
+  .drawer-close {
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    font-size: 15px;
+    color: var(--ink-soft);
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .drawer-close:hover { color: var(--ink); }
+
+  .drawer-body {
+    padding: 20px 22px 24px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  #drawerSingle { display: flex; flex-direction: column; gap: 18px; }
+  .drawer-scope-note {
+    margin: 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  #drawerMulti { display: flex; flex-direction: column; }
+  .drawer-doc-block {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .drawer-doc-block:first-child { padding-top: 0; }
+  .drawer-doc-block:last-of-type { border-bottom: none; }
+  .drawer-doc-title {
+    margin: 0;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .drawer-compare-note {
+    margin: 14px 0 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    font-style: italic;
+    line-height: 1.5;
+  }
+
+  .drawer-headline {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .drawer-answer {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 3px 0;
+    border-bottom: 2px solid var(--accent);
+    width: fit-content;
+  }
+
+  .drawer-detail {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  blockquote.drawer-quote {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--ink);
+    padding-left: 14px;
+    border-left: 3px solid var(--accent);
+    white-space: pre-line;
+  }
+  .drawer-noquote {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    font-style: italic;
+  }
+
+  dl.drawer-meta {
+    margin: 0;
+    display: grid;
+    grid-template-columns: 84px 1fr;
+    row-gap: 10px;
+    column-gap: 10px;
+    font-size: 12.5px;
+  }
+  dl.drawer-meta dt {
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 10.5px;
+    padding-top: 2px;
+  }
+  dl.drawer-meta dd {
+    margin: 0;
+    font-family: var(--mono);
+    color: var(--ink-soft);
+    line-height: 1.5;
+    word-break: break-word;
+  }
+  dl.drawer-meta a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+
+  .drawer-changenote {
+    font-size: 12.5px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-radius: 3px;
+    padding: 10px 12px;
+    line-height: 1.5;
+  }
+
+  .drawer-flag {
+    all: unset;
+    margin-top: auto;
+    font-family: var(--sans);
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    border-bottom: 1px solid var(--border);
+    width: fit-content;
+    padding-bottom: 1px;
+    cursor: pointer;
+  }
+  .drawer-flag:hover { color: var(--ink); border-color: var(--ink-soft); }
+  .drawer-flag:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* ---- Flag-an-error modal ---- */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 20, 18, 0.4);
+    backdrop-filter: blur(1.5px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease;
+    z-index: 70;
+  }
+  .modal-backdrop.open { opacity: 1; pointer-events: auto; }
+
+  .modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -46%);
+    width: min(380px, 92vw);
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow-lg);
+    padding: 22px 24px;
+    z-index: 71;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease, transform 0.15s ease;
+  }
+  .modal.open { opacity: 1; pointer-events: auto; transform: translate(-50%, -50%); }
+
+  .modal-title { font-family: var(--serif); font-size: 17px; font-weight: 600; margin: 0 0 8px; }
+  .modal-body-text { font-size: 13px; color: var(--ink-soft); line-height: 1.5; margin: 0 0 14px; }
+  .modal-context {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--muted);
+    background: var(--accent-soft);
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin: 0 0 14px;
+    line-height: 1.5;
+  }
+  .modal-label {
+    display: block;
+    font-size: 11.5px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 6px;
+  }
+  .modal-textarea {
+    width: 100%;
+    min-height: 84px;
+    resize: vertical;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px 10px;
+    margin-bottom: 16px;
+  }
+  .modal-textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .modal-actions { display: flex; justify-content: flex-end; gap: 10px; }
+  .modal-btn {
+    font-family: var(--sans);
+    font-size: 13px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--ink-soft);
+  }
+  .modal-btn:hover { color: var(--ink); border-color: var(--ink-soft); }
+  .modal-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .modal-btn-primary { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+  .modal-btn-primary:hover { color: var(--panel); opacity: 0.9; }
+  .modal-confirm { text-align: center; }
+  .modal-confirm .modal-body-text { margin-bottom: 18px; }
+  .modal-confirm .modal-actions { justify-content: center; }
+
+  @media (max-width: 720px) {
+    .matrix th.dim-label, .matrix td.dim-label { width: auto; }
+    .page { padding: 20px 14px 48px; }
+    .provider-name { font-size: 25px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .drawer, .backdrop, #dimHelpPopover, .modal, .modal-backdrop,
+    .cell-btn, .matrix th, .matrix td, .dim-help-btn, .tier-tab {
+      transition: none;
+    }
+  }
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+</head>
+<body>
+<div class="page">
+  <div class="provider-tabs" id="providerTabs" role="tablist"></div>
+
+  <p id="loadingState" class="state-message">Loading the latest review&hellip;</p>
+  <p id="errorState" class="state-message" hidden>Couldn't load the latest review &mdash; try again shortly.</p>
+
+  <div id="reviewContent" hidden>
+    <header class="masthead">
+      <div class="provider-name" id="providerName"></div>
+      <p class="review-summary">
+        <span id="docLinksList"></span>
+        reviewed across <span id="tierCount"></span> tiers. Reviewed <span id="reviewedDate"></span>.
+      </p>
+      <p class="doc-link-hint">Document names link to the copy we saved at review time.</p>
+      <p class="regional-note" id="regionalNote" hidden></p>
+    </header>
+
+    <div class="tier-tabs" id="tierTabs" role="tablist"></div>
+
+    <div class="matrix-wrap">
+      <table class="matrix" id="matrixTable">
+        <thead>
+          <tr>
+            <th class="dim-label col-head">Dimension</th>
+          </tr>
+          <tr class="doc-row">
+            <td class="dim-label">Governing document</td>
+          </tr>
+        </thead>
+        <tbody id="matrixBody"></tbody>
+      </table>
+    </div>
+
+    <div class="disclaimer" id="disclaimer"></div>
+  </div>
+</div>
+
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-hidden="true" aria-label="Answer detail">
+  <div class="drawer-head">
+    <div class="titles">
+      <div class="drawer-dim" id="drawerDim"></div>
+      <div class="drawer-tier" id="drawerTier"></div>
+    </div>
+    <button class="drawer-close" id="drawerClose" aria-label="Close">&times;</button>
+  </div>
+  <div class="drawer-body">
+    <div id="drawerSingle">
+      <div class="drawer-headline">
+        <div class="drawer-answer" id="drawerAnswer"></div>
+        <p class="drawer-detail" id="drawerDetail" hidden></p>
+      </div>
+      <div id="drawerQuoteWrap"></div>
+      <dl class="drawer-meta" id="drawerMeta"></dl>
+      <p class="drawer-scope-note" id="drawerScopeNote" hidden></p>
+    </div>
+    <div id="drawerMulti" hidden></div>
+    <div class="drawer-changenote" id="drawerChangeNote" hidden></div>
+    <button type="button" class="drawer-flag" id="drawerFlag">Flag an error in this answer &rarr;</button>
+  </div>
+</aside>
+
+<div id="dimHelpPopover" role="note"></div>
+
+<div class="modal-backdrop" id="flagBackdrop"></div>
+<div class="modal" id="flagModal" role="dialog" aria-modal="true" aria-labelledby="flagModalTitle" aria-hidden="true">
+  <div id="flagModalForm">
+    <h2 class="modal-title" id="flagModalTitle">Flag an error</h2>
+    <p class="modal-body-text">This opens an email to <strong>contact@jacksonhallstrategies.com</strong> that already names the answer you are flagging. Add what looks wrong and send it. Nothing is stored on this page.</p>
+    <div class="modal-context" id="flagModalContext"></div>
+    <label class="modal-label" for="flagModalTextarea">What looks wrong? (optional)</label>
+    <textarea class="modal-textarea" id="flagModalTextarea" placeholder="Describe the issue..."></textarea>
+    <div class="modal-actions">
+      <button type="button" class="modal-btn" id="flagModalCancel">Cancel</button>
+      <button type="button" class="modal-btn modal-btn-primary" id="flagModalSubmit">Open email</button>
+    </div>
+  </div>
+  <div id="flagModalConfirm" class="modal-confirm" hidden>
+    <p class="modal-body-text">Your email app should have opened with your note. Send it to contact@jacksonhallstrategies.com to complete your report. If nothing opened, write to that address and mention the dimension and tier.</p>
+    <div class="modal-actions">
+      <button type="button" class="modal-btn modal-btn-primary" id="flagModalClose">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Presentation-only config: display labels and plain-English heading
+  // explanations, per provider. Everything else (answers, quotes, governing
+  // documents, retrieval dates) comes from providers/<key>.json, fetched
+  // below - never hardcoded, so the page always reflects the latest
+  // verified run. TIER_META/TIER_ORDER point at the active provider's
+  // entry and are reassigned by loadProvider() on every switch.
+  var PROVIDERS = {
+    anthropic: {
+      label: "Anthropic",
+      jsonPath: "providers/anthropic.json",
+      tierMeta: {
+        consumer_free: { label: "Consumer (Free)", short: "Free" },
+        consumer_paid: { label: "Consumer (Paid)", short: "Paid" },
+        business_team: { label: "Business / Team", short: "Team" },
+        api: { label: "API", short: "API" },
+        enterprise: { label: "Enterprise", short: "Enterprise" }
+      },
+      tierOrder: ["consumer_free", "consumer_paid", "business_team", "api", "enterprise"]
+    },
+    openai: {
+      label: "OpenAI (ChatGPT)",
+      jsonPath: "providers/openai.json",
+      tierMeta: {
+        chatgpt_free: { label: "ChatGPT (Free)", short: "Free" },
+        chatgpt_plus: { label: "ChatGPT (Plus)", short: "Plus" },
+        chatgpt_pro: { label: "ChatGPT (Pro)", short: "Pro" },
+        chatgpt_business: { label: "ChatGPT Business", short: "Business" },
+        chatgpt_enterprise: { label: "ChatGPT Enterprise, Edu and Healthcare", short: "Enterprise" },
+        api: { label: "API Platform", short: "API" }
+      },
+      tierOrder: ["chatgpt_free", "chatgpt_plus", "chatgpt_pro", "chatgpt_business", "chatgpt_enterprise", "api"],
+      // OpenAI's Terms of Use and Privacy Policy are both US-specific
+      // documents with a separate EEA/UK/Switzerland version - the review
+      // (and providers/openai.json, once generated) only covers the US
+      // versions. Confirmed with the user: disclose this rather than build
+      // dual-region coverage.
+      regionalNote: {
+        intro: "This review covers OpenAI's US Terms of Use and US Privacy Policy. If you're in the European Economic Area, UK, or Switzerland, separate versions apply:",
+        links: [
+          { label: "Europe Terms of Use", url: "https://openai.com/policies/eu-terms-of-use/" },
+          { label: "Europe privacy policy", url: "https://openai.com/policies/eu-privacy-policy/" }
+        ],
+        outro: "."
+      }
+    },
+    gemini: {
+      label: "Google (Gemini)",
+      jsonPath: "providers/gemini.json",
+      tierMeta: {
+        gemini_free: { label: "Gemini (Free)", short: "Free" },
+        gemini_advanced: { label: "Gemini (paid Google AI plan)", short: "Paid plan" },
+        workspace: { label: "Gemini for Workspace", short: "Workspace" },
+        gemini_api_free: { label: "Gemini API (Free)", short: "API Free" },
+        gemini_api_paid: { label: "Gemini API (Paid)", short: "API Paid" },
+        enterprise: { label: "Gemini Enterprise Agent Platform", short: "Enterprise" }
+      },
+      tierOrder: ["gemini_free", "gemini_advanced", "workspace", "gemini_api_free", "gemini_api_paid", "enterprise"],
+      // The page at the Workspace terms address now shows the combined Google Cloud
+      // Terms of Service, which say the Workspace terms take effect at each
+      // customer's next renewal; earlier Workspace terms are archived. Disclosed,
+      // not assumed. See providers/gemini.yaml.
+      regionalNote: {
+        intro: "For Gemini for Workspace, this review reads Google's current Cloud Terms of Service, which now include the Workspace terms and take effect at each customer's next renewal. Customers who have not renewed may still be under the earlier Workspace Terms of Service:",
+        links: [
+          { label: "Google Cloud Terms of Service", url: "https://workspace.google.com/terms/premier_terms/" }
+        ],
+        outro: "."
+      }
+      // No separate EEA/UK/Switzerland
+      // version of Gemini's governing documents was found - Google uses one
+      // global Privacy Policy and Gemini Apps Privacy Notice with a
+      // controller-identity footnote (Google Ireland Limited in the
+      // EEA/Switzerland, Google LLC elsewhere), not a separate document.
+    },
+    copilot: {
+      label: "Microsoft Copilot",
+      jsonPath: "providers/copilot.json",
+      tierMeta: {
+        copilot_free: { label: "Microsoft Copilot (Free)", short: "Free" },
+        copilot_personal: { label: "Copilot in Microsoft 365 (Personal, Family, Premium)", short: "Personal" },
+        copilot_enterprise: { label: "Microsoft Copilot (Microsoft 365, work or school)", short: "Enterprise" }
+      },
+      tierOrder: ["copilot_free", "copilot_personal", "copilot_enterprise"],
+      // Disclosed, not assumed: see providers/copilot.yaml "unreviewed_documents".
+      regionalNote: {
+        intro: "Not reviewed for Copilot in Microsoft 365 (Personal, Family, Premium): the Microsoft 365 consumer use terms, which the Microsoft Services Agreement says also govern use of those apps. Microsoft blocks automated access to them, so they are linked here, not read:",
+        links: [
+          { label: "Microsoft 365 use terms", url: "https://www.microsoft.com/en-us/useterms" }
+        ],
+        outro: "."
+      }
+      // No separate regional version of Microsoft's governing documents was
+      // found during research. Naming note: "Copilot"
+      // here means Microsoft 365 Copilot / Microsoft Copilot specifically -
+      // not GitHub Copilot - and Microsoft itself recently renamed
+      // "Microsoft 365 Copilot" to just "Microsoft Copilot," the same brand
+      // name already used for the free consumer product - tier labels above
+      // disambiguate explicitly since Microsoft's own branding no longer does.
+    }
+  };
+  var TIER_META, TIER_ORDER;
+
+  var DIMENSIONS = [
+    { key: "training_inputs", label: "Training on inputs",
+      help: "Whether the notice permits using what you type, upload or otherwise submit to train or improve the company's models." },
+    { key: "training_outputs", label: "Training on outputs",
+      help: "Whether the notice permits using the model's responses to you to train or improve future models." },
+    { key: "human_review", label: "Human review",
+      help: "Whether the notice permits a human employee or contractor to read your content, and for what stated purpose (for example safety, abuse or quality)." },
+    { key: "retention_period", label: "Retention period",
+      help: "The time for which the company will generally keep your data. Look out for exceptions to this when reviewing terms, for example where data may be kept longer for certain purposes." },
+    { key: "third_party_sharing", label: "Third-party sharing",
+      help: "Whether the notice permits sharing your content with other companies, such as sub-processors or affiliates, and how that sharing is handled." },
+    { key: "output_ownership", label: "Output ownership",
+      help: "Who owns the content the model generates for you, and what rights, if any, the company keeps to use it beyond providing the service." },
+    { key: "user_controls", label: "User controls",
+      help: "The choices and controls the company gives you over how your data is collected, used, shared, or otherwise handled." }
+  ];
+
+  function fmtDate(iso) {
+    // A bare date (2026-10-16) is a calendar day, not a moment: parse it as local time so it never shows a day early.
+    var d = /^\d{4}-\d{2}-\d{2}$/.test(iso) ? new Date(iso + "T00:00:00") : new Date(iso);
+    return d.toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric" });
+  }
+
+  // ---- Provider tabs (built once - the provider list itself never changes) ----
+  var providerTabWrap = document.getElementById("providerTabs");
+  Object.keys(PROVIDERS).forEach(function (key) {
+    var b = document.createElement("button");
+    b.className = "provider-tab";
+    b.setAttribute("role", "tab");
+    b.setAttribute("data-provider", key);
+    b.setAttribute("aria-selected", "false");
+    b.textContent = PROVIDERS[key].label;
+    b.addEventListener("click", function () { loadProvider(key); });
+    providerTabWrap.appendChild(b);
+  });
+
+  // ---- Load real data for a provider, then render ----
+  function loadProvider(providerKey) {
+    var provider = PROVIDERS[providerKey];
+    TIER_META = provider.tierMeta;
+    TIER_ORDER = provider.tierOrder;
+
+    document.querySelectorAll(".provider-tab").forEach(function (b) {
+      b.setAttribute("aria-selected", b.getAttribute("data-provider") === providerKey ? "true" : "false");
+    });
+    document.title = provider.label + " Notice Review";
+    document.getElementById("providerName").textContent = provider.label;
+    document.getElementById("tierCount").textContent = TIER_ORDER.length;
+
+    var regionalNote = document.getElementById("regionalNote");
+    regionalNote.innerHTML = "";
+    if (provider.regionalNote) {
+      regionalNote.hidden = false;
+      regionalNote.appendChild(document.createTextNode(provider.regionalNote.intro + " "));
+      provider.regionalNote.links.forEach(function (link, i) {
+        if (i > 0) regionalNote.appendChild(document.createTextNode(i === provider.regionalNote.links.length - 1 ? " and " : ", "));
+        var a = document.createElement("a");
+        a.href = link.url;
+        a.target = "_blank";
+        a.rel = "noopener";
+        a.textContent = link.label;
+        regionalNote.appendChild(a);
+      });
+      regionalNote.appendChild(document.createTextNode(provider.regionalNote.outro));
+    } else {
+      regionalNote.hidden = true;
+    }
+
+    var disclaimer = document.getElementById("disclaimer");
+    disclaimer.innerHTML = "";
+    var strong = document.createElement("strong");
+    strong.textContent = "This review is generated from " + provider.label + "'s published notices";
+    disclaimer.appendChild(strong);
+    disclaimer.appendChild(document.createTextNode(", retrieved on "));
+    var retrievedSpan = document.createElement("span");
+    retrievedSpan.className = "retrieved-inline";
+    disclaimer.appendChild(retrievedSpan);
+    disclaimer.appendChild(document.createTextNode(". It reports what those documents permit. It is general information, not legal advice, and not a statement about what the company does in practice. Notices change — check the retrieval date. Questions or corrections: "));
+    var contactLink = document.createElement("a");
+    contactLink.href = "mailto:contact@jacksonhallstrategies.com";
+    contactLink.textContent = "contact@jacksonhallstrategies.com";
+    contactLink.style.color = "inherit";
+    disclaimer.appendChild(contactLink);
+    disclaimer.appendChild(document.createTextNode("."));
+
+    document.getElementById("reviewContent").hidden = true;
+    document.getElementById("errorState").hidden = true;
+    document.getElementById("loadingState").hidden = false;
+
+    fetch(provider.jsonPath)
+      .then(function (res) {
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      })
+      .then(renderPage)
+      .catch(function (err) {
+        console.error("[site] Failed to load the review data:", err);
+        document.getElementById("loadingState").hidden = true;
+        document.getElementById("errorState").hidden = false;
+      });
+  }
+
+  loadProvider("anthropic");
+
+  // Two or more tiers whose answers are byte-identical (dimension, answer,
+  // quote and clause_ref all match) get grouped - computed fresh from
+  // whatever this run's data actually says, never assumed. If a future run
+  // resolves the Commercial Terms/DPA gap and the tiers diverge, this stops
+  // grouping them automatically.
+  function computeTierGroups(data) {
+    function signature(tierKey) {
+      var tr = data.tiers[tierKey];
+      if (!tr) return null;
+      var answerSig = tr.answers.slice().sort(function (a, b) {
+        return a.dimension < b.dimension ? -1 : a.dimension > b.dimension ? 1 : 0;
+      }).map(function (a) { return [a.dimension, a.category, a.answer, a.quote, a.clause_ref].join("␟"); }).join("␞");
+      var docSig = (tr.governing_document || []).map(function (d) { return d.url; }).sort().join(",");
+      return answerSig + "||" + docSig;
+    }
+    var bySig = {};
+    TIER_ORDER.forEach(function (key) {
+      var sig = signature(key);
+      if (sig == null) return;
+      (bySig[sig] = bySig[sig] || []).push(key);
+    });
+    var groups = {};
+    TIER_ORDER.forEach(function (key) {
+      var sig = signature(key);
+      groups[key] = sig != null ? bySig[sig] : [key];
+    });
+    return groups;
+  }
+
+  // Derives which governing document produced an answer, purely from data
+  // already stored (source_url vs. governing_document's {name,url}) - no
+  // new field, always recomputed at render time. Returns null for
+  // not_addressed/not_available (naming a document that didn't address the
+  // dimension isn't meaningful) or when no URL match is found.
+  function governingDocName(a, governingDocs) {
+    if (!a || a.category === "not_addressed" || a.category === "not_available") return null;
+    if (!a.source_url || !governingDocs || !governingDocs.length) return null;
+    var match = governingDocs.filter(function (d) { return d.url === a.source_url; })[0];
+    return match ? match.name : null;
+  }
+
+  function answerCellClass(category) {
+    return (category === "not_addressed" || category === "not_available") ? "ans-muted" : "";
+  }
+
+  function renderPage(data) {
+    document.getElementById("loadingState").hidden = true;
+    document.getElementById("reviewContent").hidden = false;
+
+    document.getElementById("reviewedDate").textContent = fmtDate(data.retrieved_at);
+    document.querySelectorAll(".retrieved-inline").forEach(function (el) { el.textContent = fmtDate(data.retrieved_at); });
+
+    // Masthead document links: every unique governing document across all
+    // tiers, in first-seen order, each linking to the copy saved this run.
+    var seenDocs = [];
+    var seenUrls = {};
+    TIER_ORDER.forEach(function (tierKey) {
+      var tr = data.tiers[tierKey];
+      if (!tr) return;
+      (tr.governing_document || []).forEach(function (doc) {
+        if (seenUrls[doc.url]) return;
+        seenUrls[doc.url] = true;
+        seenDocs.push(doc);
+      });
+    });
+    var docLinksList = document.getElementById("docLinksList");
+    docLinksList.innerHTML = "";
+    seenDocs.forEach(function (doc, i) {
+      var snapshot = data.snapshots && data.snapshots[doc.url];
+      var a = document.createElement("a");
+      a.className = "doc-link";
+      a.href = snapshot ? snapshot.snapshot_path : doc.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = doc.name;
+      docLinksList.appendChild(a);
+      if (i < seenDocs.length - 2) docLinksList.appendChild(document.createTextNode(", "));
+      else if (i === seenDocs.length - 2) docLinksList.appendChild(document.createTextNode(" and "));
+    });
+
+    var tierGroups = computeTierGroups(data);
+
+    // ---- Build header rows ----
+    var headRow = document.querySelector("table.matrix thead tr:first-child");
+    var docRow = document.querySelector("table.matrix thead tr.doc-row");
+    TIER_ORDER.forEach(function (tierKey, index) {
+      var meta = TIER_META[tierKey];
+      var group = tierGroups[tierKey];
+      var isRepeat = group.length > 1 && group[0] !== tierKey;
+      var isGroupStart = group.length > 1 && group[0] === tierKey && index > 0;
+
+      var th = document.createElement("th");
+      th.className = "col-head" + (isRepeat ? " tier-group-repeat" : "");
+      th.setAttribute("data-tier", tierKey);
+      var labelWrap = document.createElement("span");
+      labelWrap.className = "dim-label-wrap";
+      var labelSpan = document.createElement("span");
+      labelSpan.textContent = meta.label;
+      labelWrap.appendChild(labelSpan);
+      if (group.length > 1) {
+        var otherLabels = group.filter(function (k) { return k !== tierKey; }).map(function (k) { return TIER_META[k].label; });
+        var infoBtn = document.createElement("button");
+        infoBtn.type = "button";
+        infoBtn.className = "dim-help-btn";
+        infoBtn.textContent = "i";
+        infoBtn.setAttribute("aria-label", "Why does " + meta.label + " show the same answers as " + otherLabels.join(", ") + "?");
+        infoBtn.setAttribute("aria-expanded", "false");
+        infoBtn.setAttribute("aria-describedby", "dimHelpPopover");
+        infoBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          toggleHelpPopover(infoBtn, meta.label + " shows the same answers as " + otherLabels.join(" and ") + " – their governing document(s) don't distinguish between them.");
+        });
+        labelWrap.appendChild(infoBtn);
+      }
+      th.appendChild(labelWrap);
+      headRow.appendChild(th);
+
+      var td = document.createElement("td");
+      td.setAttribute("data-tier", tierKey);
+      if (isRepeat) { td.classList.add("doc-repeat", "tier-group-repeat"); }
+      if (isGroupStart) td.classList.add("tier-group-start");
+      var tr = data.tiers[tierKey];
+      ((tr && tr.governing_document) || []).forEach(function (doc) {
+        var line = document.createElement("div");
+        line.className = "doc-line";
+        line.textContent = doc.name;
+        td.appendChild(line);
+      });
+      docRow.appendChild(td);
+    });
+
+    // ---- Build tabs ----
+    var tabWrap = document.getElementById("tierTabs");
+    tabWrap.innerHTML = "";
+    var allTab = document.createElement("button");
+    allTab.className = "tier-tab";
+    allTab.setAttribute("role", "tab");
+    allTab.setAttribute("data-tier", "all");
+    allTab.setAttribute("aria-selected", "false");
+    allTab.textContent = "All tiers";
+    allTab.addEventListener("click", function () { selectTier("all"); });
+    tabWrap.appendChild(allTab);
+    TIER_ORDER.forEach(function (tierKey) {
+      var b = document.createElement("button");
+      b.className = "tier-tab";
+      b.setAttribute("role", "tab");
+      b.setAttribute("data-tier", tierKey);
+      b.setAttribute("aria-selected", "false");
+      b.textContent = TIER_META[tierKey].short;
+      b.addEventListener("click", function () { selectTier(tierKey); });
+      tabWrap.appendChild(b);
+    });
+
+    // key "all" activates every [data-tier] element at once, so the full
+    // matrix shows side by side instead of narrowing to one column.
+    function selectTier(key) {
+      document.querySelectorAll(".tier-tab").forEach(function (b) {
+        b.setAttribute("aria-selected", b.getAttribute("data-tier") === key ? "true" : "false");
+      });
+      document.querySelectorAll("[data-tier]").forEach(function (el) {
+        el.classList.toggle("tier-active", key === "all" || el.getAttribute("data-tier") === key);
+      });
+    }
+
+    // ---- Build body rows ----
+    var body = document.getElementById("matrixBody");
+    body.innerHTML = "";
+    DIMENSIONS.forEach(function (dim) {
+      var tr = document.createElement("tr");
+      var th = document.createElement("th");
+      th.className = "dim-label";
+      th.scope = "row";
+
+      var wrap = document.createElement("span");
+      wrap.className = "dim-label-wrap";
+      var labelText = document.createElement("span");
+      labelText.textContent = dim.label;
+      wrap.appendChild(labelText);
+      var helpBtn = document.createElement("button");
+      helpBtn.type = "button";
+      helpBtn.className = "dim-help-btn";
+      helpBtn.textContent = "i";
+      helpBtn.setAttribute("aria-label", "What does “" + dim.label + "” mean?");
+      helpBtn.setAttribute("aria-expanded", "false");
+      helpBtn.setAttribute("aria-describedby", "dimHelpPopover");
+      helpBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        toggleHelpPopover(helpBtn, dim.help);
+      });
+      wrap.appendChild(helpBtn);
+      th.appendChild(wrap);
+      tr.appendChild(th);
+
+      TIER_ORDER.forEach(function (tierKey, index) {
+        var meta = TIER_META[tierKey];
+        var group = tierGroups[tierKey];
+        var isRepeat = group.length > 1 && group[0] !== tierKey;
+        var isGroupStart = group.length > 1 && group[0] === tierKey && index > 0;
+
+        var td = document.createElement("td");
+        td.setAttribute("data-tier", tierKey);
+        if (isRepeat) td.classList.add("tier-group-repeat");
+        if (isGroupStart) td.classList.add("tier-group-start");
+
+        var tierResult = data.tiers[tierKey];
+        var governingDocs = tierResult && tierResult.governing_document;
+        var answers = tierResult ? tierResult.answers.filter(function (x) { return x.dimension === dim.key; }) : [];
+        var btn = document.createElement("button");
+        btn.className = "cell-btn";
+
+        if (answers.length === 0) {
+          var emptySpan = document.createElement("span");
+          emptySpan.className = "ans-muted";
+          emptySpan.textContent = "Document not available.";
+          btn.appendChild(emptySpan);
+        } else if (answers.length === 1) {
+          var a = answers[0];
+          var govDocName = governingDocName(a, governingDocs);
+          var privacyOnly = govDocName === "Privacy Policy" && governingDocs && governingDocs.length > 1;
+          if (govDocName) {
+            var docTag = document.createElement("span");
+            docTag.className = "cell-doc-tag";
+            docTag.textContent = privacyOnly ? govDocName + " (personal data only)" : govDocName;
+            btn.appendChild(docTag);
+          }
+          var span = document.createElement("span");
+          var cls = answerCellClass(a.category);
+          if (cls) span.className = cls;
+          if (a.document_changed_since) span.classList.add("ans-changed");
+          span.textContent = a.answer;
+          btn.appendChild(span);
+        } else {
+          // More than one governing document addresses this dimension.
+          var categories = answers.map(function (x) { return x.category; });
+          var allSame = categories.every(function (c) { return c === categories[0]; });
+
+          if (allSame) {
+            // They agree - the cell stays compact and shows only the Terms
+            // side (Consumer/Commercial), not Privacy Policy. Clicking
+            // still opens the drawer with both documents in full.
+            var termsAnswer = answers.filter(function (x) { return governingDocName(x, governingDocs) !== "Privacy Policy"; })[0] || answers[0];
+            var termsDocName = governingDocName(termsAnswer, governingDocs);
+            if (termsDocName) {
+              var termsTag = document.createElement("span");
+              termsTag.className = "cell-doc-tag";
+              termsTag.textContent = termsDocName;
+              btn.appendChild(termsTag);
+            }
+            var termsSpan = document.createElement("span");
+            var termsCls = answerCellClass(termsAnswer.category);
+            if (termsCls) termsSpan.className = termsCls;
+            if (termsAnswer.document_changed_since) termsSpan.classList.add("ans-changed");
+            termsSpan.textContent = termsAnswer.answer;
+            btn.appendChild(termsSpan);
+          } else {
+            // They differ - show each stacked and tagged, so the
+            // disagreement itself is visible without opening the drawer.
+            answers.forEach(function (ans) {
+              var block = document.createElement("span");
+              block.className = "cell-doc-answer";
+              var docName = governingDocName(ans, governingDocs);
+              if (docName) {
+                var tag = document.createElement("span");
+                tag.className = "cell-doc-tag";
+                tag.textContent = docName;
+                block.appendChild(tag);
+              }
+              var ansSpan = document.createElement("span");
+              var ansCls = answerCellClass(ans.category);
+              if (ansCls) ansSpan.className = ansCls;
+              if (ans.document_changed_since) ansSpan.classList.add("ans-changed");
+              ansSpan.textContent = ans.answer;
+              block.appendChild(ansSpan);
+              btn.appendChild(block);
+            });
+            var compareNote = document.createElement("span");
+            compareNote.className = "cell-compare-note";
+            compareNote.textContent = "These documents differ.";
+            btn.appendChild(compareNote);
+          }
+        }
+
+        var arrow = document.createElement("span");
+        arrow.className = "arrow";
+        arrow.textContent = "›";
+        btn.appendChild(arrow);
+        btn.addEventListener("click", function () { openDrawer(dim, meta, answers, governingDocs, data.snapshots); });
+        td.appendChild(btn);
+        tr.appendChild(td);
+      });
+      body.appendChild(tr);
+    });
+
+    // Mobile still defaults to one tier (five squished columns would be
+    // unreadable); desktop defaults to the full side-by-side matrix.
+    selectTier(window.matchMedia("(max-width: 720px)").matches ? TIER_ORDER[0] : "all");
+  }
+
+  // ---- Drawer ----
+  var drawer = document.getElementById("drawer");
+  var backdrop = document.getElementById("backdrop");
+  var currentDrawerContext = null;
+
+  function buildQuoteEl(a) {
+    if (a && a.quote) {
+      var bq = document.createElement("blockquote");
+      bq.className = "drawer-quote";
+      bq.textContent = "“" + a.quote + "”";
+      return bq;
+    }
+    var p = document.createElement("p");
+    p.className = "drawer-noquote";
+    p.textContent = (!a || a.category === "not_available")
+      ? "This tier's governing document could not be retrieved."
+      : "This document does not address this dimension.";
+    return p;
+  }
+
+  function fillMetaList(dl, a, govDocName) {
+    dl.innerHTML = "";
+    function metaRow(label, valueEl) {
+      var dt = document.createElement("dt"); dt.textContent = label;
+      var dd = document.createElement("dd"); dd.appendChild(valueEl);
+      dl.appendChild(dt); dl.appendChild(dd);
+    }
+    if (govDocName) metaRow("Document", document.createTextNode(govDocName));
+    if (a && a.clause_ref) metaRow("Clause", document.createTextNode(a.clause_ref));
+    if (a && a.source_url) {
+      var link = document.createElement("a");
+      link.href = a.source_url + (a.anchor || "");
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = a.source_url.replace("https://", "") + (a.anchor || "");
+      metaRow("Source", link);
+    }
+    if (a && a.retrieved_at) metaRow("Retrieved", document.createTextNode(fmtDate(a.retrieved_at)));
+  }
+
+  // For a governing document with no answer to show for this dimension -
+  // just Source (a link to the document itself) and, when known, Retrieved.
+  function fillSilentMetaList(dl, doc, retrievedAt) {
+    dl.innerHTML = "";
+    function metaRow(label, valueEl) {
+      var dt = document.createElement("dt"); dt.textContent = label;
+      var dd = document.createElement("dd"); dd.appendChild(valueEl);
+      dl.appendChild(dt); dl.appendChild(dd);
+    }
+    var link = document.createElement("a");
+    link.href = doc.url;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = doc.url.replace("https://", "");
+    metaRow("Source", link);
+    if (retrievedAt) metaRow("Retrieved", document.createTextNode(fmtDate(retrievedAt)));
+  }
+
+  // `answers` holds whichever documents' answers the pipeline's merge step
+  // kept (only the ones that actually address this dimension, or a single
+  // not_addressed fallback if none do). The drawer's multi-document view
+  // below doesn't rely on that alone - it iterates every one of the tier's
+  // governingDocs and synthesizes a "doesn't address this" block (from
+  // governing_document + snapshots, already in the fetched JSON) for any
+  // document `answers` is silent about, so both documents always show.
+  function openDrawer(dim, tierMeta, answers, governingDocs, snapshots) {
+    document.getElementById("drawerDim").textContent = dim.label;
+    document.getElementById("drawerTier").textContent = tierMeta.label;
+
+    var singleWrap = document.getElementById("drawerSingle");
+    var multiWrap = document.getElementById("drawerMulti");
+    var note = document.getElementById("drawerChangeNote");
+
+    if (!governingDocs || governingDocs.length < 2) {
+      var a = answers[0] || null;
+      var govDocName = governingDocName(a, governingDocs);
+      var privacyOnly = govDocName === "Privacy Policy" && governingDocs && governingDocs.length > 1;
+
+      singleWrap.hidden = false;
+      multiWrap.hidden = true;
+      multiWrap.innerHTML = "";
+
+      document.getElementById("drawerAnswer").textContent = a ? a.answer : "Document not available.";
+      var detailEl = document.getElementById("drawerDetail");
+      if (a && a.detail) {
+        detailEl.textContent = a.detail;
+        detailEl.hidden = false;
+      } else {
+        detailEl.textContent = "";
+        detailEl.hidden = true;
+      }
+
+      var quoteWrap = document.getElementById("drawerQuoteWrap");
+      quoteWrap.innerHTML = "";
+      quoteWrap.appendChild(buildQuoteEl(a));
+
+      fillMetaList(document.getElementById("drawerMeta"), a, govDocName);
+
+      var scopeNote = document.getElementById("drawerScopeNote");
+      if (privacyOnly) {
+        scopeNote.hidden = false;
+        scopeNote.textContent = "Applies to personal data under the Privacy Policy – the Terms of Service doesn't address this dimension.";
+      } else {
+        scopeNote.hidden = true;
+        scopeNote.textContent = "";
+      }
+
+      if (a && a.document_changed_since) {
+        note.hidden = false;
+        note.textContent = "The source document changed since the previous check (previously checked " + fmtDate(a.document_changed_since) + ").";
+      } else {
+        note.hidden = true;
+      }
+    } else {
+      singleWrap.hidden = true;
+      multiWrap.hidden = false;
+      multiWrap.innerHTML = "";
+      note.hidden = true; // per-document change notices render inline in each block instead
+
+      governingDocs.forEach(function (doc) {
+        var matching = answers.filter(function (x) { return x.source_url === doc.url; })[0];
+        var isSilent = !matching || matching.category === "not_addressed" || matching.category === "not_available";
+
+        var block = document.createElement("div");
+        block.className = "drawer-doc-block";
+
+        var title = document.createElement("h4");
+        title.className = "drawer-doc-title";
+        title.textContent = doc.name;
+        block.appendChild(title);
+
+        if (!isSilent) {
+          var headline = document.createElement("div");
+          headline.className = "drawer-answer";
+          headline.textContent = matching.answer;
+          block.appendChild(headline);
+
+          if (matching.detail) {
+            var detail = document.createElement("p");
+            detail.className = "drawer-detail";
+            detail.textContent = matching.detail;
+            block.appendChild(detail);
+          }
+
+          block.appendChild(buildQuoteEl(matching));
+
+          var dl = document.createElement("dl");
+          dl.className = "drawer-meta";
+          fillMetaList(dl, matching, null);
+          block.appendChild(dl);
+
+          if (matching.document_changed_since) {
+            var changed = document.createElement("div");
+            changed.className = "drawer-changenote";
+            changed.textContent = "This document changed since the previous check (previously checked " + fmtDate(matching.document_changed_since) + ").";
+            block.appendChild(changed);
+          }
+        } else {
+          var msg = document.createElement("p");
+          msg.className = "drawer-noquote";
+          msg.textContent = "This document does not address this dimension.";
+          block.appendChild(msg);
+
+          var silentDl = document.createElement("dl");
+          silentDl.className = "drawer-meta";
+          var retrievedAt = (matching && matching.retrieved_at) || (snapshots && snapshots[doc.url] && snapshots[doc.url].retrieved_at);
+          fillSilentMetaList(silentDl, doc, retrievedAt);
+          block.appendChild(silentDl);
+        }
+
+        multiWrap.appendChild(block);
+      });
+
+      var addressing = answers.filter(function (x) { return x.category !== "not_addressed" && x.category !== "not_available"; });
+      if (addressing.length > 1) {
+        var categories = addressing.map(function (x) { return x.category; });
+        var allSame = categories.every(function (c) { return c === categories[0]; });
+        var compareNote = document.createElement("p");
+        compareNote.className = "drawer-compare-note";
+        compareNote.textContent = allSame ? "Consistent across documents." : "These documents differ.";
+        multiWrap.appendChild(compareNote);
+      }
+    }
+
+    // The flag button just remembers what's currently open; openFlagModal
+    // reads this when clicked, so it always flags the answer on screen. When
+    // two documents address a dimension, this flags the first (the one
+    // routing lists first for the tier) - flagging a specific one of several
+    // isn't supported yet.
+    currentDrawerContext = { dim: dim, tierMeta: tierMeta, answer: answers[0] || null };
+
+    drawer.classList.add("open");
+    drawer.setAttribute("aria-hidden", "false");
+    backdrop.classList.add("open");
+  }
+
+  function closeDrawer() {
+    drawer.classList.remove("open");
+    drawer.setAttribute("aria-hidden", "true");
+    backdrop.classList.remove("open");
+  }
+
+  document.getElementById("drawerClose").addEventListener("click", closeDrawer);
+  backdrop.addEventListener("click", closeDrawer);
+
+  // ---- Heading help popovers ----
+  var helpPopover = document.getElementById("dimHelpPopover");
+  var openHelpBtn = null;
+
+  function closeHelpPopover() {
+    helpPopover.classList.remove("open");
+    if (openHelpBtn) {
+      openHelpBtn.setAttribute("aria-expanded", "false");
+      openHelpBtn = null;
+    }
+  }
+
+  function toggleHelpPopover(btn, helpText) {
+    if (openHelpBtn === btn) {
+      closeHelpPopover();
+      return;
+    }
+    if (openHelpBtn) closeHelpPopover();
+
+    helpPopover.textContent = helpText;
+    var rect = btn.getBoundingClientRect();
+    helpPopover.style.top = (rect.bottom + 8) + "px";
+    helpPopover.style.left = Math.max(12, Math.min(rect.left, window.innerWidth - 272)) + "px";
+    helpPopover.classList.add("open");
+    btn.setAttribute("aria-expanded", "true");
+    openHelpBtn = btn;
+  }
+
+  document.addEventListener("click", function (e) {
+    if (openHelpBtn && !helpPopover.contains(e.target) && e.target !== openHelpBtn) {
+      closeHelpPopover();
+    }
+  });
+
+  // ---- Flag-an-error modal ----
+  var flagBackdrop = document.getElementById("flagBackdrop");
+  var flagModal = document.getElementById("flagModal");
+  var flagModalForm = document.getElementById("flagModalForm");
+  var flagModalConfirm = document.getElementById("flagModalConfirm");
+  var flagModalContext = document.getElementById("flagModalContext");
+  var flagModalTextarea = document.getElementById("flagModalTextarea");
+  var flagTriggerEl = null;
+
+  function focusableIn(container) {
+    return Array.prototype.slice.call(
+      container.querySelectorAll('button, [href], textarea, input, [tabindex]:not([tabindex="-1"])')
+    ).filter(function (el) { return !el.disabled && el.offsetParent !== null; });
+  }
+
+  function trapFocus(e) {
+    if (e.key !== "Tab") return;
+    var focusable = focusableIn(flagModal);
+    if (focusable.length === 0) return;
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
+
+  function openFlagModal() {
+    if (!currentDrawerContext) return;
+    flagTriggerEl = document.getElementById("drawerFlag");
+
+    flagModalForm.hidden = false;
+    flagModalConfirm.hidden = true;
+    flagModalTextarea.value = "";
+    var shownAnswer = currentDrawerContext.answer ? currentDrawerContext.answer.answer : "Document not available";
+    flagModalContext.textContent =
+      currentDrawerContext.dim.label + " – " + currentDrawerContext.tierMeta.label +
+      " · answer shown: “" + shownAnswer + "”";
+
+    flagModal.classList.add("open");
+    flagModal.setAttribute("aria-hidden", "false");
+    flagBackdrop.classList.add("open");
+    document.addEventListener("keydown", trapFocus);
+    flagModalTextarea.focus();
+  }
+
+  function closeFlagModal() {
+    flagModal.classList.remove("open");
+    flagModal.setAttribute("aria-hidden", "true");
+    flagBackdrop.classList.remove("open");
+    document.removeEventListener("keydown", trapFocus);
+    if (flagTriggerEl) flagTriggerEl.focus();
+  }
+
+  function submitFlag() {
+    var ctx = currentDrawerContext;
+    var feedback = {
+      dimension: ctx.dim.label,
+      tier: ctx.tierMeta.label,
+      answer: ctx.answer ? ctx.answer.answer : "Document not available",
+      clause_ref: (ctx.answer && ctx.answer.clause_ref) || null,
+      source_url: (ctx.answer && ctx.answer.source_url) || null,
+      feedback: flagModalTextarea.value.trim(),
+      submitted_at: new Date().toISOString()
+    };
+    // No backend and nothing is stored: the report is an email the visitor sends themselves.
+    var body = [
+      "Dimension: " + feedback.dimension,
+      "Tier: " + feedback.tier,
+      "Answer shown: " + feedback.answer,
+      "Clause: " + (feedback.clause_ref || "n/a"),
+      "Source: " + (feedback.source_url || "n/a"),
+      "",
+      "What looks wrong:",
+      feedback.feedback
+    ].join("\n");
+    window.location.href = "mailto:contact@jacksonhallstrategies.com?subject=" +
+      encodeURIComponent("Possible error: " + feedback.dimension + " (" + feedback.tier + ")") +
+      "&body=" + encodeURIComponent(body);
+
+    flagModalForm.hidden = true;
+    flagModalConfirm.hidden = false;
+    document.getElementById("flagModalClose").focus();
+  }
+
+  document.getElementById("drawerFlag").addEventListener("click", openFlagModal);
+  document.getElementById("flagModalCancel").addEventListener("click", closeFlagModal);
+  document.getElementById("flagModalClose").addEventListener("click", closeFlagModal);
+  document.getElementById("flagModalSubmit").addEventListener("click", submitFlag);
+  flagBackdrop.addEventListener("click", closeFlagModal);
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (flagModal.classList.contains("open")) { closeFlagModal(); return; }
+    if (helpPopover.classList.contains("open")) { closeHelpPopover(); return; }
+    closeDrawer();
+  });
+})();
+</script>
+</body>
+</html>

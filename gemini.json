@@ -1,0 +1,917 @@
+{
+  "provider": "gemini",
+  "tiers": {
+    "gemini_free": {
+      "governing_document": [
+        {
+          "name": "Gemini Apps Privacy Notice",
+          "url": "https://support.google.com/gemini/answer/13594961"
+        },
+        {
+          "name": "Google Privacy Policy",
+          "url": "https://policies.google.com/privacy"
+        },
+        {
+          "name": "Google Terms of Service",
+          "url": "https://policies.google.com/terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "gemini_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, while the training setting in Gemini History is on; with it off, future chats are not used to train generative AI models unless you provide feedback.",
+          "detail": "If the setting is on, the notice states that Google uses the content of your chats to train generative AI models, including what you say to Gemini Apps (prompts and transcripts of audio), what you share (photos, files, audio or video attachments, and screens you ask about), Gemini Apps' responses, tasks and tool calls, info about your location, data from apps you connect to Gemini, and related product usage data such as your language and device type. If it is off, the notice states that future chats will not be used to train generative AI models, unless you provide feedback, but that they will be reviewed and used to improve Google services in other ways and to protect Google, its users, and the public. The notice also states that Gemini settings do not control processing of chats to create anonymized data to improve Google services, and that a separate setting lets you choose whether your audio and Gemini Live videos and screenshares are used to improve Google's services. For Gemini Live, the notice states that, depending on your settings in Gemini History, transcripts of your Live chats and attachments you share with Gemini Live are used to train generative AI models, and that by default your Gemini Live audio, video and screenshares are not. A passage marked \"(Coming soon)\" states that if you use Personal Intelligence in AI Mode and choose to connect Gemini chats, your data can be used by Search services to train generative AI models, depending on your Search services settings.",
+          "quote": "Google uses the content of your chats to train generative AI models.\nYour future chats won't be used to train generative AI models, unless you provide feedback.\nYour Gemini settings don't control processing of your chats to create anonymized data to improve Google services.\nYou can choose to let Google use your audio and Gemini Live videos and screenshares to improve its services for everyone in Gemini History.\nDepending on your settings in Gemini History, transcripts of your Live chats and attachments you share with Gemini Live are used to train generative AI models.\nBy default, your Gemini Live audio, video and screenshares are not used to train generative AI models.\n(Coming soon) If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, data from Gemini Apps is retained, shared and used by Search services according to the Google Privacy Policy, and may be reviewed by humans. Your data can be used by Search services to train generative AI models, depending on your Search services settings.",
+          "clause_ref": "What does the Keep Activity setting control?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "gemini_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the notice lists Gemini Apps' responses among the chat content Google uses to train generative AI models while the History training setting is on.",
+          "detail": "The notice lists the uses of the data it collects as: provide our services, maintain and improve our services, develop new services, personalize our services, customize our services, communicate with you, measure performance, and protect Google, our users, and the public. It states that these uses extend to the generative AI models and other machine-learning technologies powering its services. It lists content that Gemini Apps generates (like text, code, audio, images, video, music, public links, citations, chat summaries, and personalized insights) among the information collected, and lists Gemini Apps' responses among the content used for training when the training setting is on. With that setting off, it states that future chats won't be used to train generative AI models, unless you provide feedback.",
+          "quote": "Content that Gemini Apps generates (like text, code, audio, images, video, music, public links, citations, chat summaries, and personalized insights)\nThese uses extend to the generative AI models and other machine-learning technologies powering our services.\nGoogle uses the content of your chats to train generative AI models.\nGemini Apps' responses\nYour future chats won't be used to train generative AI models, unless you provide feedback.",
+          "clause_ref": "Information we collect as you use Gemini Apps; How your data is used; What does the Keep Activity setting control?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "gemini_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, a subset of chats are reviewed by human reviewers, though you can stop future chats being reviewed to train generative AI models in Gemini History.",
+          "detail": "Reviewers, including Google's trained service providers, assess whether Gemini Apps' responses were low-quality, inaccurate, or harmful and suggest better responses, which Google uses to help its models respond better. Chats are also reviewed to keep Gemini safe and secure and to address violations of the Google Terms of Service, including the Generative AI Prohibited Use Policy. Reviewed chats are retained for up to three years, and chats are disconnected from your account before being sent to service providers. The notice states that temporary chats are not used to train generative AI models with help from human reviewers, and that, regardless of your settings, your chats are used to respond to you and to help protect Google, its users, and the public, including with help from human reviewers. A passage marked \"(Coming soon)\" states that if you use Personal Intelligence in AI Mode and choose to connect Gemini chats, data from Gemini Apps is retained, shared and used by Search services according to the Google Privacy Policy, and may be reviewed by humans.",
+          "quote": "A subset of chats are reviewed by human reviewers (including Google's trained service providers) to help improve Google services.\nReviewers assess if Gemini Apps' responses were low-quality, inaccurate, or harmful. They also suggest better responses. We use their suggestions to help our models respond better in the future. Chats are also reviewed to keep Gemini safe and secure for everyone and to address violations of the Google Terms of Service, including the Generative AI Prohibited Use Policy. Reviewed chats are retained for up to three years.\nChats are disconnected from your account before being sent to service providers.\nYou can stop your future chats from being reviewed to train generative AI models anytime in your Gemini History settings.\nRegardless of your settings, Google uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.\n(Coming soon) If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, data from Gemini Apps is retained, shared and used by Search services according to the Google Privacy Policy, and may be reviewed by humans.",
+          "clause_ref": "Who has access to my chats, and how does human review improve Gemini for everyone?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "gemini_free",
+          "category": "stated",
+          "answer": "18 months by default (adjustable to 3 months, 36 months or indefinite); chats reviewed by human reviewers up to three years; temporary chats and chats with History off, around two months.",
+          "detail": "The quoted passage gives the default auto-delete period as 18 months and the alternatives as 3 months, 36 months or indefinite. Chats reviewed by human reviewers, and related data like your language, device type, location info or feedback, are not deleted when you delete your history and are retained for up to three years. The notice also states that temporary chats and chats you have when your History setting is off are retained with your account for around two months, and that some data is retained for longer when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+          "quote": "You can change your auto-delete setting in Gemini History from the default of 18 months to 3 months, 36 months, or indefinite. You can also manually delete your Gemini Apps chats anytime.\nChats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your history. Instead, they are retained for up to three years.\nTemporary chats and chats you have when your History setting is off are retained with your account for around two months and used to:\nWe retain some data for longer when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+          "clause_ref": "How long we retain your data; How long does Google retain my temporary chats and chats I have when Keep Activity is off",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "gemini_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, you can manually delete chats anytime, but chats already reviewed by human reviewers are not deleted.",
+          "detail": "The quoted passage says chats reviewed by human reviewers, and related data like your language, device type, location info or feedback, are not deleted when you delete your history. It says they are instead retained for up to three years. It also states that deleting history does not delete remote browser data or remote code execution data, data saved in other Google services, or your texts or messages with Gemini in your messaging app or carrier.",
+          "quote": "You can also manually delete your Gemini Apps chats anytime.\nChats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your history. Instead, they are retained for up to three years.\nDeleting history doesn't delete remote browser data or remote code execution data.\nDeleting your Gemini history does not delete data saved in those other services.\nDeleting history doesn't delete your texts or messages with Gemini from your messaging app or carrier.",
+          "clause_ref": "How long we retain your data",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "gemini_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, in four stated cases: with your consent, with domain administrators, for external processing, and for legal reasons.",
+          "detail": "The four cases are: with your consent; with domain administrators; for external processing; and for legal reasons. The notice also states that Google may share non-personally identifiable information publicly and with its partners, like publishers, advertisers, developers, or rights holders.",
+          "quote": "We do not share your personal information with companies, organizations, or individuals outside of Google except in the following cases: With your consent ... With domain administrators ... For external processing ... For legal reasons ... We may share non-personally identifiable information publicly and with our partners — like publishers, advertisers, developers, or rights holders.",
+          "clause_ref": "Sharing your information",
+          "source_url": "https://policies.google.com/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0b19df541a48ed34490e7f48e3e8532162de7ddf4d68c6d894bd2e4d12a7f2ed"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "gemini_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, Gemini shares necessary data with others on your behalf when you ask it to do things for you.",
+          "detail": "You can connect and disconnect apps in Connected Apps settings. Disconnecting an app or deleting data in a connected app does not delete any data from Gemini History. Apps retain data that Gemini shares with them subject to their own policies, and deleting data in Gemini History does not delete data that other apps have received from Gemini. A passage marked \"(Coming soon)\" states that eligible users can connect Gemini chats as a Google content app when using Personal Intelligence in AI Mode, in which case Search services will process Gemini chats data to personalize your Search services experience or do things for you, and that this means Gemini chats data may also be used to show you ads, which may be personalized depending on your settings.",
+          "quote": "Data that Gemini shares with other Google services is used per the Google Privacy Policy, including for product improvement. When you ask Gemini to do things for you, Gemini shares necessary data with others on your behalf to help complete your tasks. Third-party apps use data from Gemini consistent with their own privacy policies and terms.\nYou can connect and disconnect apps in your Connected Apps settings.\nDisconnecting an app or deleting data in a connected app doesn't delete any data from Gemini History.\nApps retain data that Gemini shares with them subject to their own policies. Deleting data in Gemini History doesn't delete data that other apps have received from Gemini.\n(Coming soon) Eligible users can connect Gemini chats as a Google content app when using Personal Intelligence in AI Mode. If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, Search services will process Gemini chats data to personalize your Search services experience or do things for you. This means Gemini chats data may also be used to show you ads, which may be personalized depending on your settings.",
+          "clause_ref": "What happens with my data that Gemini, Connected Apps, and other services exchange?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "gemini_free",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Google won't claim ownership over original content that some of its services allow you to generate.",
+          "detail": "The quoted terms refer to some of Google's services generally and do not name Gemini. They also state that some content may not be suitable for everyone.",
+          "quote": "Some of our services allow you to generate original content. Google won't claim ownership over that content. Some content may not be suitable for everyone.",
+          "clause_ref": "Your content",
+          "source_url": "https://policies.google.com/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "45fc5c0b42052d5a52aa057e3ee95935b221864f63493fb699cf60ba8246db14"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "gemini_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice lists settings for managing your data, though they don't control processing of chats to create anonymized data to improve Google services.",
+          "detail": "The listed settings are: Gemini History (review and delete your history, including any imported chats; change your auto-delete period; control whether your data is used to train generative AI models); Gems and Skills in the Gems Manager and Skills Manager; public links in Your Public Links; Gemini Apps' access to other apps and data, including third-party services such as Model Context Protocol server tools, in Connected Apps settings; info you have asked Gemini to save; Task settings, including any linked phone numbers; and personalization features, including personalization with Memory and Personal Intelligence. The notice also states that your Gemini settings don't control processing of your chats to create anonymized data to improve Google services.",
+          "quote": "Gemini Apps also provide settings to help you manage your data and experience, like:\nVisit Gemini History to review and delete your history (including any imported chats), change your auto-delete period, and control whether your data is used to train generative AI models. Your Gemini settings don't control processing of your chats to create anonymized data to improve Google services. Even if your settings do not allow generative AI model training on your chat content, Google still uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.\nManage Gems and Skills in the Gems Manager and Skills Manager.\nManage public links in Your Public Links.\nManage Gemini Apps' access to other apps and data (including third-party services such as Model Context Protocol server tools) in Connected Apps settings.\nManage info you have asked Gemini to save.\nManage your Task settings (including any linked phone numbers).\nLearn more about how to manage personalization features, including personalization with Memory and Personal Intelligence.",
+          "clause_ref": "Configuring your settings",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        }
+      ]
+    },
+    "gemini_advanced": {
+      "governing_document": [
+        {
+          "name": "Gemini Apps Privacy Notice",
+          "url": "https://support.google.com/gemini/answer/13594961"
+        },
+        {
+          "name": "Google Privacy Policy",
+          "url": "https://policies.google.com/privacy"
+        },
+        {
+          "name": "Google Terms of Service",
+          "url": "https://policies.google.com/terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "gemini_advanced",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, while the training setting in Gemini History is on; with it off, future chats are not used to train generative AI models unless you provide feedback.",
+          "detail": "If the setting is on, the notice states that Google uses the content of your chats to train generative AI models, including what you say to Gemini Apps (prompts and transcripts of audio), what you share (photos, files, audio or video attachments, and screens you ask about), Gemini Apps' responses, tasks and tool calls, info about your location, data from apps you connect to Gemini, and related product usage data such as your language and device type. If it is off, the notice states that future chats will not be used to train generative AI models, unless you provide feedback, but that they will be reviewed and used to improve Google services in other ways and to protect Google, its users, and the public. The notice also states that Gemini settings do not control processing of chats to create anonymized data to improve Google services, and that a separate setting lets you choose whether your audio and Gemini Live videos and screenshares are used to improve Google's services. For Gemini Live, the notice states that, depending on your settings in Gemini History, transcripts of your Live chats and attachments you share with Gemini Live are used to train generative AI models, and that by default your Gemini Live audio, video and screenshares are not. A passage marked \"(Coming soon)\" states that if you use Personal Intelligence in AI Mode and choose to connect Gemini chats, your data can be used by Search services to train generative AI models, depending on your Search services settings.",
+          "quote": "Google uses the content of your chats to train generative AI models.\nYour future chats won't be used to train generative AI models, unless you provide feedback.\nYour Gemini settings don't control processing of your chats to create anonymized data to improve Google services.\nYou can choose to let Google use your audio and Gemini Live videos and screenshares to improve its services for everyone in Gemini History.\nDepending on your settings in Gemini History, transcripts of your Live chats and attachments you share with Gemini Live are used to train generative AI models.\nBy default, your Gemini Live audio, video and screenshares are not used to train generative AI models.\n(Coming soon) If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, data from Gemini Apps is retained, shared and used by Search services according to the Google Privacy Policy, and may be reviewed by humans. Your data can be used by Search services to train generative AI models, depending on your Search services settings.",
+          "clause_ref": "What does the Keep Activity setting control?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "gemini_advanced",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the notice lists Gemini Apps' responses among the chat content Google uses to train generative AI models while the History training setting is on.",
+          "detail": "The notice lists the uses of the data it collects as: provide our services, maintain and improve our services, develop new services, personalize our services, customize our services, communicate with you, measure performance, and protect Google, our users, and the public. It states that these uses extend to the generative AI models and other machine-learning technologies powering its services. It lists content that Gemini Apps generates (like text, code, audio, images, video, music, public links, citations, chat summaries, and personalized insights) among the information collected, and lists Gemini Apps' responses among the content used for training when the training setting is on. With that setting off, it states that future chats won't be used to train generative AI models, unless you provide feedback.",
+          "quote": "Content that Gemini Apps generates (like text, code, audio, images, video, music, public links, citations, chat summaries, and personalized insights)\nThese uses extend to the generative AI models and other machine-learning technologies powering our services.\nGoogle uses the content of your chats to train generative AI models.\nGemini Apps' responses\nYour future chats won't be used to train generative AI models, unless you provide feedback.",
+          "clause_ref": "Information we collect as you use Gemini Apps; How your data is used; What does the Keep Activity setting control?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "gemini_advanced",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, a subset of chats are reviewed by human reviewers, though you can stop future chats being reviewed to train generative AI models in Gemini History.",
+          "detail": "Reviewers, including Google's trained service providers, assess whether Gemini Apps' responses were low-quality, inaccurate, or harmful and suggest better responses, which Google uses to help its models respond better. Chats are also reviewed to keep Gemini safe and secure and to address violations of the Google Terms of Service, including the Generative AI Prohibited Use Policy. Reviewed chats are retained for up to three years, and chats are disconnected from your account before being sent to service providers. The notice states that temporary chats are not used to train generative AI models with help from human reviewers, and that, regardless of your settings, your chats are used to respond to you and to help protect Google, its users, and the public, including with help from human reviewers. A passage marked \"(Coming soon)\" states that if you use Personal Intelligence in AI Mode and choose to connect Gemini chats, data from Gemini Apps is retained, shared and used by Search services according to the Google Privacy Policy, and may be reviewed by humans.",
+          "quote": "A subset of chats are reviewed by human reviewers (including Google's trained service providers) to help improve Google services.\nReviewers assess if Gemini Apps' responses were low-quality, inaccurate, or harmful. They also suggest better responses. We use their suggestions to help our models respond better in the future. Chats are also reviewed to keep Gemini safe and secure for everyone and to address violations of the Google Terms of Service, including the Generative AI Prohibited Use Policy. Reviewed chats are retained for up to three years.\nChats are disconnected from your account before being sent to service providers.\nYou can stop your future chats from being reviewed to train generative AI models anytime in your Gemini History settings.\nRegardless of your settings, Google uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.\n(Coming soon) If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, data from Gemini Apps is retained, shared and used by Search services according to the Google Privacy Policy, and may be reviewed by humans.",
+          "clause_ref": "Who has access to my chats, and how does human review improve Gemini for everyone?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "gemini_advanced",
+          "category": "stated",
+          "answer": "18 months by default (adjustable to 3 months, 36 months or indefinite); chats reviewed by human reviewers up to three years; temporary chats and chats with History off, around two months.",
+          "detail": "The quoted passage gives the default auto-delete period as 18 months and the alternatives as 3 months, 36 months or indefinite. Chats reviewed by human reviewers, and related data like your language, device type, location info or feedback, are not deleted when you delete your history and are retained for up to three years. The notice also states that temporary chats and chats you have when your History setting is off are retained with your account for around two months, and that some data is retained for longer when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+          "quote": "You can change your auto-delete setting in Gemini History from the default of 18 months to 3 months, 36 months, or indefinite. You can also manually delete your Gemini Apps chats anytime.\nChats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your history. Instead, they are retained for up to three years.\nTemporary chats and chats you have when your History setting is off are retained with your account for around two months and used to:\nWe retain some data for longer when necessary for legitimate business or legal purposes, such as security, fraud and abuse prevention, or financial record-keeping.",
+          "clause_ref": "How long we retain your data; How long does Google retain my temporary chats and chats I have when Keep Activity is off",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "gemini_advanced",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, you can manually delete chats anytime, but chats already reviewed by human reviewers are not deleted.",
+          "detail": "The quoted passage says chats reviewed by human reviewers, and related data like your language, device type, location info or feedback, are not deleted when you delete your history. It says they are instead retained for up to three years. It also states that deleting history does not delete remote browser data or remote code execution data, data saved in other Google services, or your texts or messages with Gemini in your messaging app or carrier.",
+          "quote": "You can also manually delete your Gemini Apps chats anytime.\nChats reviewed by human reviewers (and related data like your language, device type, location info, or feedback) are not deleted when you delete your history. Instead, they are retained for up to three years.\nDeleting history doesn't delete remote browser data or remote code execution data.\nDeleting your Gemini history does not delete data saved in those other services.\nDeleting history doesn't delete your texts or messages with Gemini from your messaging app or carrier.",
+          "clause_ref": "How long we retain your data",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "gemini_advanced",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, in four stated cases: with your consent, with domain administrators, for external processing, and for legal reasons.",
+          "detail": "The four cases are: with your consent; with domain administrators; for external processing; and for legal reasons. The notice also states that Google may share non-personally identifiable information publicly and with its partners, like publishers, advertisers, developers, or rights holders.",
+          "quote": "We do not share your personal information with companies, organizations, or individuals outside of Google except in the following cases: With your consent ... With domain administrators ... For external processing ... For legal reasons ... We may share non-personally identifiable information publicly and with our partners — like publishers, advertisers, developers, or rights holders.",
+          "clause_ref": "Sharing your information",
+          "source_url": "https://policies.google.com/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0b19df541a48ed34490e7f48e3e8532162de7ddf4d68c6d894bd2e4d12a7f2ed"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "gemini_advanced",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, Gemini shares necessary data with others on your behalf when you ask it to do things for you.",
+          "detail": "You can connect and disconnect apps in Connected Apps settings. Disconnecting an app or deleting data in a connected app does not delete any data from Gemini History. Apps retain data that Gemini shares with them subject to their own policies, and deleting data in Gemini History does not delete data that other apps have received from Gemini. A passage marked \"(Coming soon)\" states that eligible users can connect Gemini chats as a Google content app when using Personal Intelligence in AI Mode, in which case Search services will process Gemini chats data to personalize your Search services experience or do things for you, and that this means Gemini chats data may also be used to show you ads, which may be personalized depending on your settings.",
+          "quote": "Data that Gemini shares with other Google services is used per the Google Privacy Policy, including for product improvement. When you ask Gemini to do things for you, Gemini shares necessary data with others on your behalf to help complete your tasks. Third-party apps use data from Gemini consistent with their own privacy policies and terms.\nYou can connect and disconnect apps in your Connected Apps settings.\nDisconnecting an app or deleting data in a connected app doesn't delete any data from Gemini History.\nApps retain data that Gemini shares with them subject to their own policies. Deleting data in Gemini History doesn't delete data that other apps have received from Gemini.\n(Coming soon) Eligible users can connect Gemini chats as a Google content app when using Personal Intelligence in AI Mode. If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, Search services will process Gemini chats data to personalize your Search services experience or do things for you. This means Gemini chats data may also be used to show you ads, which may be personalized depending on your settings.",
+          "clause_ref": "What happens with my data that Gemini, Connected Apps, and other services exchange?",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "gemini_advanced",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Google won't claim ownership over original content that some of its services allow you to generate.",
+          "detail": "The quoted terms refer to some of Google's services generally and do not name Gemini. They also state that some content may not be suitable for everyone.",
+          "quote": "Some of our services allow you to generate original content. Google won't claim ownership over that content. Some content may not be suitable for everyone.",
+          "clause_ref": "Your content",
+          "source_url": "https://policies.google.com/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "45fc5c0b42052d5a52aa057e3ee95935b221864f63493fb699cf60ba8246db14"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "gemini_advanced",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice lists settings for managing your data, though they don't control processing of chats to create anonymized data to improve Google services.",
+          "detail": "The listed settings are: Gemini History (review and delete your history, including any imported chats; change your auto-delete period; control whether your data is used to train generative AI models); Gems and Skills in the Gems Manager and Skills Manager; public links in Your Public Links; Gemini Apps' access to other apps and data, including third-party services such as Model Context Protocol server tools, in Connected Apps settings; info you have asked Gemini to save; Task settings, including any linked phone numbers; and personalization features, including personalization with Memory and Personal Intelligence. The notice also states that your Gemini settings don't control processing of your chats to create anonymized data to improve Google services.",
+          "quote": "Gemini Apps also provide settings to help you manage your data and experience, like:\nVisit Gemini History to review and delete your history (including any imported chats), change your auto-delete period, and control whether your data is used to train generative AI models. Your Gemini settings don't control processing of your chats to create anonymized data to improve Google services. Even if your settings do not allow generative AI model training on your chat content, Google still uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.\nManage Gems and Skills in the Gems Manager and Skills Manager.\nManage public links in Your Public Links.\nManage Gemini Apps' access to other apps and data (including third-party services such as Model Context Protocol server tools) in Connected Apps settings.\nManage info you have asked Gemini to save.\nManage your Task settings (including any linked phone numbers).\nLearn more about how to manage personalization features, including personalization with Memory and Personal Intelligence.",
+          "clause_ref": "Configuring your settings",
+          "source_url": "https://support.google.com/gemini/answer/13594961",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c"
+        }
+      ]
+    },
+    "workspace": {
+      "governing_document": [
+        {
+          "name": "Google Cloud Terms of Service (Google Workspace)",
+          "url": "https://workspace.google.com/terms/premier_terms/"
+        },
+        {
+          "name": "Google Workspace Service Specific Terms",
+          "url": "https://workspace.google.com/terms/service-terms/"
+        },
+        {
+          "name": "Cloud Data Processing Addendum",
+          "url": "https://cloud.google.com/terms/data-processing-addendum"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "workspace",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you give prior permission or instruction.",
+          "detail": "The clause applies to Google's generative artificial intelligence models supporting the Google Workspace Generative AI Services. It covers use of Customer Data to train or fine-tune those models.",
+          "quote": "12.11 Training Restriction. Google will not use Customer Data to train or fine-tune any of its generative artificial intelligence models supporting the Google Workspace Generative AI Services without Customer's prior permission or instruction.",
+          "clause_ref": "12.11",
+          "source_url": "https://workspace.google.com/terms/service-terms/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "b8de95db8a2d9845ef7fb73323c41967b2cf1aa39c46a6b0eaacd6250cb7b3bc"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "workspace",
+          "category": "not_permitted",
+          "answer": "Generally, no, Google will only access, use and process Customer Data in accordance with the Cloud Data Processing Addendum and for no other purpose.",
+          "detail": "The agreement defines Customer Data, for Google Workspace Services, as data submitted, stored, sent or received via the Services by the Customer or its End Users. The Cloud Data Processing Addendum prevails over the other documents that make up the agreement in a conflict.",
+          "quote": "Google will only access, use, and otherwise process Customer Data in accordance with the Cloud Data Processing Addendum and will not access, use, or process Customer Data for any other purpose.\nfor GWS Services or Cloud Identity Services, data submitted, stored, sent or received via the Services by Customer or its End Users.",
+          "clause_ref": "Protection of Customer Data; Definitions",
+          "source_url": "https://workspace.google.com/terms/premier_terms/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ad5d4620cd2276e8093fb29210285a011bdd22e70f5f56978e56c9d9831e2794"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "workspace",
+          "category": "not_permitted",
+          "answer": "Generally, no, the addendum says Google processes Customer Data only to provide, secure and monitor the Services, and as further specified by the Customer's use and instructions.",
+          "detail": "The addendum states that the Instructions are the Customer's use of the Services, including via the Admin Console, and any other written instructions the Customer gives and Google acknowledges as instructions under the addendum. Google will comply with the Instructions unless prohibited by law.",
+          "quote": "Customer instructs Google to process Customer Data in accordance with the applicable Agreement (including this Addendum) only as follows: a. to provide, secure, and monitor the Services and TSS (if applicable); and b. as further specified via: i. Customer's use of the Services (including via the Admin Console) and TSS (if applicable); and ii. any other written instructions given by Customer and acknowledged by Google as constituting instructions under this Addendum (collectively, the \"Instructions\"). Google will comply with the Instructions unless prohibited by European Law, where European Data Protection Law applies, or prohibited by applicable law, where any other Applicable Privacy Law applies.",
+          "clause_ref": "5.2 Compliance with Customer's Instructions",
+          "source_url": "https://cloud.google.com/terms/data-processing-addendum",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "workspace",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you give prior permission or instruction.",
+          "detail": "The terms define Generated Output as the data or content generated or received by Customer or its End Users via Workspace Generative AI Services, and state that Generated Output is Customer Data. The training restriction applies to Customer Data.",
+          "quote": "12.11 Training Restriction. Google will not use Customer Data to train or fine-tune any of its generative artificial intelligence models supporting the Google Workspace Generative AI Services without Customer's prior permission or instruction.\n'Generated Output' means the data or content generated or received by Customer or its End Users via Workspace Generative AI Services under the Customer's Workspace Account, as prompted by data or content submitted by them via those services. Generated Output is Customer Data.",
+          "clause_ref": "12.11, 12.12",
+          "source_url": "https://workspace.google.com/terms/service-terms/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "b8de95db8a2d9845ef7fb73323c41967b2cf1aa39c46a6b0eaacd6250cb7b3bc"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "workspace",
+          "category": "not_permitted",
+          "answer": "Generally, no, Google authorizes its employees, contractors and Subprocessors to access Customer Data only as strictly necessary to comply with the Customer's Instructions.",
+          "detail": "The addendum states that Google will take appropriate steps to ensure compliance with the Security Measures by its employees, contractors and Subprocessors to the extent applicable to their scope of performance. It also states that all persons authorized to process Customer Data are under an obligation of confidentiality.",
+          "quote": "Google will: a. authorize its employees, contractors and Subprocessors to access Customer Data only as strictly necessary to comply with Instructions; b. take appropriate steps to ensure compliance with the Security Measures by its employees, contractors and Subprocessors to the extent applicable to their scope of performance; and c. ensure that all persons authorized to process Customer Data are under an obligation of confidentiality.",
+          "clause_ref": "7.1.2 Access and Compliance",
+          "source_url": "https://cloud.google.com/terms/data-processing-addendum",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "workspace",
+          "category": "stated",
+          "answer": "Customer Data that remains at the end of the term is deleted after a recovery period of up to 30 days, as soon as reasonably practicable and within a maximum of 180 days.",
+          "detail": "The addendum states that the Customer may instruct Google to return data during the term, and that deletion is subject to the deferred deletion instruction and to any storage required by law. It does not state a retention period for prompts and responses during the term.",
+          "quote": "If Customer wishes to retain any Customer Data after the end of the Term, it may instruct Google in accordance with Section 9.1 (Access; Rectification; Restricted Processing; Portability) to return that data during the Term. Subject to Section 6.3 (Deferred Deletion Instruction), Customer instructs Google to delete all remaining Customer Data (including existing copies) from Google's systems at the end of the Term. After a recovery period of up to 30 days from that date, Google will comply with this Instruction as soon as reasonably practicable and within a maximum period of 180 days, unless European Law requires storage, where European Data Protection Law applies, or applicable law requires storage, where any other Applicable Privacy Law applies.",
+          "clause_ref": "6.2 Return or Deletion When Term Ends",
+          "source_url": "https://cloud.google.com/terms/data-processing-addendum",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "workspace",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, if the Customer deletes Customer Data using the Services and cannot recover it, Google deletes it as soon as reasonably practicable and within a maximum of 180 days.",
+          "detail": "The addendum states that Google will enable the Customer to delete Customer Data during the term in a manner consistent with the functionality of the Services. It states the exception for storage required by European Law or applicable law.",
+          "quote": "Google will enable Customer to delete Customer Data during the Term in a manner consistent with the functionality of the Services. If Customer uses the Services to delete any Customer Data during the Term and that Customer Data cannot be recovered by Customer, this use will constitute an Instruction to Google to delete the relevant Customer Data from Google's systems. Google will comply with this Instruction as soon as reasonably practicable and within a maximum period of 180 days, unless European Law requires storage, where European Data Protection Law applies, or applicable law requires storage, where any other Applicable Privacy Law applies.",
+          "clause_ref": "6.1 Deletion by Customer",
+          "source_url": "https://cloud.google.com/terms/data-processing-addendum",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "workspace",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, Google may engage Subprocessors, which the Customer authorizes, with written contracts, 30 days' notice of new ones and a right to object by terminating.",
+          "detail": "The addendum states that the Customer specifically authorizes the Subprocessors disclosed as of the effective date and generally authorizes new ones. It states that a Subprocessor may access and use Customer Data only to the extent required to perform the subcontracted obligations. A Customer may object within 90 days after notice by terminating the applicable agreement for convenience.",
+          "quote": "Customer specifically authorizes Google's engagement as Subprocessors of those entities disclosed as described in Section 11.2 (Information about Subprocessors) as of the Addendum Effective Date. In addition, without prejudice to Section 11.4 (Opportunity to Object to Subprocessors), Customer generally authorizes Google's engagement of other third parties as Subprocessors (\"New Subprocessors\").\nWhen engaging any Subprocessor, Google will: a. ensure via a written contract that: i. the Subprocessor only accesses and uses Customer Data to the extent required to perform the obligations subcontracted to it, and does so in accordance with the applicable Agreement (including this Addendum);\na. When Google engages any New Subprocessor during the Term, Google will, at least 30 days before the New Subprocessor starts processing any Customer Data, notify Customer of the engagement (including the name, location and activities of the New Subprocessor). b. Customer may, within 90 days after being notified of the engagement of a New Subprocessor, object by immediately terminating the applicable Agreement for convenience:",
+          "clause_ref": "11.1, 11.3, 11.4 Subprocessors",
+          "source_url": "https://cloud.google.com/terms/data-processing-addendum",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "workspace",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms state that Google does not assert ownership rights in new intellectual property created in the Generated Output.",
+          "detail": "The terms define Generated Output as the data or content generated or received by Customer or its End Users via Workspace Generative AI Services under the Customer's Workspace Account, and state that Generated Output is Customer Data. They also state that Workspace Generative AI Services may, in some scenarios, produce the same or similar Generated Output for multiple Customers.",
+          "quote": "'Generated Output' means the data or content generated or received by Customer or its End Users via Workspace Generative AI Services under the Customer's Workspace Account, as prompted by data or content submitted by them via those services. Generated Output is Customer Data. As between Customer and Google, Google does not assert any ownership rights in any new intellectual property created in the Generated Output.\n12.2 Similar Generated Output. Customer acknowledges that Workspace Generative AI Services may, in some scenarios, produce the same or similar Generated Output for multiple Customers.",
+          "clause_ref": "12.12, 12.2",
+          "source_url": "https://workspace.google.com/terms/service-terms/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "b8de95db8a2d9845ef7fb73323c41967b2cf1aa39c46a6b0eaacd6250cb7b3bc"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "workspace",
+          "category": "not_permitted",
+          "answer": "Generally, no, as between the parties the Customer retains all Intellectual Property Rights in Customer Data.",
+          "detail": "The agreement defines Customer Data, for Google Workspace Services, as data submitted, stored, sent or received via the Services by the Customer or its End Users. It states that Google retains all Intellectual Property Rights in the Services and Software.",
+          "quote": "for GWS Services or Cloud Identity Services, data submitted, stored, sent or received via the Services by Customer or its End Users.\nAs between the parties, Customer retains all Intellectual Property Rights in Customer Data and Customer Applications, and Google retains all Intellectual Property Rights in the Services and Software.",
+          "clause_ref": "Intellectual Property Rights; Definitions",
+          "source_url": "https://workspace.google.com/terms/premier_terms/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ad5d4620cd2276e8093fb29210285a011bdd22e70f5f56978e56c9d9831e2794"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "workspace",
+          "category": "permitted_default",
+          "answer": "Generally, yes, Google enables the Customer to access, rectify, restrict processing of and export Customer Data, including through deletion functionality.",
+          "detail": "The addendum states that this applies during the term and in a manner consistent with the functionality of the Services. It states that Google will enable the Customer to delete Customer Data during the term in a manner consistent with the functionality of the Services.",
+          "quote": "During the Term, Google will enable Customer, in a manner consistent with the functionality of the Services, to access, rectify and restrict processing of Customer Data, including via the deletion functionality provided by Google as described in Section 6.1 (Deletion by Customer), and to export Customer Data.\nGoogle will enable Customer to delete Customer Data during the Term in a manner consistent with the functionality of the Services.",
+          "clause_ref": "9.1 Access; Rectification; Restricted Processing; Portability",
+          "source_url": "https://cloud.google.com/terms/data-processing-addendum",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492"
+        }
+      ]
+    },
+    "gemini_api_free": {
+      "governing_document": [
+        {
+          "name": "Gemini API Additional Terms of Service",
+          "url": "https://ai.google.dev/gemini-api/terms"
+        },
+        {
+          "name": "Google Privacy Policy",
+          "url": "https://policies.google.com/privacy"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "output_ownership",
+          "tier": "gemini_api_free",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Google won't claim ownership over original content that some of the Services allow you to generate.",
+          "detail": "The terms state that you acknowledge Google may generate the same or similar content for others. They state that Google reserves all rights to do so.",
+          "quote": "Some of our Services allow you to generate original content. Google won't claim ownership over that content. You acknowledge that Google may generate the same or similar content for others and that we reserve all rights to do so.",
+          "clause_ref": "Use of Generated Content",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "gemini_api_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, content and responses are used to improve Google's products, except in the European Economic Area, Switzerland or the United Kingdom, where the Paid Services terms apply.",
+          "detail": "This applies to direct use of Google AI Studio and unpaid Gemini API quota. The notice states that in the European Economic Area, Switzerland, or the United Kingdom, the terms under \"How Google uses Your Data\" in \"Paid Services\" apply to all Services, including Google AI Studio and unpaid quota in the Gemini API, even though they are offered free of charge. The terms define Paid Services to include Google AI Studio access through an account with a Cloud Project that has an active Cloud Billing account, or a Workspace enterprise account.",
+          "quote": "When you use Unpaid Services, including, for example, Google AI Studio and the unpaid quota on Gemini API, Google uses the content you submit to the Services and any generated responses to provide, improve, and develop Google products and services and machine learning technologies, including Google's enterprise features, products, and services, consistent with our Privacy Policy.\nIf you're in the European Economic Area, Switzerland, or the United Kingdom, the terms under \"How Google uses Your Data\" in \"Paid Services\" apply to all Services, including Google AI Studio and unpaid quota in the Gemini API, even though they are offered free of charge.\nYour access to Google AI Studio is a \"Paid Service\" even when it is offered free of charge, as long as the account you are using to access Google AI Studio has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account. Your access to Gemini API is a \"Paid Service\" only when accessing the API through a Cloud Project associated with an active billing account.",
+          "clause_ref": "How Google Uses Your Data",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "gemini_api_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, content and responses are used to improve Google's products, except in the European Economic Area, Switzerland or the United Kingdom, where the Paid Services terms apply.",
+          "detail": "This applies to direct use of Google AI Studio and unpaid Gemini API quota. The notice states that in the European Economic Area, Switzerland, or the United Kingdom, the terms under \"How Google uses Your Data\" in \"Paid Services\" apply to all Services, including Google AI Studio and unpaid quota in the Gemini API, even though they are offered free of charge. The terms define Paid Services to include Google AI Studio access through an account with a Cloud Project that has an active Cloud Billing account, or a Workspace enterprise account.",
+          "quote": "When you use Unpaid Services, including, for example, Google AI Studio and the unpaid quota on Gemini API, Google uses the content you submit to the Services and any generated responses to provide, improve, and develop Google products and services and machine learning technologies, including Google's enterprise features, products, and services, consistent with our Privacy Policy.\nIf you're in the European Economic Area, Switzerland, or the United Kingdom, the terms under \"How Google uses Your Data\" in \"Paid Services\" apply to all Services, including Google AI Studio and unpaid quota in the Gemini API, even though they are offered free of charge.\nYour access to Google AI Studio is a \"Paid Service\" even when it is offered free of charge, as long as the account you are using to access Google AI Studio has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account. Your access to Gemini API is a \"Paid Service\" only when accessing the API through a Cloud Project associated with an active billing account.",
+          "clause_ref": "How Google Uses Your Data",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "gemini_api_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, human reviewers may read and annotate your API input and output.",
+          "detail": "The terms state that Google takes steps to protect your privacy as part of this process, including disconnecting this data from your Google Account, API key, and Cloud project before reviewers see or annotate it. They also state not to submit sensitive, confidential, or personal information to the Unpaid Services.",
+          "quote": "To help with quality and improve our products, human reviewers may read, annotate, and process your API input and output. Google takes steps to protect your privacy as part of this process. This includes disconnecting this data from your Google Account, API key, and Cloud project before reviewers see or annotate it. Do not submit sensitive, confidential, or personal information to the Unpaid Services.",
+          "clause_ref": "How Google Uses Your Data",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "gemini_api_free",
+          "category": "stated",
+          "answer": "Stored for thirty (30) days when you use Grounding with Google Search or Grounding with Google Maps.",
+          "detail": "For Grounding with Google Search, Google stores prompts, contextual information that you may provide, and output for thirty days for creating Grounded Results and Search Suggestions, and the stored information can be used for debugging and testing of systems that support the feature. For Grounding with Google Maps, the stored items are prompts, contextual information that you may provide, and generated content, for thirty days. The notice also states that tuning content may be retained in connection with your tuned models for purposes of re-tuning when supported models change.",
+          "quote": "when using Grounding with Google Search, Google will store prompts, contextual information that you may provide, and output for thirty (30) days for the purposes of creating Grounded Results and Search Suggestions and the stored information can be used for debugging and testing of systems that support Grounding with Google Search.\nYou acknowledge that it is reasonably necessary for Google to store prompts, contextual information that you may provide, and generated content for thirty (30) days for the purposes of creating Google Maps Grounded Results\nTuning content may be retained in connection with your tuned models for purposes of re-tuning when supported models change.",
+          "clause_ref": "Grounding with Google Search; Grounding with Google Maps; Unpaid Services: How Google Uses Your Data",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "gemini_api_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but the notice states this only for tuning content when you delete a tuned model.",
+          "detail": "The notice states that Google only uses content that you import or upload to its model tuning feature for that express purpose. It also states that tuning content may be retained in connection with your tuned models for purposes of re-tuning when supported models change.",
+          "quote": "Google only uses content that you import or upload to our model tuning feature for that express purpose. Tuning content may be retained in connection with your tuned models for purposes of re-tuning when supported models change. When you delete a tuned model, the related tuning content is also deleted.",
+          "clause_ref": "Unpaid Services: How Google Uses Your Data",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "gemini_api_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, in four stated cases: with your consent, with domain administrators, for external processing, and for legal reasons.",
+          "detail": "The Gemini API Additional Terms of Service do not have their own sharing clause for Unpaid Services, and the Unpaid Services data-use sentence states that Google's use is consistent with its Privacy Policy. The general Google Privacy Policy also states that Google may share non-personally identifiable information publicly and with its partners, like publishers, advertisers, developers, or rights holders.",
+          "quote": "We do not share your personal information with companies, organizations, or individuals outside of Google except in the following cases: With your consent ... With domain administrators ... For external processing ... For legal reasons ... We may share non-personally identifiable information publicly and with our partners — like publishers, advertisers, developers, or rights holders.",
+          "clause_ref": "Sharing your information",
+          "source_url": "https://policies.google.com/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0b19df541a48ed34490e7f48e3e8532162de7ddf4d68c6d894bd2e4d12a7f2ed"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "gemini_api_free",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        }
+      ]
+    },
+    "gemini_api_paid": {
+      "governing_document": [
+        {
+          "name": "Gemini API Additional Terms of Service",
+          "url": "https://ai.google.dev/gemini-api/terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "output_ownership",
+          "tier": "gemini_api_paid",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Google won't claim ownership over original content that some of the Services allow you to generate.",
+          "detail": "The terms state that you acknowledge Google may generate the same or similar content for others. They state that Google reserves all rights to do so.",
+          "quote": "Some of our Services allow you to generate original content. Google won't claim ownership over that content. You acknowledge that Google may generate the same or similar content for others and that we reserve all rights to do so.",
+          "clause_ref": "Use of Generated Content",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "gemini_api_paid",
+          "category": "not_permitted",
+          "answer": "Generally, no, Paid Services prompts and responses are not used to improve products.",
+          "detail": "The definition of Paid Services states that Google AI Studio access is a Paid Service, even when offered free of charge, as long as the account has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account. Gemini API access is a Paid Service only through a Cloud Project associated with an active billing account.",
+          "quote": "When you use Paid Services, including, for example, the paid quota of the Gemini API, Google doesn't use your prompts (including associated system instructions, cached content, and files such as images, videos, or documents) or responses to improve our products, and will process your prompts and responses in accordance with the Data Processing Addendum for Products Where Google is a Data Processor.\nYour access to Google AI Studio is a \"Paid Service\" even when it is offered free of charge, as long as the account you are using to access Google AI Studio has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account. Your access to Gemini API is a \"Paid Service\" only when accessing the API through a Cloud Project associated with an active billing account.",
+          "clause_ref": "How Google Uses Your Data",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "gemini_api_paid",
+          "category": "not_permitted",
+          "answer": "Generally, no, Paid Services prompts and responses are not used to improve products.",
+          "detail": "The definition of Paid Services states that Google AI Studio access is a Paid Service, even when offered free of charge, as long as the account has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account. Gemini API access is a Paid Service only through a Cloud Project associated with an active billing account.",
+          "quote": "When you use Paid Services, including, for example, the paid quota of the Gemini API, Google doesn't use your prompts (including associated system instructions, cached content, and files such as images, videos, or documents) or responses to improve our products, and will process your prompts and responses in accordance with the Data Processing Addendum for Products Where Google is a Data Processor.\nYour access to Google AI Studio is a \"Paid Service\" even when it is offered free of charge, as long as the account you are using to access Google AI Studio has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account. Your access to Gemini API is a \"Paid Service\" only when accessing the API through a Cloud Project associated with an active billing account.",
+          "clause_ref": "How Google Uses Your Data",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "gemini_api_paid",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "gemini_api_paid",
+          "category": "stated",
+          "answer": "Prompts and responses are logged for a limited period of time, solely to detect and prevent Prohibited Use Policy violations and for any required legal or regulatory disclosures.",
+          "detail": "The logging is described as stored transiently or cached, and is for detecting and preventing violations of the Prohibited Use Policy and for any required legal or regulatory disclosures. The terms also state that when using Grounding with Google Search, Google will store prompts, contextual information that you may provide, and output for thirty (30) days, and that this processing for debugging and testing of systems is in accordance with the Data Processing Addendum when using paid quota.",
+          "quote": "For Paid Services, Google logs prompts and responses for a limited period of time, solely for detecting and preventing violations of the Prohibited Use Policy to maintain the safety and security of the Services, and any required legal or regulatory disclosures. This data may be stored transiently or cached in any country in which Google or its agents maintain facilities.\nIn addition to the general terms above (\"How Google Uses Your Data\" under \"Unpaid Services\" and \"Paid Services\"), when using Grounding with Google Search, Google will store prompts, contextual information that you may provide, and output for thirty (30) days for the purposes of creating Grounded Results and Search Suggestions and the stored information can be used for debugging and testing of systems that support Grounding with Google Search. When using Grounding with Google Search via paid quota of Gemini API, this processing for debugging and testing of systems is in accordance with the Data Processing Addendum for Products Where Google is a Data Processor.",
+          "clause_ref": "How Google Uses Your Data; Grounding with Google Search",
+          "source_url": "https://ai.google.dev/gemini-api/terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "gemini_api_paid",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "gemini_api_paid",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "gemini_api_paid",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        }
+      ]
+    },
+    "enterprise": {
+      "governing_document": [
+        {
+          "name": "Google Cloud Platform Service Specific Terms",
+          "url": "https://cloud.google.com/terms/service-terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you give prior permission or instruction.",
+          "detail": "This is a contractual restriction in section 18 of Google Cloud's Service Specific Terms. The clause refers to Customer Data and covers training or fine-tuning of any AI/ML models.",
+          "quote": "18. Training Restriction (formerly Section 17 (Training Restriction)). Google will not use Customer Data to train or fine-tune any AI/ML models without Customer's prior permission or instruction.",
+          "clause_ref": "18",
+          "source_url": "https://cloud.google.com/terms/service-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c4386d19bb881ea8fa97ef8cfaf51eb54a0ec67b47e8f5a688bca867b0ecf9f8"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you give prior permission or instruction.",
+          "detail": "The clause restricts use of Customer Data. A separate clause states that Generated Output is Customer Data.",
+          "quote": "18. Training Restriction (formerly Section 17 (Training Restriction)). Google will not use Customer Data to train or fine-tune any AI/ML models without Customer's prior permission or instruction.\nDefinition. \"Generated Output\" means the data or content generated by a Generative AI Service prompted by Customer Data. Generated Output is Customer Data.",
+          "clause_ref": "18, 20.a",
+          "source_url": "https://cloud.google.com/terms/service-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c4386d19bb881ea8fa97ef8cfaf51eb54a0ec67b47e8f5a688bca867b0ecf9f8"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "enterprise",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "enterprise",
+          "category": "stated",
+          "answer": "Absent the customer's prior permission or instruction, prompts are not stored outside the customer's account longer than reasonably necessary to create the output and the Generated Output is not stored there, with stated exceptions for Grounding with Google Search logs (up to three days) and Google Maps grounding (30 days).",
+          "detail": "The time qualifier in the clause attaches to the prompts, not to the Generated Output. For Grounding with Google Search, the terms state that queries derived from End User prompts and contextual information may be stored for up to three (3) days for debugging. For Grounding with Google Maps, the terms state that prompts, contextual information and Generated Output may be stored for thirty (30) days for debugging and testing.",
+          "quote": "Absent Customer's prior permission or instruction, Google will not store outside Customer's Account (i) Customer Data prompted to a Generative AI Service for longer than is reasonably necessary to create the Generated Output, or (ii) the Generated Output.\nCustomer acknowledges that it is reasonably necessary for Google to collect and store logs, which contains the following Customer Data: queries derived from End User prompts and contextual information that Customer may provide along with the prompts that are not associated with any Customer or its End Users for up to three (3) days\nCustomer acknowledges that it is reasonably necessary for Google to store prompts, contextual information that Customer may provide, and Generated Output for thirty (30) days for the purposes of creating Google Maps Grounded Results",
+          "clause_ref": "20.h; 20.k(ii); 20.m(ii)",
+          "source_url": "https://cloud.google.com/terms/service-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c4386d19bb881ea8fa97ef8cfaf51eb54a0ec67b47e8f5a688bca867b0ecf9f8"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "enterprise",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "enterprise",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, Generated Output is classified as your data, and Google asserts no ownership rights.",
+          "detail": "Generated Output is explicitly defined as Customer Data. Google states it does not assert ownership rights in any new intellectual property created in it.",
+          "quote": "Definition. \"Generated Output\" means the data or content generated by a Generative AI Service prompted by Customer Data. Generated Output is Customer Data. As between Customer and Google, Google does not assert any ownership rights in any new intellectual property created in the Generated Output.",
+          "clause_ref": "20.a",
+          "source_url": "https://cloud.google.com/terms/service-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c4386d19bb881ea8fa97ef8cfaf51eb54a0ec67b47e8f5a688bca867b0ecf9f8"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "enterprise",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "https://support.google.com/gemini/answer/13594961": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c",
+    "https://policies.google.com/privacy": "0b19df541a48ed34490e7f48e3e8532162de7ddf4d68c6d894bd2e4d12a7f2ed",
+    "https://policies.google.com/terms": "45fc5c0b42052d5a52aa057e3ee95935b221864f63493fb699cf60ba8246db14",
+    "https://workspace.google.com/terms/premier_terms/": "ad5d4620cd2276e8093fb29210285a011bdd22e70f5f56978e56c9d9831e2794",
+    "https://workspace.google.com/terms/service-terms/": "b8de95db8a2d9845ef7fb73323c41967b2cf1aa39c46a6b0eaacd6250cb7b3bc",
+    "https://cloud.google.com/terms/data-processing-addendum": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492",
+    "https://ai.google.dev/gemini-api/terms": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522",
+    "https://cloud.google.com/terms/service-terms": "c4386d19bb881ea8fa97ef8cfaf51eb54a0ec67b47e8f5a688bca867b0ecf9f8"
+  },
+  "snapshots": {
+    "https://support.google.com/gemini/answer/13594961": {
+      "url": "https://support.google.com/gemini/answer/13594961",
+      "hash": "f34cfe356a59f1f7ec1a577e491767a1ecf7aa9a687eef9a66f2d7ba02f9ba7c",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://support.google.com/gemini/answer/13594961",
+      "scope": "full",
+      "version_marker": "Last updated: December 2, 2026"
+    },
+    "https://policies.google.com/privacy": {
+      "url": "https://policies.google.com/privacy",
+      "hash": "0b19df541a48ed34490e7f48e3e8532162de7ddf4d68c6d894bd2e4d12a7f2ed",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://policies.google.com/privacy",
+      "scope": "full",
+      "version_marker": "Effective November 30, 2026"
+    },
+    "https://policies.google.com/terms": {
+      "url": "https://policies.google.com/terms",
+      "hash": "45fc5c0b42052d5a52aa057e3ee95935b221864f63493fb699cf60ba8246db14",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://policies.google.com/terms",
+      "scope": "full",
+      "version_marker": "Effective July 30, 2026"
+    },
+    "https://workspace.google.com/terms/premier_terms/": {
+      "url": "https://workspace.google.com/terms/premier_terms/",
+      "hash": "ad5d4620cd2276e8093fb29210285a011bdd22e70f5f56978e56c9d9831e2794",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://workspace.google.com/terms/premier_terms/",
+      "scope": "full",
+      "version_marker": "Last modified: November 18, 2026"
+    },
+    "https://workspace.google.com/terms/service-terms/": {
+      "url": "https://workspace.google.com/terms/service-terms/",
+      "hash": "b8de95db8a2d9845ef7fb73323c41967b2cf1aa39c46a6b0eaacd6250cb7b3bc",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://workspace.google.com/terms/service-terms/",
+      "scope": "full",
+      "version_marker": "Last modified: October 12, 2026"
+    },
+    "https://cloud.google.com/terms/data-processing-addendum": {
+      "url": "https://cloud.google.com/terms/data-processing-addendum",
+      "hash": "a07dbaaa66cf7c761db4ff3678278a1b14a16805e7144e36977c27ee32d08492",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://cloud.google.com/terms/data-processing-addendum",
+      "scope": "full",
+      "version_marker": ""
+    },
+    "https://ai.google.dev/gemini-api/terms": {
+      "url": "https://ai.google.dev/gemini-api/terms",
+      "hash": "7555becafb4f136688c9ec9ff30e1edacdb9f59c50a24d8f0e990ad8fd69e522",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://ai.google.dev/gemini-api/terms",
+      "scope": "full",
+      "version_marker": "Effective March 23, 2026"
+    },
+    "https://cloud.google.com/terms/service-terms": {
+      "url": "https://cloud.google.com/terms/service-terms",
+      "hash": "c4386d19bb881ea8fa97ef8cfaf51eb54a0ec67b47e8f5a688bca867b0ecf9f8",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://cloud.google.com/terms/service-terms",
+      "scope": "full",
+      "version_marker": ""
+    }
+  },
+  "retrieved_at": "2026-11-30",
+  "verification_summary": {
+    "total": 53,
+    "failed": 0,
+    "failed_dimensions": []
+  }
+}

@@ -1,0 +1,669 @@
+{
+  "provider": "copilot",
+  "tiers": {
+    "copilot_free": {
+      "governing_document": [
+        {
+          "name": "Microsoft Services Agreement",
+          "url": "https://www.microsoft.com/en-us/servicesagreement"
+        },
+        {
+          "name": "Copilot Terms of Use",
+          "url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse"
+        },
+        {
+          "name": "Microsoft Privacy Statement",
+          "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the terms say Microsoft may use Your Content, meaning prompts and responses, to operate Copilot and improve it.",
+          "detail": "The terms define Your Content as the Prompts and Responses that are part of your conversations with Copilot. They state that this does not mean Microsoft can use it however it wants, that the Microsoft Privacy Statement explains how Microsoft uses Your Content, and that the privacy options in Copilot give you control over some of those uses.",
+          "quote": "“Your Content” means the Prompts and Responses that are part of your conversations with Copilot, but it doesn’t include any content we separately own.\nWe don’t own Your Content, but we may use Your Content to operate Copilot and improve it.\nBut that doesn’t mean we can use it however we want. The Microsoft Privacy Statement explains how we use Your Content, and the privacy options in Copilot give you control over some of those uses.",
+          "clause_ref": "Definitions; Ownership of Content",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the agreement says you grant Microsoft a license to use Your Content to provide the Services, protect you and the Services, and improve Microsoft products and services.",
+          "detail": "The agreement describes the license as worldwide and royalty-free, and gives examples of using Your Content: to make copies of, retain, transmit, reformat, display, and distribute it on the Services. It does not mention training either way.",
+          "quote": "To the extent necessary to provide the Services to you and others, to protect you and the Services, and to improve Microsoft products and services, you grant to Microsoft a worldwide and royalty-free intellectual property license to use Your Content, for example, to make copies of, retain, transmit, reformat, display, and distribute via communication tools Your Content on the Services.",
+          "clause_ref": "2.b (Your Content)",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the statement says Microsoft Copilot uses prompts and related data to provide and improve services, including relevant advertising.",
+          "detail": "The statement says you can manage your prompt history in product and on the Microsoft Privacy Dashboard, and adjust your location, language, and other privacy settings in product. It also says conversation data is used to monitor performance, troubleshoot and fix bugs and issues, prevent abuse, and provide and improve Microsoft Copilot.",
+          "quote": "Microsoft Copilot also uses prompts and related data to provide and improve services, including relevant advertising. You can manage your prompt history in product and on the Microsoft Privacy Dashboard, and can adjust your location, language, and other additional privacy settings in product.\nWe also use your conversation data to monitor performance, troubleshoot and fix bugs and issues, prevent abuse, and to provide and improve Microsoft Copilot.",
+          "clause_ref": "Artificial Intelligence and Copilot capabilities",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the terms say Microsoft may use Your Content, meaning prompts and responses, to operate Copilot and improve it.",
+          "detail": "The terms define Your Content as the Prompts and Responses that are part of your conversations with Copilot. They state that this does not mean Microsoft can use it however it wants, that the Microsoft Privacy Statement explains how Microsoft uses Your Content, and that the privacy options in Copilot give you control over some of those uses.",
+          "quote": "“Your Content” means the Prompts and Responses that are part of your conversations with Copilot, but it doesn’t include any content we separately own.\nWe don’t own Your Content, but we may use Your Content to operate Copilot and improve it.\nBut that doesn’t mean we can use it however we want. The Microsoft Privacy Statement explains how we use Your Content, and the privacy options in Copilot give you control over some of those uses.",
+          "clause_ref": "Definitions; Ownership of Content",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the agreement says you grant Microsoft a license to use Your Content to provide the Services, protect you and the Services, and improve Microsoft products and services.",
+          "detail": "The agreement describes the license as worldwide and royalty-free, and gives examples of using Your Content: to make copies of, retain, transmit, reformat, display, and distribute it on the Services. It does not mention training either way.",
+          "quote": "To the extent necessary to provide the Services to you and others, to protect you and the Services, and to improve Microsoft products and services, you grant to Microsoft a worldwide and royalty-free intellectual property license to use Your Content, for example, to make copies of, retain, transmit, reformat, display, and distribute via communication tools Your Content on the Services.",
+          "clause_ref": "2.b (Your Content)",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the statement says Microsoft Copilot uses prompts and related data to provide and improve services, including relevant advertising.",
+          "detail": "The statement says you can manage your prompt history in product and on the Microsoft Privacy Dashboard, and adjust your location, language, and other privacy settings in product. It also says conversation data is used to monitor performance, troubleshoot and fix bugs and issues, prevent abuse, and provide and improve Microsoft Copilot.",
+          "quote": "Microsoft Copilot also uses prompts and related data to provide and improve services, including relevant advertising. You can manage your prompt history in product and on the Microsoft Privacy Dashboard, and can adjust your location, language, and other additional privacy settings in product.\nWe also use your conversation data to monitor performance, troubleshoot and fix bugs and issues, prevent abuse, and to provide and improve Microsoft Copilot.",
+          "clause_ref": "Artificial Intelligence and Copilot capabilities",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "copilot_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the terms state Copilot may include manual (human) processing of data.",
+          "detail": "The terms state that Copilot may include both automated and manual (human) processing of data. They add that you shouldn't share any information with Copilot that you don't want Microsoft to review.",
+          "quote": "Copilot may include both automated and manual (human) processing of data. You shouldn’t share any information with Copilot that you don’t want us to review.",
+          "clause_ref": "Important Disclosures & Warnings",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "copilot_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, inputs and outputs are processed and stored to monitor for abusive or harmful use.",
+          "detail": "The Services Agreement states this as part of providing the AI services. It refers to monitoring for and preventing abusive or harmful uses or outputs of the service.",
+          "quote": "As part of providing the AI services, Microsoft will process and store your inputs to the service as well as output from the service, for purposes of monitoring for and preventing abusive or harmful uses or outputs of the service.",
+          "clause_ref": "AI Services, v",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "copilot_free",
+          "category": "stated",
+          "answer": "Personal data is retained for as long as necessary to provide the products and services and for other legitimate purposes; actual retention periods can vary significantly.",
+          "detail": "The statement lists the other legitimate purposes as operating the business, meeting contractual and legal obligations, improving and developing products and services, protecting the safety and security of systems and customers, and resolving disputes. It states that these needs can vary for different data types and the context of use.",
+          "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request. We also retain personal data for other legitimate purposes such as operating our business, meeting our contractual and legal obligations, improving and developing our products and services, protecting the safety and security of our systems and customers, and resolving disputes. Because these needs can vary for different data types and the context of our interactions with you or your use of our products, actual retention periods can vary significantly.",
+          "clause_ref": "Our retention of personal data",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "copilot_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, if you are signed into Microsoft Copilot with your Microsoft account, you can delete Copilot activity history from your privacy dashboard.",
+          "detail": "The statement says you can view, access, export and delete Copilot activity history from your privacy dashboard. It also says you can use in-product controls to manage your data within the Microsoft Copilot website.",
+          "quote": "If you are signed into Microsoft Copilot with your Microsoft account, you can view, access, export and delete Copilot activity history from your privacy dashboard. You can also use in-product controls to manage your data within the Microsoft Copilot website",
+          "clause_ref": "How to access and control your personal data",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, with your consent, to complete a transaction, when required by law, and with affiliates and vendors working on Microsoft's behalf.",
+          "detail": "The statement lists these reasons for disclosing personal data: with your consent, to complete any transaction or provide any product you have requested or authorized, or as needed for the purposes described in its How we use personal data section; when required by law or to respond to legal process, and to protect customers, safety, security, and Microsoft and its customers' rights and property; and to Microsoft-controlled affiliates and subsidiaries and to vendors working on its behalf. For Microsoft Copilot in third-party products and services, it says the third party's privacy policies and data processing activities may also apply.",
+          "quote": "Microsoft discloses your personal data with your consent, to complete any transaction or provide any product you have requested or authorized, or as needed to carry out any other purpose described in the How we use personal data section. We also disclose personal data when required by law or to respond to legal process, and to protect customers, safety, security, and Microsoft and its customers’ rights and property. We provide data to Microsoft-controlled affiliates and subsidiaries and to vendors working on our behalf.\nIf you use Microsoft Copilot in third-party products and services, such as messaging platforms, Microsoft processes your data as described here, but the third party’s privacy policies and data processing activities may also apply.",
+          "clause_ref": "Reasons we disclose personal data; Artificial Intelligence and Copilot capabilities",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "copilot_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, when you buy through Copilot, information may be sent to the merchant, payment processors, or other third parties needed to complete the purchase.",
+          "detail": "The terms state that you authorize each Merchant to share with Microsoft information about you and your purchase. They also state that Microsoft collects, stores, uses, and shares your personal information, including your payment information and purchases you make, in accordance with the Microsoft Privacy Statement.",
+          "quote": "We collect, store, use, and share your personal information, including your payment information and purchases you make, in accordance with the Microsoft Privacy Statement. You authorize each Merchant to share with us information about you and your purchase, and for us to send information (including your personal information and transaction details) to the Merchant, the Merchant’s payment processor, our payment processor, or other third party necessary to complete your purchase.",
+          "clause_ref": "Shopping Experiences",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "copilot_free",
+          "category": "not_permitted",
+          "answer": "Generally, no, Microsoft does not claim ownership of your content.",
+          "detail": "The Services Agreement states that you need to make your own determination regarding the intellectual property rights you have in output content and its usability. It says to take into account, among other things, your usage scenario(s) and the laws of the relevant jurisdiction.",
+          "quote": "Microsoft doesn't claim ownership of any content you provide, post, input, or submit to, or receive from, the AI services (including feedback and suggestions). You'll need to make your own determination regarding the intellectual property rights you have in output content and its usability, taking into account, among other things, your usage scenario(s) and the laws of the relevant jurisdiction.",
+          "clause_ref": "AI Services, vi",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "copilot_free",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Microsoft does not own Your Content, but may use it to operate Copilot and improve it.",
+          "detail": "The terms define Your Content as the Prompts and Responses that are part of your conversations with Copilot. They state that by using Copilot you grant Microsoft permission to use Your Content, including to copy, distribute, transmit, publicly display, publicly perform, edit, translate, and reformat it, and to give those same rights to others who work on its behalf.",
+          "quote": "“Your Content” means the Prompts and Responses that are part of your conversations with Copilot, but it doesn’t include any content we separately own.\nWe don’t own Your Content, but we may use Your Content to operate Copilot and improve it. By using Copilot, you grant us permission to use Your Content, which means we can copy, distribute, transmit, publicly display, publicly perform, edit, translate, and reformat it, and we can give those same rights to others who work on our behalf.",
+          "clause_ref": "Definitions; Ownership of Content",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "copilot_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the statement names in-product Copilot settings and the privacy dashboard for managing your data.",
+          "detail": "The statement says you can manage your memories and control personalization features using the settings in Microsoft Copilot at any time. It says you can manage your prompt history in product and on the Microsoft Privacy Dashboard, and adjust your location, language, and other additional privacy settings in product. It also says you can view, access, export and delete Copilot activity history from your privacy dashboard.",
+          "quote": "You can manage your memories and control personalization features using the settings in Microsoft Copilot at any time.\nMicrosoft Copilot also uses prompts and related data to provide and improve services, including relevant advertising. You can manage your prompt history in product and on the Microsoft Privacy Dashboard, and can adjust your location, language, and other additional privacy settings in product.\nIf you are signed into Microsoft Copilot with your Microsoft account, you can view, access, export and delete Copilot activity history from your privacy dashboard. You can also use in-product controls to manage your data within the Microsoft Copilot website",
+          "clause_ref": "Artificial Intelligence and Copilot capabilities; How to access and control your personal data",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        }
+      ]
+    },
+    "copilot_personal": {
+      "governing_document": [
+        {
+          "name": "Microsoft Services Agreement",
+          "url": "https://www.microsoft.com/en-us/servicesagreement"
+        },
+        {
+          "name": "Copilot Terms of Use",
+          "url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse"
+        },
+        {
+          "name": "Microsoft Privacy Statement",
+          "url": "https://www.microsoft.com/en-us/privacy/privacystatement"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_personal",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the terms say Microsoft may use Your Content, meaning prompts and responses, to operate Copilot and improve it.",
+          "detail": "The terms define Your Content as the Prompts and Responses that are part of your conversations with Copilot. They state that this does not mean Microsoft can use it however it wants, that the Microsoft Privacy Statement explains how Microsoft uses Your Content, and that the privacy options in Copilot give you control over some of those uses.",
+          "quote": "“Your Content” means the Prompts and Responses that are part of your conversations with Copilot, but it doesn’t include any content we separately own.\nWe don’t own Your Content, but we may use Your Content to operate Copilot and improve it.\nBut that doesn’t mean we can use it however we want. The Microsoft Privacy Statement explains how we use Your Content, and the privacy options in Copilot give you control over some of those uses.",
+          "clause_ref": "Definitions; Ownership of Content",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_personal",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the agreement says you grant Microsoft a license to use Your Content to provide the Services, protect you and the Services, and improve Microsoft products and services.",
+          "detail": "The agreement describes the license as worldwide and royalty-free, and gives examples of using Your Content: to make copies of, retain, transmit, reformat, display, and distribute it on the Services. It does not mention training either way.",
+          "quote": "To the extent necessary to provide the Services to you and others, to protect you and the Services, and to improve Microsoft products and services, you grant to Microsoft a worldwide and royalty-free intellectual property license to use Your Content, for example, to make copies of, retain, transmit, reformat, display, and distribute via communication tools Your Content on the Services.",
+          "clause_ref": "2.b (Your Content)",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "copilot_personal",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the terms say Microsoft may use Your Content, meaning prompts and responses, to operate Copilot and improve it.",
+          "detail": "The terms define Your Content as the Prompts and Responses that are part of your conversations with Copilot. They state that this does not mean Microsoft can use it however it wants, that the Microsoft Privacy Statement explains how Microsoft uses Your Content, and that the privacy options in Copilot give you control over some of those uses.",
+          "quote": "“Your Content” means the Prompts and Responses that are part of your conversations with Copilot, but it doesn’t include any content we separately own.\nWe don’t own Your Content, but we may use Your Content to operate Copilot and improve it.\nBut that doesn’t mean we can use it however we want. The Microsoft Privacy Statement explains how we use Your Content, and the privacy options in Copilot give you control over some of those uses.",
+          "clause_ref": "Definitions; Ownership of Content",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "copilot_personal",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the agreement says you grant Microsoft a license to use Your Content to provide the Services, protect you and the Services, and improve Microsoft products and services.",
+          "detail": "The agreement describes the license as worldwide and royalty-free, and gives examples of using Your Content: to make copies of, retain, transmit, reformat, display, and distribute it on the Services. It does not mention training either way.",
+          "quote": "To the extent necessary to provide the Services to you and others, to protect you and the Services, and to improve Microsoft products and services, you grant to Microsoft a worldwide and royalty-free intellectual property license to use Your Content, for example, to make copies of, retain, transmit, reformat, display, and distribute via communication tools Your Content on the Services.",
+          "clause_ref": "2.b (Your Content)",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "copilot_personal",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the terms state Copilot may include manual (human) processing of data.",
+          "detail": "The terms add that you shouldn't share any information with Copilot that you don't want Microsoft to review. The Copilot Terms of Use state that they apply to conversations you have with Copilot through other Microsoft apps and websites, including Microsoft 365 apps.",
+          "quote": "Copilot may include both automated and manual (human) processing of data. You shouldn’t share any information with Copilot that you don’t want us to review.\nConversations you have with Copilot through other Microsoft apps and websites, including Microsoft 365 apps.",
+          "clause_ref": "Important Disclosures & Warnings; When & Where These Terms Apply",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "copilot_personal",
+          "category": "permitted_default",
+          "answer": "Generally, yes, inputs and outputs are processed and stored to monitor for abusive or harmful use.",
+          "detail": "The Services Agreement states this as part of providing the AI services. It refers to monitoring for and preventing abusive or harmful uses or outputs of the service.",
+          "quote": "As part of providing the AI services, Microsoft will process and store your inputs to the service as well as output from the service, for purposes of monitoring for and preventing abusive or harmful uses or outputs of the service.",
+          "clause_ref": "AI Services, v",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "copilot_personal",
+          "category": "stated",
+          "answer": "Personal data is retained for as long as necessary to provide the products and services and for other legitimate purposes; actual retention periods can vary significantly.",
+          "detail": "The statement lists the other legitimate purposes as operating the business, meeting contractual and legal obligations, improving and developing products and services, protecting the safety and security of systems and customers, and resolving disputes. It states that these needs can vary for different data types and the context of use.",
+          "quote": "Microsoft retains personal data for as long as necessary to provide the products and services you use and to fulfill the transactions you request. We also retain personal data for other legitimate purposes such as operating our business, meeting our contractual and legal obligations, improving and developing our products and services, protecting the safety and security of our systems and customers, and resolving disputes. Because these needs can vary for different data types and the context of our interactions with you or your use of our products, actual retention periods can vary significantly.",
+          "clause_ref": "Our retention of personal data",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "copilot_personal",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "copilot_personal",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, with your consent, to complete a transaction, when required by law, and with affiliates and vendors working on Microsoft's behalf.",
+          "detail": "The statement lists these reasons for disclosing personal data: with your consent, to complete any transaction or provide any product you have requested or authorized, or as needed for the purposes described in its How we use personal data section; when required by law or to respond to legal process, and to protect customers, safety, security, and Microsoft and its customers' rights and property; and to Microsoft-controlled affiliates and subsidiaries and to vendors working on its behalf. The statement says it applies to Microsoft products generally.",
+          "quote": "Microsoft discloses your personal data with your consent, to complete any transaction or provide any product you have requested or authorized, or as needed to carry out any other purpose described in the How we use personal data section. We also disclose personal data when required by law or to respond to legal process, and to protect customers, safety, security, and Microsoft and its customers’ rights and property. We provide data to Microsoft-controlled affiliates and subsidiaries and to vendors working on our behalf.",
+          "clause_ref": "Reasons we disclose personal data",
+          "source_url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "copilot_personal",
+          "category": "not_permitted",
+          "answer": "Generally, no, Microsoft does not claim ownership of your content.",
+          "detail": "The Services Agreement states that you need to make your own determination regarding the intellectual property rights you have in output content and its usability. It says to take into account, among other things, your usage scenario(s) and the laws of the relevant jurisdiction.",
+          "quote": "Microsoft doesn't claim ownership of any content you provide, post, input, or submit to, or receive from, the AI services (including feedback and suggestions). You'll need to make your own determination regarding the intellectual property rights you have in output content and its usability, taking into account, among other things, your usage scenario(s) and the laws of the relevant jurisdiction.",
+          "clause_ref": "AI Services, vi",
+          "source_url": "https://www.microsoft.com/en-us/servicesagreement",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "copilot_personal",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Microsoft does not own Your Content, but may use it to operate Copilot and improve it.",
+          "detail": "The terms define Your Content as the Prompts and Responses that are part of your conversations with Copilot. They state that by using Copilot you grant Microsoft permission to use Your Content, including to copy, distribute, transmit, publicly display, publicly perform, edit, translate, and reformat it, and to give those same rights to others who work on its behalf.",
+          "quote": "“Your Content” means the Prompts and Responses that are part of your conversations with Copilot, but it doesn’t include any content we separately own.\nWe don’t own Your Content, but we may use Your Content to operate Copilot and improve it. By using Copilot, you grant us permission to use Your Content, which means we can copy, distribute, transmit, publicly display, publicly perform, edit, translate, and reformat it, and we can give those same rights to others who work on our behalf.",
+          "clause_ref": "Definitions; Ownership of Content",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "copilot_personal",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        }
+      ]
+    },
+    "copilot_enterprise": {
+      "governing_document": [
+        {
+          "name": "Product Terms: Universal License Terms for Online Services",
+          "url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all"
+        },
+        {
+          "name": "Product Terms: Microsoft 365",
+          "url": "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/EAEAS"
+        },
+        {
+          "name": "Data Protection Addendum (DPA)",
+          "url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless pursuant to the Customer's documented instructions.",
+          "detail": "The terms say Microsoft Generative AI Services will not use Customer Data to train any generative AI foundation model, except pursuant to the Customer's documented instructions. The sentence refers to any generative AI foundation model.",
+          "quote": "Microsoft Generative AI Services will not use Customer Data to train any generative AI foundation model, except pursuant to Customer’s documented instructions.",
+          "clause_ref": "Microsoft Generative AI Services: Use of Content for Training",
+          "source_url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c898d9600d3f26feab396482a0e24851d928ea0606bc6c33ca08eefa9fca03f1"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, query data sent from Entra ID-authenticated use of Microsoft 365 Copilot to Bing is not used to train generative AI foundation models.",
+          "detail": "The term applies to web query functionality, queries, or other data sent from Entra ID-authenticated use of Microsoft 365 Copilot and Microsoft 365 Copilot Chat to Bing. It applies if permitted by the Customer, where users may elect to use web query functionality.",
+          "quote": "If permitted by Customer, users may elect to use web query functionality optionally available through Bing as a connected service subject to the “Bing” terms of use set forth in the Universal Terms for Online Services. Notwithstanding the foregoing, any terms applicable to the web query functionality, queries, or other data (including any Personal Data) (“Query Data”) sent from Entra ID-authenticated use of Microsoft 365 Copilot and Microsoft 365 Copilot Chat to Bing are subject to the following terms:\nQuery Data is not used to train generative AI foundation models",
+          "clause_ref": "Microsoft 365 Copilot and Microsoft 365 Copilot Chat Data Handling: Query Data",
+          "source_url": "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/EAEAS",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f91706d7b3a9fa42a2fbf577affaea629cf9b9229f1be35cd89f94594c084161"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, Microsoft will not use Customer Data for user profiling, advertising, or market research aimed at creating new functionalities, services, or products, unless in accordance with the Customer's documented instructions.",
+          "detail": "The DPA states that this applies when providing Products and Services. It also states that Microsoft will use and process Customer Data only to provide the Products and Services in accordance with the Customer's documented instructions and for business operations incident to providing them.",
+          "quote": "Microsoft will use and otherwise process Customer Data, Professional Services Data, and Personal Data only as described and subject to the limitations provided below (a) to provide Customer the Products and Services in accordance with Customer’s documented instructions and (b) for business operations incident to providing the Products and Services to Customer.\nWhen providing Products and Services, Microsoft will not use or otherwise process Customer Data, Professional Services Data, or Personal Data for: (a) user profiling, (b) advertising or similar commercial purposes, or (c) market research aimed at creating new functionalities, services, or products or any other purpose, unless such use or processing is in accordance with Customer’s documented instructions.",
+          "clause_ref": "Nature of Data Processing; Ownership",
+          "source_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless pursuant to the Customer's documented instructions, and Output Content is Customer Data.",
+          "detail": "The terms say Microsoft Generative AI Services will not use Customer Data to train any generative AI foundation model, except pursuant to the Customer's documented instructions. They also say Output Content is Customer Data and that Microsoft does not own the Customer's Output Content.",
+          "quote": "Microsoft Generative AI Services will not use Customer Data to train any generative AI foundation model, except pursuant to Customer’s documented instructions.\nOutput Content is Customer Data. Microsoft does not own Customer's Output Content.",
+          "clause_ref": "Microsoft Generative AI Services: Use of Content for Training; Output Content",
+          "source_url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c898d9600d3f26feab396482a0e24851d928ea0606bc6c33ca08eefa9fca03f1"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, the DPA states there is no standing access by Microsoft personnel to Customer Data, and any required access is for a limited time.",
+          "detail": "The DPA states that access to Customer Data required for service operations is for an appropriate purpose and approved with management oversight, and that role-based access controls and least privilege access mechanisms are employed. The no-standing-access statement is made for Core Online Services and Professional Services.",
+          "quote": "Microsoft employs least privilege access mechanisms to control access to Customer Data and Professional Services Data (including any Personal Data therein). Role-based access controls are employed to ensure that access to Customer Data and Professional Services Data required for service operations is for an appropriate purpose and approved with management oversight. For Core Online Services and Professional Services, Microsoft maintains Access Control mechanisms described in the table entitled “Security Measures” in Appendix A; and there is no standing access by Microsoft personnel to Customer Data, and any required access is for a limited time.",
+          "clause_ref": "Data Security: Data Access",
+          "source_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "copilot_enterprise",
+          "category": "stated",
+          "answer": "Customer Data stored in Online Services is retained in a limited function account for 90 days after the subscription expires or is terminated, then deleted within an additional 90 days.",
+          "detail": "The DPA states that this retention is so that the Customer may extract the data, and that it does not apply to free trials and LinkedIn services. It states that during the subscription the Customer has the ability to access, extract and delete Customer Data stored in each Online Service.",
+          "quote": "Except for free trials and LinkedIn services, Microsoft will retain Customer Data that remains stored in Online Services in a limited function account for 90 days after expiration or termination of Customer’s subscription so that Customer may extract the data. After the 90-day retention period ends, Microsoft will disable Customer’s account and delete the Customer Data and Personal Data stored in Online Services within an additional 90 days, unless authorized under this DPA to retain such data.",
+          "clause_ref": "Data Retention and Deletion",
+          "source_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "copilot_enterprise",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the Customer can delete Customer Data stored in each Online Service during the subscription.",
+          "detail": "After termination, the DPA states that Microsoft will disable the Customer's account after the 90-day retention period and delete the Customer Data and Personal Data stored in Online Services within an additional 90 days, unless authorized under the DPA to retain such data. It states that Microsoft has no liability for the deletion of Customer Data as described in that section.",
+          "quote": "At all times during the term of Customer’s subscription or the applicable Professional Services engagement, Customer will have the ability to access, extract and delete Customer Data stored in each Online Service and Professional Services Data.\nAfter the 90-day retention period ends, Microsoft will disable Customer’s account and delete the Customer Data and Personal Data stored in Online Services within an additional 90 days, unless authorized under this DPA to retain such data.\nMicrosoft has no liability for the deletion of Customer Data, Professional Services Data, or Personal Data as described in this section.",
+          "clause_ref": "Data Retention and Deletion",
+          "source_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, except as the Customer directs, as described in the DPA, or as required by law.",
+          "detail": "The DPA states that Microsoft may hire Subprocessors to provide certain limited or ancillary services on its behalf, and that the Customer consents to this engagement and to Microsoft Affiliates as Subprocessors. It states that Microsoft will not provide any third party direct, indirect, blanket, or unfettered access to Processed Data. The November 2026 edition adds that if, in the course of providing a Microsoft Online Service, Microsoft becomes aware of apparent child sexual exploitation and abuse material, Microsoft may report such material to the National Center for Missing and Exploited Children or other authority.",
+          "quote": "Microsoft will not disclose or provide access to any Processed Data except: (1) as Customer directs; (2) as described in this DPA; or (3) as required by law.\nMicrosoft may hire Subprocessors to provide certain limited or ancillary services on its behalf. Customer consents to this engagement and to Microsoft Affiliates as Subprocessors.\nMicrosoft will not provide any third party: (a) direct, indirect, blanket, or unfettered access to Processed Data;\nIf, in the course of providing a Microsoft Online Service, Microsoft becomes aware of apparent child sexual exploitation and abuse material, Microsoft may report such material to the National Center for Missing and Exploited Children or other authority.",
+          "clause_ref": "Disclosure of Processed Data; Notice and Controls on use of Subprocessors",
+          "source_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, Query Data is not shared with advertisers or otherwise beyond Microsoft and its contracted suppliers who are subject to terms no less protective.",
+          "detail": "The term applies to web query functionality, queries, or other data sent from Entra ID-authenticated use of Microsoft 365 Copilot and Microsoft 365 Copilot Chat to Bing. It states that Microsoft has no rights in Query Data other than as needed to provide the services.",
+          "quote": "Microsoft has no rights in Query Data other than as needed to provide the services,\nQuery Data is not shared with advertisers or otherwise beyond Microsoft and its contracted suppliers who are subject to terms no less protective than these provisions,",
+          "clause_ref": "Microsoft 365 Copilot and Microsoft 365 Copilot Chat Data Handling: Query Data",
+          "source_url": "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/EAEAS",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "f91706d7b3a9fa42a2fbf577affaea629cf9b9229f1be35cd89f94594c084161"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms state that Microsoft does not own the Customer's Output Content.",
+          "detail": "The terms state that Output Content is Customer Data. They apply to Microsoft Generative AI Services.",
+          "quote": "Output Content is Customer Data. Microsoft does not own Customer's Output Content.",
+          "clause_ref": "Microsoft Generative AI Services: Output Content",
+          "source_url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c898d9600d3f26feab396482a0e24851d928ea0606bc6c33ca08eefa9fca03f1"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "copilot_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, Microsoft acquires no rights in Customer Data other than the rights the Customer grants.",
+          "detail": "The DPA states that, as between the parties, the Customer retains all right, title and interest in and to Customer Data. It states that this paragraph does not affect Microsoft's rights in software or services Microsoft licenses to the Customer.",
+          "quote": "As between the parties, Customer retains all right, title and interest in and to Customer Data and Professional Services Data. Microsoft acquires no rights in Customer Data or Professional Services Data, other than the rights Customer grants to Microsoft in this section. This paragraph does not affect Microsoft’s rights in software or services Microsoft licenses to Customer.",
+          "clause_ref": "Nature of Data Processing; Ownership",
+          "source_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "copilot_enterprise",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the Customer can access, extract and delete Customer Data and, for new AI subprocessors, disable their use for a period.",
+          "detail": "The DPA states that for subprocessors that support artificial intelligence functionality, Microsoft gives 30 days' notice with the ability to disable use of that subprocessor until at least 6 months after notice. It also states that if the Customer does not approve of a new Subprocessor for an Online Service, the Customer may terminate any subscription for the affected Online Service without penalty or termination fee.",
+          "quote": "At all times during the term of Customer’s subscription or the applicable Professional Services engagement, Customer will have the ability to access, extract and delete Customer Data stored in each Online Service and Professional Services Data.\nMicrosoft will give Customer notice and, as applicable, update the website and provide Customer with a mechanism to obtain notice of that update of any new Subprocessor at least 6 months in advance of providing that Subprocessor with access to Customer Data or for subprocessors that support artificial intelligence functionality, 30 days’ notice with the ability to disable use of that subprocessor until at least 6 months after notice.\nIf Customer does not approve of a new Subprocessor for an Online Service or Professional Services, then Customer may terminate any subscription for the affected Online Service or the applicable Statements of Service for the applicable Professional Service, respectively, without penalty or termination fee by providing, before the end of the relevant notice period, written notice of termination.",
+          "clause_ref": "Data Retention and Deletion; Notice and Controls on use of Subprocessors",
+          "source_url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "https://www.microsoft.com/en-us/servicesagreement": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e",
+    "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d",
+    "https://www.microsoft.com/en-us/privacy/privacystatement": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294",
+    "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all": "c898d9600d3f26feab396482a0e24851d928ea0606bc6c33ca08eefa9fca03f1",
+    "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/EAEAS": "f91706d7b3a9fa42a2fbf577affaea629cf9b9229f1be35cd89f94594c084161",
+    "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe"
+  },
+  "snapshots": {
+    "https://www.microsoft.com/en-us/servicesagreement": {
+      "url": "https://www.microsoft.com/en-us/servicesagreement",
+      "hash": "e04230ff7f9e03fcd157970a44cecf9b943aa55eeb79194a0eb7c0cc1b96812e",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://www.microsoft.com/en-us/servicesagreement",
+      "scope": "full",
+      "version_marker": "Published: July 30, 2026"
+    },
+    "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse": {
+      "url": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+      "hash": "1bbd4f0baf32eae7ee010629d3537ed1d11ac76fd255f73ec3ab67127cc5917d",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse",
+      "scope": "full",
+      "version_marker": "Effective: August 18, 2026"
+    },
+    "https://www.microsoft.com/en-us/privacy/privacystatement": {
+      "url": "https://www.microsoft.com/en-us/privacy/privacystatement",
+      "hash": "0f39288dc58aa49f4290b0f0d703d153c23e423bbad86221bea06fedadc65294",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://www.microsoft.com/en-us/privacy/privacystatement",
+      "scope": "full",
+      "version_marker": "Last Updated: November 2026"
+    },
+    "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all": {
+      "url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all",
+      "hash": "c898d9600d3f26feab396482a0e24851d928ea0606bc6c33ca08eefa9fca03f1",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all",
+      "scope": "excerpt",
+      "version_marker": ""
+    },
+    "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/EAEAS": {
+      "url": "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/EAEAS",
+      "hash": "f91706d7b3a9fa42a2fbf577affaea629cf9b9229f1be35cd89f94594c084161",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://www.microsoft.com/licensing/terms/productoffering/Microsoft365/EAEAS",
+      "scope": "excerpt",
+      "version_marker": ""
+    },
+    "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA": {
+      "url": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+      "hash": "1cabd6205713d72400bafe71876ab6ea75832702733fc5b542a05ff7203f9bbe",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://www.microsoft.com/licensing/docs/view/Microsoft-Products-and-Services-Data-Protection-Addendum-DPA",
+      "scope": "full",
+      "version_marker": "Last updated November 1, 2026"
+    }
+  },
+  "retrieved_at": "2026-11-30",
+  "verification_summary": {
+    "total": 39,
+    "failed": 0,
+    "failed_dimensions": []
+  }
+}

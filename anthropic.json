@@ -1,0 +1,744 @@
+{
+  "provider": "anthropic",
+  "tiers": {
+    "consumer_free": {
+      "governing_document": [
+        {
+          "name": "Privacy Policy",
+          "url": "https://anthropic.com/legal/privacy"
+        },
+        {
+          "name": "Consumer Terms",
+          "url": "https://anthropic.com/legal/consumer-terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "consumer_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out in your account settings, though flagged or reported conversations are still used.",
+          "detail": "The notice states that conversations flagged for safety review to improve its ability to detect harmful content, enforce its policies, or advance AI safety research may still be used for model improvement after opting out. It states the same for materials you have explicitly reported to Anthropic, for example via its feedback mechanisms.",
+          "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms).",
+          "clause_ref": "2",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "consumer_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out of training in your account settings, though Materials tied to Feedback or flagged for safety review are still used.",
+          "detail": "The terms state that Materials may still be used for model training after opting out when you provide Feedback regarding any Materials. They state the same when your Materials are flagged for safety review to improve detection of harmful content, enforcement of policies, or advancement of safety research.",
+          "quote": "We may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings. Even if you opt out, we will use Materials for model training when: (1) you provide Feedback to us regarding any Materials, or (2) your Materials are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "consumer_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out in your account settings, though flagged or reported conversations are still used.",
+          "detail": "The notice states that conversations flagged for safety review to improve its ability to detect harmful content, enforce its policies, or advance AI safety research may still be used for model improvement after opting out. It states the same for materials you have explicitly reported to Anthropic, for example via its feedback mechanisms.",
+          "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms).",
+          "clause_ref": "2",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "consumer_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out of training in your account settings, though Materials tied to Feedback or flagged for safety review are still used.",
+          "detail": "The terms state that Materials may still be used for model training after opting out when you provide Feedback regarding any Materials. They state the same when your Materials are flagged for safety review to improve detection of harmful content, enforcement of policies, or advancement of safety research.",
+          "quote": "We may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings. Even if you opt out, we will use Materials for model training when: (1) you provide Feedback to us regarding any Materials, or (2) your Materials are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "consumer_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but only as to Third-Party Content that the terms say Anthropic may remove or take down, using algorithmic and human review where appropriate.",
+          "detail": "This applies if Anthropic becomes aware that Third-Party Content infringes another's copyright or any other intellectual property or related or neighboring right, is in breach of the Terms or Acceptable Use Policy, or may cause harm to Anthropic, its users, or third parties. The notice describes the review as algorithmic and human, where appropriate.",
+          "quote": "If we become aware that any Third-Party Content (1) infringes another's copyright or any other intellectual property or related or neighboring right, (2) is in breach of these Terms or our Acceptable Use Policy, or (3) may cause harm to Anthropic, our users, or third parties, we reserve the right to remove or take down some or all of such Third-Party Content using, where appropriate, algorithmic and human review.",
+          "clause_ref": "8",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "consumer_free",
+          "category": "stated",
+          "answer": "The notice says personal data is retained for as long as reasonably necessary for the purposes and criteria it outlines.",
+          "detail": "The notice refers to its privacy center for further explanation. The quoted sentence states no fixed period.",
+          "quote": "Anthropic retains your personal data for as long as reasonably necessary for the purposes and criteria outlined in this Privacy Policy and explained further in our privacy center.",
+          "clause_ref": "6",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "consumer_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, a deleted conversation leaves your history immediately and is deleted from the back-end within 30 days.",
+          "detail": "The notice says conversations are then automatically deleted from Anthropic's back-end within 30 days. It also makes the general right to request deletion of personal data subject to certain exceptions.",
+          "quote": "Deletion: the right to request that we delete personal data collected from you when you use our Services, subject to certain exceptions. You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days. Learn more here.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "consumer_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, with affiliates and corporate partners, and with service providers and business partners, for the purposes the notice explains.",
+          "detail": "The notice says affiliates and related entities may exchange the described categories of personal data between and among themselves. Service providers and business partners may receive and disclose it for business purposes, including website and data hosting, ensuring compliance with industry standards, research, auditing, data processing, investigating and resolving safety and security issues, preventing and investigating fraud, abuse, and violations of the Usage Policy, and providing you with the Services.",
+          "quote": "Anthropic will disclose personal data to, or receive personal data from, the following categories of third parties for the purposes explained in this Policy: Affiliates & corporate partners: Anthropic discloses the categories of personal data described above between and among its affiliates and related entities. Service providers & business partners: Anthropic may receive and disclose the categories of personal data described above with service providers and business partners for a variety of business purposes, including website and data hosting, ensuring compliance with industry standards, research, auditing, data processing, investigating and resolving safety and security issues, preventing and investigating fraud, abuse, and violations of our Usage Policy, and providing you with the Services.",
+          "clause_ref": "3",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "consumer_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, where you use an employer or organization email address and your account is linked to an enterprise account, its administrator may be able to access Materials.",
+          "detail": "Your account may then be linked to the organization's Anthropic enterprise account, giving its administrator the ability to monitor and control the account, including access to materials. Anthropic will generally notify you before linking your account, unless the organization has already informed you that it may monitor and control it.",
+          "quote": "Business Domains. If you use an email address owned by your employer or another organization, your Account may be linked to the organization's Anthropic enterprise account, and the organization's administrator may be able to monitor and control the Account, including having access to Materials (defined below). We will provide notice to you before linking your Account to an organization's enterprise account. However, if the organization is responsible for notifying you or has already informed you that it may monitor and control your Account, we may not provide additional notice.",
+          "clause_ref": "2",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "consumer_free",
+          "category": "not_permitted",
+          "answer": "Generally, no, the notice assigns you Anthropic's right, title and interest, if any, in Outputs, subject to your compliance with the Terms.",
+          "detail": "The assignment covers all of Anthropic's right, title and interest in Outputs, to the extent it has any. It is conditioned on your compliance with the Terms.",
+          "quote": "Subject to your compliance with our Terms, we assign to you all of our right, title, and interest—if any—in Outputs.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "consumer_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice lists seven named rights over your personal data, plus two further statements on automated decisions and on sale and targeted advertising.",
+          "detail": "The seven rights are: right to know, access and data portability, deletion, correction, objection, restriction, and withdrawal of consent. The deletion right includes deleting individual conversations, which are then automatically deleted from the back-end within 30 days. The two further statements are that Anthropic does not engage in decision making based solely on automated processing or profiling that produces a legal or similarly significant effect, and that Anthropic does not \"sell\" personal data as defined by applicable laws, with an opt-out available for sharing personal data for targeted advertising.",
+          "quote": "Right to know: the right to know what personal data Anthropic processes about you, including the categories of personal data, the categories of sources from which it is collected, the business or commercial purposes for collection, and the categories of third parties to whom we disclose it. Access & data portability: the right to request a copy of the personal data Anthropic processes about you, subject to certain exceptions and conditions. In certain cases and subject to applicable law, you have the right to port your information. Deletion: the right to request that we delete personal data collected from you when you use our Services, subject to certain exceptions. You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days. Learn more here. Correction: the right to request that we correct inaccurate personal data Anthropic retains about you, subject to certain exceptions. Please note that we cannot guarantee the factual accuracy of Outputs. If Outputs contain factually inaccurate personal data relating to you, you can submit a correction request and we will make a reasonable effort to correct this information—but due to the technical complexity of our large language models, it may not always be possible for us to do so. Objection: the right to object to processing of your personal data, including profiling conducted on grounds of public or legitimate interest. In places where such a right applies, we will no longer process the personal data in case of such objection unless we demonstrate compelling legitimate grounds for the processing which override your interests, rights, and freedoms, or for the establishment, exercise or defense of legal claims. If we use your information for direct marketing, you can object and opt out of future direct marketing messages using the unsubscribe link in such communications. Restriction: the right to restrict our processing of your personal data in certain circumstances. Withdrawal of consent: Where Anthropic's processing of your personal data is based on consent, you have the right to withdraw your consent. For example, you can disconnect your health app integration and withdraw your consent in your settings. The withdrawal of consent will not affect the lawfulness of processing based on consent before its withdrawal. Automated decision-making: Anthropic does not engage in decision making based solely on automated processing or profiling in a manner which produces a legal effect (i.e., impacts your legal rights) or significantly affects you in a similar way (e.g., significantly affects your financial circumstances or ability to access essential goods or services). Sale & targeted Anthropic marketing of its products and services: Anthropic does not “sell” your personal data as that term is defined by applicable laws and regulations. You can opt-out of sharing your personal data for targeted advertising to promote our products and services, and we will honor global privacy controls. To learn more, click here.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        }
+      ]
+    },
+    "consumer_paid": {
+      "governing_document": [
+        {
+          "name": "Privacy Policy",
+          "url": "https://anthropic.com/legal/privacy"
+        },
+        {
+          "name": "Consumer Terms",
+          "url": "https://anthropic.com/legal/consumer-terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "consumer_paid",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out in your account settings, though flagged or reported conversations are still used.",
+          "detail": "The notice states that conversations flagged for safety review to improve its ability to detect harmful content, enforce its policies, or advance AI safety research may still be used for model improvement after opting out. It states the same for materials you have explicitly reported to Anthropic, for example via its feedback mechanisms.",
+          "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms).",
+          "clause_ref": "2",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "consumer_paid",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out of training in your account settings, though Materials tied to Feedback or flagged for safety review are still used.",
+          "detail": "The terms state that Materials may still be used for model training after opting out when you provide Feedback regarding any Materials. They state the same when your Materials are flagged for safety review to improve detection of harmful content, enforcement of policies, or advancement of safety research.",
+          "quote": "We may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings. Even if you opt out, we will use Materials for model training when: (1) you provide Feedback to us regarding any Materials, or (2) your Materials are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "consumer_paid",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out in your account settings, though flagged or reported conversations are still used.",
+          "detail": "The notice states that conversations flagged for safety review to improve its ability to detect harmful content, enforce its policies, or advance AI safety research may still be used for model improvement after opting out. It states the same for materials you have explicitly reported to Anthropic, for example via its feedback mechanisms.",
+          "quote": "We may use your Inputs and Outputs to train and improve Anthropic AI models, unless you opt out through your account settings. Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms).",
+          "clause_ref": "2",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "consumer_paid",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out of training in your account settings, though Materials tied to Feedback or flagged for safety review are still used.",
+          "detail": "The terms state that Materials may still be used for model training after opting out when you provide Feedback regarding any Materials. They state the same when your Materials are flagged for safety review to improve detection of harmful content, enforcement of policies, or advancement of safety research.",
+          "quote": "We may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings. Even if you opt out, we will use Materials for model training when: (1) you provide Feedback to us regarding any Materials, or (2) your Materials are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "consumer_paid",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but only as to Third-Party Content that the terms say Anthropic may remove or take down, using algorithmic and human review where appropriate.",
+          "detail": "This applies if Anthropic becomes aware that Third-Party Content infringes another's copyright or any other intellectual property or related or neighboring right, is in breach of the Terms or Acceptable Use Policy, or may cause harm to Anthropic, its users, or third parties. The notice describes the review as algorithmic and human, where appropriate.",
+          "quote": "If we become aware that any Third-Party Content (1) infringes another's copyright or any other intellectual property or related or neighboring right, (2) is in breach of these Terms or our Acceptable Use Policy, or (3) may cause harm to Anthropic, our users, or third parties, we reserve the right to remove or take down some or all of such Third-Party Content using, where appropriate, algorithmic and human review.",
+          "clause_ref": "8",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "consumer_paid",
+          "category": "stated",
+          "answer": "The notice says personal data is retained for as long as reasonably necessary for the purposes and criteria it outlines.",
+          "detail": "The notice refers to its privacy center for further explanation. The quoted sentence states no fixed period.",
+          "quote": "Anthropic retains your personal data for as long as reasonably necessary for the purposes and criteria outlined in this Privacy Policy and explained further in our privacy center.",
+          "clause_ref": "6",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "consumer_paid",
+          "category": "permitted_default",
+          "answer": "Generally, yes, a deleted conversation leaves your history immediately and is deleted from the back-end within 30 days.",
+          "detail": "The notice says conversations are then automatically deleted from Anthropic's back-end within 30 days. It also makes the general right to request deletion of personal data subject to certain exceptions.",
+          "quote": "Deletion: the right to request that we delete personal data collected from you when you use our Services, subject to certain exceptions. You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days. Learn more here.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "consumer_paid",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, with affiliates and corporate partners, and with service providers and business partners, for the purposes the notice explains.",
+          "detail": "The notice says affiliates and related entities may exchange the described categories of personal data between and among themselves. Service providers and business partners may receive and disclose it for business purposes, including website and data hosting, ensuring compliance with industry standards, research, auditing, data processing, investigating and resolving safety and security issues, preventing and investigating fraud, abuse, and violations of the Usage Policy, and providing you with the Services.",
+          "quote": "Anthropic will disclose personal data to, or receive personal data from, the following categories of third parties for the purposes explained in this Policy: Affiliates & corporate partners: Anthropic discloses the categories of personal data described above between and among its affiliates and related entities. Service providers & business partners: Anthropic may receive and disclose the categories of personal data described above with service providers and business partners for a variety of business purposes, including website and data hosting, ensuring compliance with industry standards, research, auditing, data processing, investigating and resolving safety and security issues, preventing and investigating fraud, abuse, and violations of our Usage Policy, and providing you with the Services.",
+          "clause_ref": "3",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "consumer_paid",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, where you use an employer or organization email address and your account is linked to an enterprise account, its administrator may be able to access Materials.",
+          "detail": "Your account may then be linked to the organization's Anthropic enterprise account, giving its administrator the ability to monitor and control the account, including access to materials. Anthropic will generally notify you before linking your account, unless the organization has already informed you that it may monitor and control it.",
+          "quote": "Business Domains. If you use an email address owned by your employer or another organization, your Account may be linked to the organization's Anthropic enterprise account, and the organization's administrator may be able to monitor and control the Account, including having access to Materials (defined below). We will provide notice to you before linking your Account to an organization's enterprise account. However, if the organization is responsible for notifying you or has already informed you that it may monitor and control your Account, we may not provide additional notice.",
+          "clause_ref": "2",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "consumer_paid",
+          "category": "not_permitted",
+          "answer": "Generally, no, the notice assigns you Anthropic's right, title and interest, if any, in Outputs, subject to your compliance with the Terms.",
+          "detail": "The assignment covers all of Anthropic's right, title and interest in Outputs, to the extent it has any. It is conditioned on your compliance with the Terms.",
+          "quote": "Subject to your compliance with our Terms, we assign to you all of our right, title, and interest—if any—in Outputs.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/consumer-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "consumer_paid",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice lists seven named rights over your personal data, plus two further statements on automated decisions and on sale and targeted advertising.",
+          "detail": "The seven rights are: right to know, access and data portability, deletion, correction, objection, restriction, and withdrawal of consent. The deletion right includes deleting individual conversations, which are then automatically deleted from the back-end within 30 days. The two further statements are that Anthropic does not engage in decision making based solely on automated processing or profiling that produces a legal or similarly significant effect, and that Anthropic does not \"sell\" personal data as defined by applicable laws, with an opt-out available for sharing personal data for targeted advertising.",
+          "quote": "Right to know: the right to know what personal data Anthropic processes about you, including the categories of personal data, the categories of sources from which it is collected, the business or commercial purposes for collection, and the categories of third parties to whom we disclose it. Access & data portability: the right to request a copy of the personal data Anthropic processes about you, subject to certain exceptions and conditions. In certain cases and subject to applicable law, you have the right to port your information. Deletion: the right to request that we delete personal data collected from you when you use our Services, subject to certain exceptions. You also are able to delete individual conversations, which will be removed immediately from your conversation history and automatically deleted from our back-end within 30 days. Learn more here. Correction: the right to request that we correct inaccurate personal data Anthropic retains about you, subject to certain exceptions. Please note that we cannot guarantee the factual accuracy of Outputs. If Outputs contain factually inaccurate personal data relating to you, you can submit a correction request and we will make a reasonable effort to correct this information—but due to the technical complexity of our large language models, it may not always be possible for us to do so. Objection: the right to object to processing of your personal data, including profiling conducted on grounds of public or legitimate interest. In places where such a right applies, we will no longer process the personal data in case of such objection unless we demonstrate compelling legitimate grounds for the processing which override your interests, rights, and freedoms, or for the establishment, exercise or defense of legal claims. If we use your information for direct marketing, you can object and opt out of future direct marketing messages using the unsubscribe link in such communications. Restriction: the right to restrict our processing of your personal data in certain circumstances. Withdrawal of consent: Where Anthropic's processing of your personal data is based on consent, you have the right to withdraw your consent. For example, you can disconnect your health app integration and withdraw your consent in your settings. The withdrawal of consent will not affect the lawfulness of processing based on consent before its withdrawal. Automated decision-making: Anthropic does not engage in decision making based solely on automated processing or profiling in a manner which produces a legal effect (i.e., impacts your legal rights) or significantly affects you in a similar way (e.g., significantly affects your financial circumstances or ability to access essential goods or services). Sale & targeted Anthropic marketing of its products and services: Anthropic does not “sell” your personal data as that term is defined by applicable laws and regulations. You can opt-out of sharing your personal data for targeted advertising to promote our products and services, and we will honor global privacy controls. To learn more, click here.",
+          "clause_ref": "4",
+          "source_url": "https://anthropic.com/legal/privacy",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20"
+        }
+      ]
+    },
+    "business_team": {
+      "governing_document": [
+        {
+          "name": "Commercial Terms",
+          "url": "https://anthropic.com/legal/commercial-terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "business_team",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Anthropic may not train models on Customer Content from the Services.",
+          "detail": "The quoted sentence states no exception. It refers to Customer Content from the Services.",
+          "quote": "Anthropic may not train models on Customer Content from Services.",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "business_team",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Anthropic may not train models on Customer Content, which includes Outputs.",
+          "detail": "The definition states that \"Inputs\" means submissions to the Services by Customer or its Users, and \"Outputs\" means responses generated by the Services to Inputs. Inputs and Outputs together are \"Customer Content\".",
+          "quote": "Anthropic may not train models on Customer Content from Services. \"Inputs\" means submissions to the Services by Customer or its Users and \"Outputs\" means responses generated by the Services to Inputs (Inputs and Outputs together are \"Customer Content\").",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "business_team",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "business_team",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "business_team",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the terms provide that Confidential Information is destroyed promptly upon request, except for legal retention and automated back-ups.",
+          "detail": "The terms state that Customer Content is Customer's Confidential Information. Copies in automated back-up systems remain subject to the confidentiality obligations while maintained. No deletion timeframe is stated.",
+          "quote": "Customer Content is Customer’s Confidential Information.\nRecipient will destroy Discloser’s Confidential Information promptly upon request, except where retained to comply with law or copies in Recipient’s automated back-up systems, which will remain subject to these obligations of confidentiality while maintained.",
+          "clause_ref": "E.1, E.4",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "business_team",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but the terms limit sharing of Confidential Information to employees, agents and advisors who need to know, or where required by law.",
+          "detail": "The terms state that Customer Content is Customer's Confidential Information. Representatives must be bound to confidentiality obligations at least as protective as those in the Terms. Disclosure required by law, or by court or administrative order, is also permitted.",
+          "quote": "Customer Content is Customer’s Confidential Information.\nRecipient may only share Discloser’s Confidential Information to Recipient’s employees, agents, and advisors that have a need to know such Confidential Information and who are bound to obligations of confidentiality at least as protective as those provided in these Terms (\"Representatives\").\nRecipient may disclose Discloser’s Confidential Information to the extent it is required by law, or court or administrative order",
+          "clause_ref": "E.1, E.2, E.3",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "business_team",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say that, subject to Customer's compliance, Anthropic assigns to Customer its right, title and interest (if any) in Outputs.",
+          "detail": "It disclaims any rights it receives to the customer content under the Terms. Subject to your compliance with the Terms, it assigns you all of its right, title and interest, if any, in outputs.",
+          "quote": "Anthropic disclaims any rights it receives to the Customer Content under these Terms. Subject to Customer's compliance with these Terms, Anthropic hereby assigns to Customer its right, title and interest (if any) in and to Outputs.",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "business_team",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        }
+      ]
+    },
+    "api": {
+      "governing_document": [
+        {
+          "name": "Commercial Terms",
+          "url": "https://anthropic.com/legal/commercial-terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Anthropic may not train models on Customer Content from the Services.",
+          "detail": "The quoted sentence states no exception. It refers to Customer Content from the Services.",
+          "quote": "Anthropic may not train models on Customer Content from Services.",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Anthropic may not train models on Customer Content, which includes Outputs.",
+          "detail": "The definition states that \"Inputs\" means submissions to the Services by Customer or its Users, and \"Outputs\" means responses generated by the Services to Inputs. Inputs and Outputs together are \"Customer Content\".",
+          "quote": "Anthropic may not train models on Customer Content from Services. \"Inputs\" means submissions to the Services by Customer or its Users and \"Outputs\" means responses generated by the Services to Inputs (Inputs and Outputs together are \"Customer Content\").",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "api",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "api",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "api",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the terms provide that Confidential Information is destroyed promptly upon request, except for legal retention and automated back-ups.",
+          "detail": "The terms state that Customer Content is Customer's Confidential Information. Copies in automated back-up systems remain subject to the confidentiality obligations while maintained. No deletion timeframe is stated.",
+          "quote": "Customer Content is Customer’s Confidential Information.\nRecipient will destroy Discloser’s Confidential Information promptly upon request, except where retained to comply with law or copies in Recipient’s automated back-up systems, which will remain subject to these obligations of confidentiality while maintained.",
+          "clause_ref": "E.1, E.4",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "api",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but the terms limit sharing of Confidential Information to employees, agents and advisors who need to know, or where required by law.",
+          "detail": "The terms state that Customer Content is Customer's Confidential Information. Representatives must be bound to confidentiality obligations at least as protective as those in the Terms. Disclosure required by law, or by court or administrative order, is also permitted.",
+          "quote": "Customer Content is Customer’s Confidential Information.\nRecipient may only share Discloser’s Confidential Information to Recipient’s employees, agents, and advisors that have a need to know such Confidential Information and who are bound to obligations of confidentiality at least as protective as those provided in these Terms (\"Representatives\").\nRecipient may disclose Discloser’s Confidential Information to the extent it is required by law, or court or administrative order",
+          "clause_ref": "E.1, E.2, E.3",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say that, subject to Customer's compliance, Anthropic assigns to Customer its right, title and interest (if any) in Outputs.",
+          "detail": "It disclaims any rights it receives to the customer content under the Terms. Subject to your compliance with the Terms, it assigns you all of its right, title and interest, if any, in outputs.",
+          "quote": "Anthropic disclaims any rights it receives to the Customer Content under these Terms. Subject to Customer's compliance with these Terms, Anthropic hereby assigns to Customer its right, title and interest (if any) in and to Outputs.",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "api",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        }
+      ]
+    },
+    "enterprise": {
+      "governing_document": [
+        {
+          "name": "Commercial Terms",
+          "url": "https://anthropic.com/legal/commercial-terms"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Anthropic may not train models on Customer Content from the Services.",
+          "detail": "The quoted sentence states no exception. It refers to Customer Content from the Services.",
+          "quote": "Anthropic may not train models on Customer Content from Services.",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say Anthropic may not train models on Customer Content, which includes Outputs.",
+          "detail": "The definition states that \"Inputs\" means submissions to the Services by Customer or its Users, and \"Outputs\" means responses generated by the Services to Inputs. Inputs and Outputs together are \"Customer Content\".",
+          "quote": "Anthropic may not train models on Customer Content from Services. \"Inputs\" means submissions to the Services by Customer or its Users and \"Outputs\" means responses generated by the Services to Inputs (Inputs and Outputs together are \"Customer Content\").",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "enterprise",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "enterprise",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "enterprise",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the terms provide that Confidential Information is destroyed promptly upon request, except for legal retention and automated back-ups.",
+          "detail": "The terms state that Customer Content is Customer's Confidential Information. Copies in automated back-up systems remain subject to the confidentiality obligations while maintained. No deletion timeframe is stated.",
+          "quote": "Customer Content is Customer’s Confidential Information.\nRecipient will destroy Discloser’s Confidential Information promptly upon request, except where retained to comply with law or copies in Recipient’s automated back-up systems, which will remain subject to these obligations of confidentiality while maintained.",
+          "clause_ref": "E.1, E.4",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "enterprise",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but the terms limit sharing of Confidential Information to employees, agents and advisors who need to know, or where required by law.",
+          "detail": "The terms state that Customer Content is Customer's Confidential Information. Representatives must be bound to confidentiality obligations at least as protective as those in the Terms. Disclosure required by law, or by court or administrative order, is also permitted.",
+          "quote": "Customer Content is Customer’s Confidential Information.\nRecipient may only share Discloser’s Confidential Information to Recipient’s employees, agents, and advisors that have a need to know such Confidential Information and who are bound to obligations of confidentiality at least as protective as those provided in these Terms (\"Representatives\").\nRecipient may disclose Discloser’s Confidential Information to the extent it is required by law, or court or administrative order",
+          "clause_ref": "E.1, E.2, E.3",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, the terms say that, subject to Customer's compliance, Anthropic assigns to Customer its right, title and interest (if any) in Outputs.",
+          "detail": "It disclaims any rights it receives to the customer content under the Terms. Subject to your compliance with the Terms, it assigns you all of its right, title and interest, if any, in outputs.",
+          "quote": "Anthropic disclaims any rights it receives to the Customer Content under these Terms. Subject to Customer's compliance with these Terms, Anthropic hereby assigns to Customer its right, title and interest (if any) in and to Outputs.",
+          "clause_ref": "B",
+          "source_url": "https://anthropic.com/legal/commercial-terms",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "enterprise",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "https://anthropic.com/legal/privacy": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20",
+    "https://anthropic.com/legal/consumer-terms": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73",
+    "https://anthropic.com/legal/commercial-terms": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d"
+  },
+  "snapshots": {
+    "https://anthropic.com/legal/privacy": {
+      "url": "https://anthropic.com/legal/privacy",
+      "hash": "074ec0c8adc15a1966819fa6178a45f76658e7c4336495331d9264c541f98e20",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://anthropic.com/legal/privacy",
+      "scope": "full",
+      "version_marker": "Effective Sep 10, 2026"
+    },
+    "https://anthropic.com/legal/consumer-terms": {
+      "url": "https://anthropic.com/legal/consumer-terms",
+      "hash": "ee57d5c9dcd5d38c3e368665b04391de8f86b01cc43290a98164552487ce0d73",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://anthropic.com/legal/consumer-terms",
+      "scope": "full",
+      "version_marker": "Effective Oct 8, 2025"
+    },
+    "https://anthropic.com/legal/commercial-terms": {
+      "url": "https://anthropic.com/legal/commercial-terms",
+      "hash": "c2cc28229de265dc962b5522114ede52adc434eac234b71fc28338dbb179c32d",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://anthropic.com/legal/commercial-terms",
+      "scope": "full",
+      "version_marker": "Effective Jun 17, 2025"
+    }
+  },
+  "retrieved_at": "2026-11-30",
+  "verification_summary": {
+    "total": 46,
+    "failed": 0,
+    "failed_dimensions": []
+  }
+}

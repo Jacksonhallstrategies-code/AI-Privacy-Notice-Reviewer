@@ -1,0 +1,1017 @@
+{
+  "provider": "openai",
+  "tiers": {
+    "chatgpt_free": {
+      "governing_document": [
+        {
+          "name": "Terms of Use",
+          "url": "https://openai.com/policies/terms-of-use/"
+        },
+        {
+          "name": "Privacy Policy",
+          "url": "https://openai.com/policies/privacy-policy/"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the Terms permit using Content to develop and improve the Services, and offer an opt-out from use to train models.",
+          "detail": "The terms state that OpenAI may use Content to provide, maintain, develop, and improve its Services, comply with applicable law, enforce its terms and policies, and keep its Services safe. They state that if you do not want OpenAI to use your Content to train its models, you can opt out by following the instructions in the linked article, and that in some cases opting out may limit the ability of the Services to better address your specific use case.",
+          "quote": "Your content. You may provide input to the Services (\"Input\"), and receive output from the Services based on the Input (\"Output\"). Input and Output are collectively \"Content.\"\nOur use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. ... Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article. Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+          "clause_ref": "Your content; Our use of content; Opt out",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out of using your Content to train its models.",
+          "detail": "The notice states that OpenAI may use Content you provide to improve its Services, for example to train the models that power ChatGPT. It links to instructions on how you can opt out of this use of your Content. It defines Content as Personal Data that you provide in the input to its Services, including your prompts and other content you upload.",
+          "quote": "User Content: We collect Personal Data that you provide in the input to our Services (\"Content\"), including your prompts and other content you upload, such as files, images, audio and video, and data from connected services, depending on the features you use.\nAs noted above, we may use Content you provide us to improve our Services, for example to train the models that power ChatGPT. Read our instructions on how you can opt out of our use of your Content to train our models.",
+          "clause_ref": "1. Personal Data we collect; 2. How we use Personal Data",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "chatgpt_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the Terms permit using Content to develop and improve the Services, and offer an opt-out from use to train models.",
+          "detail": "The terms state that OpenAI may use Content to provide, maintain, develop, and improve its Services, comply with applicable law, enforce its terms and policies, and keep its Services safe. They state that if you do not want OpenAI to use your Content to train its models, you can opt out by following the instructions in the linked article, and that in some cases opting out may limit the ability of the Services to better address your specific use case. The terms define Input and Output together as Content.",
+          "quote": "Your content. You may provide input to the Services (\"Input\"), and receive output from the Services based on the Input (\"Output\"). Input and Output are collectively \"Content.\"\nOur use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. ... Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article. Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+          "clause_ref": "Your content; Our use of content; Opt out",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "chatgpt_free",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "chatgpt_free",
+          "category": "stated",
+          "answer": "Personal data is retained for only as long as needed to provide the services or for other legitimate business purposes; Temporary Chats are deleted automatically within 30 days unless retained for safety or legal reasons.",
+          "detail": "The notice states that Temporary Chats will be automatically deleted within 30 days, unless OpenAI has to retain them for safety or legal reasons. It states that how long Personal Data is retained depends on the type of data, how it is used, and in many cases your settings.",
+          "quote": "We'll retain your Personal Data for only as long as we need in order to provide our Services to you, or for other legitimate business purposes such as resolving disputes, safety and security reasons, or complying with our legal obligations. How long we retain Personal Data depends on the type of data, how we use it, and in many cases your settings:\nInformation we delete automatically: In some cases, Personal Data will be deleted automatically. For example, Temporary Chats will be automatically deleted within 30 days (unless we have to retain them for safety or legal reasons, as described further below).",
+          "clause_ref": "4. Retention",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "chatgpt_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice permits deleted Personal Data to be removed from OpenAI's systems within 30 days, unless it needs to be retained longer or has already been de-identified.",
+          "detail": "The notice states that you can delete specific or all of your ChatGPT conversations, delete specific Memories, or delete your account. It states that data is removed from OpenAI's systems within 30 days unless it needs to be retained for longer as described below, or it has already been de-identified and disassociated from your account when you allow OpenAI to use your Content to improve its models.",
+          "quote": "Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific Memories, or delete your account. Once you choose to delete Personal Data, we will remove it from our systems within 30 days unless we need to retain it for longer as described below, or it has already been de-identified and disassociated from your account when you allow us to use your Content to improve our models.\nInformation we retain for longer for legitimate security, safety, or legal reasons: In some cases, we need to retain Personal Data for longer even after you delete it, for example because we are legally required to, to address fraud and abuse, for security reasons, or for financial record-keeping purposes.",
+          "clause_ref": "4. Retention",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, if you sign up with an organization-owned email address, the account may be moved to the organization's business account, whose administrator can then control it, including access to Content.",
+          "detail": "The terms state that OpenAI will provide notice so that you can help facilitate the transfer of your account, unless your organization has already provided notice that it may monitor and control your account. Once the account is transferred, the organization's administrator will be able to control your account, including being able to access Content and restrict or remove your access to the account.",
+          "quote": "Corporate domains. If you create an account using an email address owned by an organization (for example, your employer), that account may be added to the organization's business account with us, in which case we will provide notice to you so that you can help facilitate the transfer of your account (unless your organization has already provided notice to you that it may monitor and control your account). Once your account is transferred, the organization's administrator will be able to control your account, including being able to access Content (defined below) and restrict or remove your access to the account.",
+          "clause_ref": "Corporate domains",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_free",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the notice lists seven categories of disclosure of Personal Data.",
+          "detail": "The seven categories are: Vendors, Service Providers, and Marketing Partners; Business Transfers (strategic transactions, reorganization, bankruptcy, receivership, or transition of service to another provider); Government Authorities or Other Third Parties (including industry peers, in compliance with the law, for six listed reasons: a legal obligation, to protect and defend its rights or property, a violation of its terms, policies or the law, fraud or other illegal activity, safety, security and integrity, and legal liability); Affiliates; Business Account Administrators; Parent or Guardian of a Teen; and Other Users and Third Parties You Interact or Share Information With. The notice states that information you share with third-party partners is governed by their own terms and privacy policies.",
+          "quote": "We disclose your Personal Data in the following circumstances:\nVendors, Service Providers, and Marketing Partners: To assist us in meeting business operations needs and to perform certain services and functions, we disclose Personal Data to vendors, service providers, and marketing partners, including providers of hosting services, customer service vendors, cloud services, content delivery services, support and safety services, email communication software, web analytics services, payment and transaction processors, search and shopping providers, and information technology providers.\nBusiness Transfers: If we are involved in strategic transactions, reorganization, bankruptcy, receivership, or transition of service to another provider (collectively, a \"Transaction\"), your Personal Data may be disclosed in the diligence process with counterparties and others assisting with the Transaction and transferred to a successor or affiliate as part of that Transaction along with other assets.\nGovernment Authorities or Other Third Parties: We may share your Personal Data, including information about your interaction with our Services, with government authorities, industry peers, or other third parties in compliance with the law (i) if required to do so to comply with a legal obligation, or in the good faith belief that such action is necessary to comply with a legal obligation, (ii) to protect and defend our rights or property, (iii) if we determine, in our sole discretion, that there is a violation of our terms, policies, or the law; (iv) to detect or prevent fraud or other illegal activity; (v) to protect the safety, security, and integrity of our products, employees, users, or the public, or (vi) to protect against legal liability.\nAffiliates: We disclose Personal Data to our affiliates, meaning an entity that controls, is controlled by, or is under common control with OpenAI. Our affiliates may use this Personal Data in a manner consistent with this policy.\nBusiness Account Administrators: When you join a ChatGPT Enterprise or business account, the administrators of that account may access and control your OpenAI account, including being able to access your Content.\nParent or Guardian of a Teen: Teen users and their parents or guardians can choose to link their accounts, allowing the parent or guardian to manage certain settings, and receive alerts if we detect a serious safety concern.\nOther Users and Third Parties You Interact or Share Information With: Certain Services allow you to interact or share information with other users or third parties. For example, you can share content like ChatGPT conversations, or share information with third-party search and shopping partners. Information you share with third-party partners is governed by their own terms and privacy policies, and you should make sure you understand those terms and policies before sharing information with them.",
+          "clause_ref": "3. Disclosure of Personal Data",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "chatgpt_free",
+          "category": "not_permitted",
+          "answer": "Generally, no, to the extent permitted by applicable law, OpenAI assigns you all of its right, title, and interest, if any, in the output.",
+          "detail": "You separately retain your ownership rights in the input. The terms state that this applies to the extent permitted by applicable law, and that OpenAI assigns only its right, title, and interest, if any, in and to Output.",
+          "quote": "As between you and OpenAI, and to the extent permitted by applicable law, you (a) retain your ownership rights in Input and (b) own the Output. We hereby assign to you all our right, title, and interest, if any, in and to Output.",
+          "clause_ref": "Ownership of content",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "chatgpt_free",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice lists a set of controls over your Personal Data and how it is used and retained.",
+          "detail": "The named controls are: choosing whether your Content is used to improve and train its models, deciding whether ChatGPT remembers details between chats, exporting your ChatGPT history and data, deleting or archiving chats or deleting your account, using Temporary Chat so a conversation does not appear in your history or get used to improve its models, choosing which cookies are used where applicable law allows, using the advertising controls in your account settings to control what data is used to personalize ads (stated for Free and Go users), and unsubscribing from marketing communications. The notice states that you can always change these settings in your account.",
+          "quote": "You can always change these settings in your account. These include the following controls:\nYou can easily choose whether your Content can be used to improve and train our models.\nYou can decide whether we will remember details between chats to make Content more personalized and relevant.\nYou can export your ChatGPT history and data in your account's data controls.\nYou can delete or archive chats in ChatGPT, or delete your account entirely.\nIf you enable Temporary Chat in ChatGPT, those conversations with ChatGPT will not appear in your history or be used to improve OpenAI's models.\nDepending on applicable law, you may be able to choose which cookies are used when you use our Services.\nFor Free and Go users, you can use the advertising controls in your account settings to control what data we use to personalize the ads we show you on our Services.\nYou can unsubscribe from marketing communications you receive from us by using the choices provided in those communications.",
+          "clause_ref": "5. Data controls",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        }
+      ]
+    },
+    "chatgpt_plus": {
+      "governing_document": [
+        {
+          "name": "Terms of Use",
+          "url": "https://openai.com/policies/terms-of-use/"
+        },
+        {
+          "name": "Privacy Policy",
+          "url": "https://openai.com/policies/privacy-policy/"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_plus",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the Terms permit using Content to develop and improve the Services, and offer an opt-out from use to train models.",
+          "detail": "The terms state that OpenAI may use Content to provide, maintain, develop, and improve its Services, comply with applicable law, enforce its terms and policies, and keep its Services safe. They state that if you do not want OpenAI to use your Content to train its models, you can opt out by following the instructions in the linked article, and that in some cases opting out may limit the ability of the Services to better address your specific use case.",
+          "quote": "Your content. You may provide input to the Services (\"Input\"), and receive output from the Services based on the Input (\"Output\"). Input and Output are collectively \"Content.\"\nOur use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. ... Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article. Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+          "clause_ref": "Your content; Our use of content; Opt out",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_plus",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out of using your Content to train its models.",
+          "detail": "The notice states that OpenAI may use Content you provide to improve its Services, for example to train the models that power ChatGPT. It links to instructions on how you can opt out of this use of your Content. It defines Content as Personal Data that you provide in the input to its Services, including your prompts and other content you upload.",
+          "quote": "User Content: We collect Personal Data that you provide in the input to our Services (\"Content\"), including your prompts and other content you upload, such as files, images, audio and video, and data from connected services, depending on the features you use.\nAs noted above, we may use Content you provide us to improve our Services, for example to train the models that power ChatGPT. Read our instructions on how you can opt out of our use of your Content to train our models.",
+          "clause_ref": "1. Personal Data we collect; 2. How we use Personal Data",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "chatgpt_plus",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the Terms permit using Content to develop and improve the Services, and offer an opt-out from use to train models.",
+          "detail": "The terms state that OpenAI may use Content to provide, maintain, develop, and improve its Services, comply with applicable law, enforce its terms and policies, and keep its Services safe. They state that if you do not want OpenAI to use your Content to train its models, you can opt out by following the instructions in the linked article, and that in some cases opting out may limit the ability of the Services to better address your specific use case. The terms define Input and Output together as Content.",
+          "quote": "Your content. You may provide input to the Services (\"Input\"), and receive output from the Services based on the Input (\"Output\"). Input and Output are collectively \"Content.\"\nOur use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. ... Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article. Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+          "clause_ref": "Your content; Our use of content; Opt out",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "chatgpt_plus",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "chatgpt_plus",
+          "category": "stated",
+          "answer": "Personal data is retained for only as long as needed to provide the services or for other legitimate business purposes; Temporary Chats are deleted automatically within 30 days unless retained for safety or legal reasons.",
+          "detail": "The notice states that Temporary Chats will be automatically deleted within 30 days, unless OpenAI has to retain them for safety or legal reasons. It states that how long Personal Data is retained depends on the type of data, how it is used, and in many cases your settings.",
+          "quote": "We'll retain your Personal Data for only as long as we need in order to provide our Services to you, or for other legitimate business purposes such as resolving disputes, safety and security reasons, or complying with our legal obligations. How long we retain Personal Data depends on the type of data, how we use it, and in many cases your settings:\nInformation we delete automatically: In some cases, Personal Data will be deleted automatically. For example, Temporary Chats will be automatically deleted within 30 days (unless we have to retain them for safety or legal reasons, as described further below).",
+          "clause_ref": "4. Retention",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "chatgpt_plus",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice permits deleted Personal Data to be removed from OpenAI's systems within 30 days, unless it needs to be retained longer or has already been de-identified.",
+          "detail": "The notice states that you can delete specific or all of your ChatGPT conversations, delete specific Memories, or delete your account. It states that data is removed from OpenAI's systems within 30 days unless it needs to be retained for longer as described below, or it has already been de-identified and disassociated from your account when you allow OpenAI to use your Content to improve its models.",
+          "quote": "Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific Memories, or delete your account. Once you choose to delete Personal Data, we will remove it from our systems within 30 days unless we need to retain it for longer as described below, or it has already been de-identified and disassociated from your account when you allow us to use your Content to improve our models.\nInformation we retain for longer for legitimate security, safety, or legal reasons: In some cases, we need to retain Personal Data for longer even after you delete it, for example because we are legally required to, to address fraud and abuse, for security reasons, or for financial record-keeping purposes.",
+          "clause_ref": "4. Retention",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_plus",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, if you sign up with an organization-owned email address, the account may be moved to the organization's business account, whose administrator can then control it, including access to Content.",
+          "detail": "The terms state that OpenAI will provide notice so that you can help facilitate the transfer of your account, unless your organization has already provided notice that it may monitor and control your account. Once the account is transferred, the organization's administrator will be able to control your account, including being able to access Content and restrict or remove your access to the account.",
+          "quote": "Corporate domains. If you create an account using an email address owned by an organization (for example, your employer), that account may be added to the organization's business account with us, in which case we will provide notice to you so that you can help facilitate the transfer of your account (unless your organization has already provided notice to you that it may monitor and control your account). Once your account is transferred, the organization's administrator will be able to control your account, including being able to access Content (defined below) and restrict or remove your access to the account.",
+          "clause_ref": "Corporate domains",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_plus",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the notice lists seven categories of disclosure of Personal Data.",
+          "detail": "The seven categories are: Vendors, Service Providers, and Marketing Partners; Business Transfers (strategic transactions, reorganization, bankruptcy, receivership, or transition of service to another provider); Government Authorities or Other Third Parties (including industry peers, in compliance with the law, for six listed reasons: a legal obligation, to protect and defend its rights or property, a violation of its terms, policies or the law, fraud or other illegal activity, safety, security and integrity, and legal liability); Affiliates; Business Account Administrators; Parent or Guardian of a Teen; and Other Users and Third Parties You Interact or Share Information With. The notice states that information you share with third-party partners is governed by their own terms and privacy policies.",
+          "quote": "We disclose your Personal Data in the following circumstances:\nVendors, Service Providers, and Marketing Partners: To assist us in meeting business operations needs and to perform certain services and functions, we disclose Personal Data to vendors, service providers, and marketing partners, including providers of hosting services, customer service vendors, cloud services, content delivery services, support and safety services, email communication software, web analytics services, payment and transaction processors, search and shopping providers, and information technology providers.\nBusiness Transfers: If we are involved in strategic transactions, reorganization, bankruptcy, receivership, or transition of service to another provider (collectively, a \"Transaction\"), your Personal Data may be disclosed in the diligence process with counterparties and others assisting with the Transaction and transferred to a successor or affiliate as part of that Transaction along with other assets.\nGovernment Authorities or Other Third Parties: We may share your Personal Data, including information about your interaction with our Services, with government authorities, industry peers, or other third parties in compliance with the law (i) if required to do so to comply with a legal obligation, or in the good faith belief that such action is necessary to comply with a legal obligation, (ii) to protect and defend our rights or property, (iii) if we determine, in our sole discretion, that there is a violation of our terms, policies, or the law; (iv) to detect or prevent fraud or other illegal activity; (v) to protect the safety, security, and integrity of our products, employees, users, or the public, or (vi) to protect against legal liability.\nAffiliates: We disclose Personal Data to our affiliates, meaning an entity that controls, is controlled by, or is under common control with OpenAI. Our affiliates may use this Personal Data in a manner consistent with this policy.\nBusiness Account Administrators: When you join a ChatGPT Enterprise or business account, the administrators of that account may access and control your OpenAI account, including being able to access your Content.\nParent or Guardian of a Teen: Teen users and their parents or guardians can choose to link their accounts, allowing the parent or guardian to manage certain settings, and receive alerts if we detect a serious safety concern.\nOther Users and Third Parties You Interact or Share Information With: Certain Services allow you to interact or share information with other users or third parties. For example, you can share content like ChatGPT conversations, or share information with third-party search and shopping partners. Information you share with third-party partners is governed by their own terms and privacy policies, and you should make sure you understand those terms and policies before sharing information with them.",
+          "clause_ref": "3. Disclosure of Personal Data",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "chatgpt_plus",
+          "category": "not_permitted",
+          "answer": "Generally, no, to the extent permitted by applicable law, OpenAI assigns you all of its right, title, and interest, if any, in the output.",
+          "detail": "You separately retain your ownership rights in the input. The terms state that this applies to the extent permitted by applicable law, and that OpenAI assigns only its right, title, and interest, if any, in and to Output.",
+          "quote": "As between you and OpenAI, and to the extent permitted by applicable law, you (a) retain your ownership rights in Input and (b) own the Output. We hereby assign to you all our right, title, and interest, if any, in and to Output.",
+          "clause_ref": "Ownership of content",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "chatgpt_plus",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice lists a set of controls over your Personal Data and how it is used and retained.",
+          "detail": "The named controls are: choosing whether your Content is used to improve and train its models, deciding whether ChatGPT remembers details between chats, exporting your ChatGPT history and data, deleting or archiving chats or deleting your account, using Temporary Chat so a conversation does not appear in your history or get used to improve its models, choosing which cookies are used where applicable law allows, and unsubscribing from marketing communications. The notice states that you can always change these settings in your account.",
+          "quote": "You can always change these settings in your account. These include the following controls:\nYou can easily choose whether your Content can be used to improve and train our models.\nYou can decide whether we will remember details between chats to make Content more personalized and relevant.\nYou can export your ChatGPT history and data in your account's data controls.\nYou can delete or archive chats in ChatGPT, or delete your account entirely.\nIf you enable Temporary Chat in ChatGPT, those conversations with ChatGPT will not appear in your history or be used to improve OpenAI's models.\nDepending on applicable law, you may be able to choose which cookies are used when you use our Services. ... You can unsubscribe from marketing communications you receive from us by using the choices provided in those communications.",
+          "clause_ref": "5. Data controls",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        }
+      ]
+    },
+    "chatgpt_pro": {
+      "governing_document": [
+        {
+          "name": "Terms of Use",
+          "url": "https://openai.com/policies/terms-of-use/"
+        },
+        {
+          "name": "Privacy Policy",
+          "url": "https://openai.com/policies/privacy-policy/"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_pro",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the Terms permit using Content to develop and improve the Services, and offer an opt-out from use to train models.",
+          "detail": "The terms state that OpenAI may use Content to provide, maintain, develop, and improve its Services, comply with applicable law, enforce its terms and policies, and keep its Services safe. They state that if you do not want OpenAI to use your Content to train its models, you can opt out by following the instructions in the linked article, and that in some cases opting out may limit the ability of the Services to better address your specific use case.",
+          "quote": "Your content. You may provide input to the Services (\"Input\"), and receive output from the Services based on the Input (\"Output\"). Input and Output are collectively \"Content.\"\nOur use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. ... Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article. Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+          "clause_ref": "Your content; Our use of content; Opt out",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_pro",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, unless you opt out of using your Content to train its models.",
+          "detail": "The notice states that OpenAI may use Content you provide to improve its Services, for example to train the models that power ChatGPT. It links to instructions on how you can opt out of this use of your Content. It defines Content as Personal Data that you provide in the input to its Services, including your prompts and other content you upload.",
+          "quote": "User Content: We collect Personal Data that you provide in the input to our Services (\"Content\"), including your prompts and other content you upload, such as files, images, audio and video, and data from connected services, depending on the features you use.\nAs noted above, we may use Content you provide us to improve our Services, for example to train the models that power ChatGPT. Read our instructions on how you can opt out of our use of your Content to train our models.",
+          "clause_ref": "1. Personal Data we collect; 2. How we use Personal Data",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "chatgpt_pro",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the Terms permit using Content to develop and improve the Services, and offer an opt-out from use to train models.",
+          "detail": "The terms state that OpenAI may use Content to provide, maintain, develop, and improve its Services, comply with applicable law, enforce its terms and policies, and keep its Services safe. They state that if you do not want OpenAI to use your Content to train its models, you can opt out by following the instructions in the linked article, and that in some cases opting out may limit the ability of the Services to better address your specific use case. The terms define Input and Output together as Content.",
+          "quote": "Your content. You may provide input to the Services (\"Input\"), and receive output from the Services based on the Input (\"Output\"). Input and Output are collectively \"Content.\"\nOur use of content. We may use Content to provide, maintain, develop, and improve our Services, comply with applicable law, enforce our terms and policies, and keep our Services safe. ... Opt out. If you do not want us to use your Content to train our models, you can opt out by following the instructions in this article. Please note that in some cases this may limit the ability of our Services to better address your specific use case.",
+          "clause_ref": "Your content; Our use of content; Opt out",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "chatgpt_pro",
+          "category": "not_addressed",
+          "answer": "This document does not address this dimension.",
+          "detail": "",
+          "quote": "",
+          "clause_ref": "",
+          "source_url": "",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": ""
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "chatgpt_pro",
+          "category": "stated",
+          "answer": "Personal data is retained for only as long as needed to provide the services or for other legitimate business purposes; Temporary Chats are deleted automatically within 30 days unless retained for safety or legal reasons.",
+          "detail": "The notice states that Temporary Chats will be automatically deleted within 30 days, unless OpenAI has to retain them for safety or legal reasons. It states that how long Personal Data is retained depends on the type of data, how it is used, and in many cases your settings.",
+          "quote": "We'll retain your Personal Data for only as long as we need in order to provide our Services to you, or for other legitimate business purposes such as resolving disputes, safety and security reasons, or complying with our legal obligations. How long we retain Personal Data depends on the type of data, how we use it, and in many cases your settings:\nInformation we delete automatically: In some cases, Personal Data will be deleted automatically. For example, Temporary Chats will be automatically deleted within 30 days (unless we have to retain them for safety or legal reasons, as described further below).",
+          "clause_ref": "4. Retention",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "chatgpt_pro",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice permits deleted Personal Data to be removed from OpenAI's systems within 30 days, unless it needs to be retained longer or has already been de-identified.",
+          "detail": "The notice states that you can delete specific or all of your ChatGPT conversations, delete specific Memories, or delete your account. It states that data is removed from OpenAI's systems within 30 days unless it needs to be retained for longer as described below, or it has already been de-identified and disassociated from your account when you allow OpenAI to use your Content to improve its models.",
+          "quote": "Some of our Services allow you to delete Personal Data stored in your account. For example, you can delete specific, or all, of your ChatGPT conversations, delete specific Memories, or delete your account. Once you choose to delete Personal Data, we will remove it from our systems within 30 days unless we need to retain it for longer as described below, or it has already been de-identified and disassociated from your account when you allow us to use your Content to improve our models.\nInformation we retain for longer for legitimate security, safety, or legal reasons: In some cases, we need to retain Personal Data for longer even after you delete it, for example because we are legally required to, to address fraud and abuse, for security reasons, or for financial record-keeping purposes.",
+          "clause_ref": "4. Retention",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_pro",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, if you sign up with an organization-owned email address, the account may be moved to the organization's business account, whose administrator can then control it, including access to Content.",
+          "detail": "The terms state that OpenAI will provide notice so that you can help facilitate the transfer of your account, unless your organization has already provided notice that it may monitor and control your account. Once the account is transferred, the organization's administrator will be able to control your account, including being able to access Content and restrict or remove your access to the account.",
+          "quote": "Corporate domains. If you create an account using an email address owned by an organization (for example, your employer), that account may be added to the organization's business account with us, in which case we will provide notice to you so that you can help facilitate the transfer of your account (unless your organization has already provided notice to you that it may monitor and control your account). Once your account is transferred, the organization's administrator will be able to control your account, including being able to access Content (defined below) and restrict or remove your access to the account.",
+          "clause_ref": "Corporate domains",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_pro",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the notice lists seven categories of disclosure of Personal Data.",
+          "detail": "The seven categories are: Vendors, Service Providers, and Marketing Partners; Business Transfers (strategic transactions, reorganization, bankruptcy, receivership, or transition of service to another provider); Government Authorities or Other Third Parties (including industry peers, in compliance with the law, for six listed reasons: a legal obligation, to protect and defend its rights or property, a violation of its terms, policies or the law, fraud or other illegal activity, safety, security and integrity, and legal liability); Affiliates; Business Account Administrators; Parent or Guardian of a Teen; and Other Users and Third Parties You Interact or Share Information With. The notice states that information you share with third-party partners is governed by their own terms and privacy policies.",
+          "quote": "We disclose your Personal Data in the following circumstances:\nVendors, Service Providers, and Marketing Partners: To assist us in meeting business operations needs and to perform certain services and functions, we disclose Personal Data to vendors, service providers, and marketing partners, including providers of hosting services, customer service vendors, cloud services, content delivery services, support and safety services, email communication software, web analytics services, payment and transaction processors, search and shopping providers, and information technology providers.\nBusiness Transfers: If we are involved in strategic transactions, reorganization, bankruptcy, receivership, or transition of service to another provider (collectively, a \"Transaction\"), your Personal Data may be disclosed in the diligence process with counterparties and others assisting with the Transaction and transferred to a successor or affiliate as part of that Transaction along with other assets.\nGovernment Authorities or Other Third Parties: We may share your Personal Data, including information about your interaction with our Services, with government authorities, industry peers, or other third parties in compliance with the law (i) if required to do so to comply with a legal obligation, or in the good faith belief that such action is necessary to comply with a legal obligation, (ii) to protect and defend our rights or property, (iii) if we determine, in our sole discretion, that there is a violation of our terms, policies, or the law; (iv) to detect or prevent fraud or other illegal activity; (v) to protect the safety, security, and integrity of our products, employees, users, or the public, or (vi) to protect against legal liability.\nAffiliates: We disclose Personal Data to our affiliates, meaning an entity that controls, is controlled by, or is under common control with OpenAI. Our affiliates may use this Personal Data in a manner consistent with this policy.\nBusiness Account Administrators: When you join a ChatGPT Enterprise or business account, the administrators of that account may access and control your OpenAI account, including being able to access your Content.\nParent or Guardian of a Teen: Teen users and their parents or guardians can choose to link their accounts, allowing the parent or guardian to manage certain settings, and receive alerts if we detect a serious safety concern.\nOther Users and Third Parties You Interact or Share Information With: Certain Services allow you to interact or share information with other users or third parties. For example, you can share content like ChatGPT conversations, or share information with third-party search and shopping partners. Information you share with third-party partners is governed by their own terms and privacy policies, and you should make sure you understand those terms and policies before sharing information with them.",
+          "clause_ref": "3. Disclosure of Personal Data",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "chatgpt_pro",
+          "category": "not_permitted",
+          "answer": "Generally, no, to the extent permitted by applicable law, OpenAI assigns you all of its right, title, and interest, if any, in the output.",
+          "detail": "You separately retain your ownership rights in the input. The terms state that this applies to the extent permitted by applicable law, and that OpenAI assigns only its right, title, and interest, if any, in and to Output.",
+          "quote": "As between you and OpenAI, and to the extent permitted by applicable law, you (a) retain your ownership rights in Input and (b) own the Output. We hereby assign to you all our right, title, and interest, if any, in and to Output.",
+          "clause_ref": "Ownership of content",
+          "source_url": "https://openai.com/policies/terms-of-use/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "chatgpt_pro",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the notice lists a set of controls over your Personal Data and how it is used and retained.",
+          "detail": "The named controls are: choosing whether your Content is used to improve and train its models, deciding whether ChatGPT remembers details between chats, exporting your ChatGPT history and data, deleting or archiving chats or deleting your account, using Temporary Chat so a conversation does not appear in your history or get used to improve its models, choosing which cookies are used where applicable law allows, and unsubscribing from marketing communications. The notice states that you can always change these settings in your account.",
+          "quote": "You can always change these settings in your account. These include the following controls:\nYou can easily choose whether your Content can be used to improve and train our models.\nYou can decide whether we will remember details between chats to make Content more personalized and relevant.\nYou can export your ChatGPT history and data in your account's data controls.\nYou can delete or archive chats in ChatGPT, or delete your account entirely.\nIf you enable Temporary Chat in ChatGPT, those conversations with ChatGPT will not appear in your history or be used to improve OpenAI's models.\nDepending on applicable law, you may be able to choose which cookies are used when you use our Services. ... You can unsubscribe from marketing communications you receive from us by using the choices provided in those communications.",
+          "clause_ref": "5. Data controls",
+          "source_url": "https://openai.com/policies/privacy-policy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e"
+        }
+      ]
+    },
+    "chatgpt_business": {
+      "governing_document": [
+        {
+          "name": "OpenAI Services Agreement",
+          "url": "https://openai.com/policies/services-agreement/"
+        },
+        {
+          "name": "Enterprise Privacy",
+          "url": "https://openai.com/enterprise-privacy/"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_business",
+          "category": "not_permitted",
+          "answer": "Generally, no, the agreement says OpenAI will not use Customer Content to develop or improve the Services unless the Customer explicitly agrees.",
+          "detail": "The terms state that OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. They state that OpenAI will not use Customer Content to develop or improve the Services unless Customer explicitly agrees to such use.",
+          "quote": "OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. OpenAI will not use Customer Content to develop or improve the Services, unless Customer explicitly agrees to such use.",
+          "clause_ref": "4.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_business",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you have explicitly opted in to share your data.",
+          "detail": "The quoted passage covers business data, which the page defines as inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and its API Platform. It states that if you have explicitly opted in to share your data, for example through opt-in feedback mechanisms, OpenAI may use the shared data to train its models.",
+          "quote": "By default, we do not use your business data for training our models. If you have explicitly opted in to share your data with us (for example, through our opt-in feedback mechanisms) to improve our services, then we may use the shared data to train our models.\nOur commitments provide you with ownership and control over your business data (inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and our API Platform)",
+          "clause_ref": "Our commitments; General FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "chatgpt_business",
+          "category": "not_permitted",
+          "answer": "Generally, no, the agreement says OpenAI will not use Customer Content to develop or improve the Services unless the Customer explicitly agrees.",
+          "detail": "The terms state that OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. They state that OpenAI will not use Customer Content to develop or improve the Services unless Customer explicitly agrees to such use.",
+          "quote": "OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. OpenAI will not use Customer Content to develop or improve the Services, unless Customer explicitly agrees to such use.",
+          "clause_ref": "4.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "chatgpt_business",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you have explicitly opted in to share your data.",
+          "detail": "The quoted passage lists ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers, and the API Platform (after March 1, 2023). The page defines business data as inputs and outputs from these products. It states that if you have explicitly opted in to share your data to improve the services, the data may be used.",
+          "quote": "By default, data from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers, and the API Platform (after March 1, 2023) isn't used for training our models, unless you have explicitly opted in to share your data with us to improve the services.\nOur commitments provide you with ownership and control over your business data (inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and our API Platform)",
+          "clause_ref": "Our commitments; Model training FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_business",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the limited permission granted to OpenAI extends to subcontractors or sub-processors, but only to the rights reasonably necessary to deliver the Services.",
+          "detail": "The terms state that Customer grants OpenAI only the limited rights that are reasonably necessary for OpenAI to deliver the Services. They state that this limited permission also extends to subcontractors or sub-processors.",
+          "quote": "Customer grants OpenAI only the limited rights that are reasonably necessary for OpenAI to deliver the Services. This limited permission also extends to subcontractors or sub-processors.",
+          "clause_ref": "9.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "chatgpt_business",
+          "category": "not_permitted",
+          "answer": "Generally, no, to the extent permitted by applicable law, OpenAI assigns you all of its right, title, and interest, if any, in the output.",
+          "detail": "The terms state that, as between Customer and OpenAI, Customer retains all ownership rights in Input and owns all Output. This applies to the extent permitted by applicable law.",
+          "quote": "As between Customer and OpenAI, to the extent permitted by applicable law, Customer: (a) retains all ownership rights in Input; and (b) owns all Output. OpenAI hereby assigns to Customer all OpenAI's right, title, and interest, if any, in and to Output.",
+          "clause_ref": "4.1",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "chatgpt_business",
+          "category": "not_permitted",
+          "answer": "Generally, no, you retain all rights to inputs and own any output you rightfully receive, to the extent permitted by law, and OpenAI receives only the rights in input and output necessary to provide the services, comply with applicable law, and enforce its policies.",
+          "detail": "The page states that OpenAI only receives rights in input and output necessary to provide you with its services, comply with applicable law, and enforce its policies. It states that you own any output you rightfully receive from its services to the extent permitted by law.",
+          "quote": "As between you and OpenAI: you retain all rights to the inputs you provide to our services and you own any output you rightfully receive from our services to the extent permitted by law. We only receive rights in input and output necessary to provide you with our services, comply with applicable law, and enforce our policies.",
+          "clause_ref": "General FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "chatgpt_business",
+          "category": "permitted_default",
+          "answer": "Generally, yes, workspace admins can control how long data is retained and can view, access, export and delete end user conversations in the workspace.",
+          "detail": "The ChatGPT Business FAQ states that workspace admins can control how long your data is retained. It states that workspace admins have control over workspaces and can view, access, export, and delete end user conversations in the workspace.",
+          "quote": "Your workspace admins can control how long your data is retained.\nWorkspace admins have control over workspaces and can view, access, export, and delete end user conversations in the workspace.",
+          "clause_ref": "ChatGPT Business FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "chatgpt_business",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but access is limited to authorized employees (for engineering support, investigating potential platform abuse and legal compliance) and confidentiality-bound third-party contractors (solely to review for abuse and misuse).",
+          "detail": "The quoted passage limits OpenAI's access to conversations stored on its systems to two groups. The first is authorized employees that require access for engineering support, investigating potential platform abuse, and legal compliance. The second is specialized third-party contractors who are bound by confidentiality and security obligations, solely to review for abuse and misuse.",
+          "quote": "Our access to conversations stored on our systems is limited to (1) authorized employees that require access for engineering support, investigating potential platform abuse, and legal compliance and (2) specialized third-party contractors who are bound by confidentiality and security obligations, solely to review for abuse and misuse.",
+          "clause_ref": "ChatGPT Business FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "chatgpt_business",
+          "category": "stated",
+          "answer": "Workspace admins can control how long data is retained; deleted or unsaved conversations are removed within 30 days, unless longer retention is required by law or is reasonably necessary to protect the services or a third party from harm.",
+          "detail": "The quoted passage states that any deleted or unsaved conversations are removed from OpenAI's systems within 30 days. It states two exceptions: where longer retention is required by law, or is reasonably necessary to protect OpenAI's services or any third party from harm.",
+          "quote": "Your workspace admins can control how long your data is retained. Any deleted or unsaved conversations are removed from our systems within 30 days, unless longer retention is required by law, or is reasonably necessary to protect our services or any third party from harm.",
+          "clause_ref": "ChatGPT Business FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "chatgpt_business",
+          "category": "permitted_default",
+          "answer": "Generally, yes, deleted or unsaved conversations are removed from OpenAI's systems within 30 days, unless longer retention is required by law or is reasonably necessary to protect the services or a third party from harm.",
+          "detail": "The page states that workspace admins can view, access, export, and delete end user conversations in the workspace. Its separate data-retention answer for ChatGPT Business states that any deleted or unsaved conversations are removed from OpenAI's systems within 30 days, unless longer retention is required by law, or is reasonably necessary to protect its services or any third party from harm.",
+          "quote": "Workspace admins have control over workspaces and can view, access, export, and delete end user conversations in the workspace.\nAny deleted or unsaved conversations are removed from our systems within 30 days, unless longer retention is required by law, or is reasonably necessary to protect our services or any third party from harm.",
+          "clause_ref": "ChatGPT Business FAQ (Who can view conversations; data retention)",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        }
+      ]
+    },
+    "chatgpt_enterprise": {
+      "governing_document": [
+        {
+          "name": "OpenAI Services Agreement",
+          "url": "https://openai.com/policies/services-agreement/"
+        },
+        {
+          "name": "Enterprise Privacy",
+          "url": "https://openai.com/enterprise-privacy/"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, the agreement says OpenAI will not use Customer Content to develop or improve the Services unless the Customer explicitly agrees.",
+          "detail": "The terms state that OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. They state that OpenAI will not use Customer Content to develop or improve the Services unless Customer explicitly agrees to such use.",
+          "quote": "OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. OpenAI will not use Customer Content to develop or improve the Services, unless Customer explicitly agrees to such use.",
+          "clause_ref": "4.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "chatgpt_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you have explicitly opted in to share your data.",
+          "detail": "The quoted passage covers business data, which the page defines as inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and its API Platform. It states that if you have explicitly opted in to share your data, for example through opt-in feedback mechanisms, OpenAI may use the shared data to train its models.",
+          "quote": "By default, we do not use your business data for training our models. If you have explicitly opted in to share your data with us (for example, through our opt-in feedback mechanisms) to improve our services, then we may use the shared data to train our models.\nOur commitments provide you with ownership and control over your business data (inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and our API Platform)",
+          "clause_ref": "Our commitments; General FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "chatgpt_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, the agreement says OpenAI will not use Customer Content to develop or improve the Services unless the Customer explicitly agrees.",
+          "detail": "The terms state that OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. They state that OpenAI will not use Customer Content to develop or improve the Services unless Customer explicitly agrees to such use.",
+          "quote": "OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. OpenAI will not use Customer Content to develop or improve the Services, unless Customer explicitly agrees to such use.",
+          "clause_ref": "4.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "chatgpt_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you have explicitly opted in to share your data.",
+          "detail": "The quoted passage lists ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers, and the API Platform (after March 1, 2023). The page defines business data as inputs and outputs from these products. It states that if you have explicitly opted in to share your data to improve the services, the data may be used.",
+          "quote": "By default, data from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers, and the API Platform (after March 1, 2023) isn't used for training our models, unless you have explicitly opted in to share your data with us to improve the services.\nOur commitments provide you with ownership and control over your business data (inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and our API Platform)",
+          "clause_ref": "Our commitments; Model training FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "chatgpt_enterprise",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the limited permission granted to OpenAI extends to subcontractors or sub-processors, but only to the rights reasonably necessary to deliver the Services.",
+          "detail": "The terms state that Customer grants OpenAI only the limited rights that are reasonably necessary for OpenAI to deliver the Services. They state that this limited permission also extends to subcontractors or sub-processors.",
+          "quote": "Customer grants OpenAI only the limited rights that are reasonably necessary for OpenAI to deliver the Services. This limited permission also extends to subcontractors or sub-processors.",
+          "clause_ref": "9.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "chatgpt_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, to the extent permitted by applicable law, OpenAI assigns you all of its right, title, and interest, if any, in the output.",
+          "detail": "The terms state that, as between Customer and OpenAI, Customer retains all ownership rights in Input and owns all Output. This applies to the extent permitted by applicable law.",
+          "quote": "As between Customer and OpenAI, to the extent permitted by applicable law, Customer: (a) retains all ownership rights in Input; and (b) owns all Output. OpenAI hereby assigns to Customer all OpenAI's right, title, and interest, if any, in and to Output.",
+          "clause_ref": "4.1",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "chatgpt_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, you retain all rights to inputs and own any output you rightfully receive, to the extent permitted by law, and OpenAI receives only the rights in input and output necessary to provide the services, comply with applicable law, and enforce its policies.",
+          "detail": "The page states that OpenAI only receives rights in input and output necessary to provide you with its services, comply with applicable law, and enforce its policies. It states that you own any output you rightfully receive from its services to the extent permitted by law.",
+          "quote": "As between you and OpenAI: you retain all rights to the inputs you provide to our services and you own any output you rightfully receive from our services to the extent permitted by law. We only receive rights in input and output necessary to provide you with our services, comply with applicable law, and enforce our policies.",
+          "clause_ref": "General FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "chatgpt_enterprise",
+          "category": "permitted_default",
+          "answer": "Generally, yes, the page lists controls over data retention, connected sources, access and authentication.",
+          "detail": "The named items are: controlling how long your data is retained (stated for ChatGPT Enterprise, ChatGPT for Healthcare and ChatGPT Edu), controlling which internal sources are connected, deciding who has access within your organization, enterprise-level authentication through SAML SSO, fine-grained control over access and available features, and keeping custom models exclusively for your own use. The retention item names ChatGPT Enterprise, ChatGPT for Healthcare and ChatGPT Edu, and does not name ChatGPT Business or the API Platform.",
+          "quote": "You control how long your data is retained (ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu)\nYou control which internal sources are connected\nControl\nYou decide who has access within your organization\nEnterprise-level authentication through SAML SSO\nFine-grained control over access and available features\nCustom models are yours alone to use and are not shared with anyone else",
+          "clause_ref": "Our commitments (Ownership / Control)",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "chatgpt_enterprise",
+          "category": "not_permitted",
+          "answer": "Generally, no, except by authorized OpenAI employees for resolving incidents, recovering end user conversations with your explicit permission, or where required by applicable law.",
+          "detail": "The page states that workspace admins can access an audit log of conversations and GPTs through the Enterprise Compliance API. It states that, within your organization, end users can view their own conversations and that your organization has control over workspaces.",
+          "quote": "Within your organization, end users can view their own conversations. Your organization has control over workspaces, and workspace admins can access an audit log of conversations and GPTs through the Enterprise Compliance API. Authorized OpenAI employees will only ever access your conversations for the purposes of resolving incidents, recovering end user conversations with your explicit permission, or where required by applicable law.",
+          "clause_ref": "ChatGPT Enterprise, ChatGPT Edu, and ChatGPT for Healthcare FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "chatgpt_enterprise",
+          "category": "stated",
+          "answer": "Workspace admins control how long data is retained; deleted conversations are removed within 30 days, unless OpenAI is legally required to retain them.",
+          "detail": "The quoted passage states that any deleted conversations are removed from OpenAI's systems within 30 days, unless OpenAI is legally required to retain them. It states that retention enables features like conversation history, and that shorter retention periods may compromise product experience.",
+          "quote": "Your workspace admins control how long your data is retained. Any deleted conversations are removed from our systems within 30 days, unless we are legally required to retain them. Note that retention enables features like conversation history, and shorter retention periods may compromise product experience.",
+          "clause_ref": "ChatGPT Enterprise, ChatGPT Edu, and ChatGPT for Healthcare FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "chatgpt_enterprise",
+          "category": "permitted_default",
+          "answer": "Generally, yes, deleted conversations are removed from OpenAI's systems within 30 days, unless it is legally required to retain them.",
+          "detail": "The quoted passage states that the exception is where OpenAI is legally required to retain the conversations. It also states that workspace admins control how long data is retained.",
+          "quote": "Your workspace admins control how long your data is retained. Any deleted conversations are removed from our systems within 30 days, unless we are legally required to retain them. Note that retention enables features like conversation history, and shorter retention periods may compromise product experience.",
+          "clause_ref": "ChatGPT Enterprise, ChatGPT Edu, and ChatGPT for Healthcare FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        }
+      ]
+    },
+    "api": {
+      "governing_document": [
+        {
+          "name": "OpenAI Services Agreement",
+          "url": "https://openai.com/policies/services-agreement/"
+        },
+        {
+          "name": "Enterprise Privacy",
+          "url": "https://openai.com/enterprise-privacy/"
+        }
+      ],
+      "answers": [
+        {
+          "dimension": "training_inputs",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, the agreement says OpenAI will not use Customer Content to develop or improve the Services unless the Customer explicitly agrees.",
+          "detail": "The terms state that OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. They state that OpenAI will not use Customer Content to develop or improve the Services unless Customer explicitly agrees to such use.",
+          "quote": "OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. OpenAI will not use Customer Content to develop or improve the Services, unless Customer explicitly agrees to such use.",
+          "clause_ref": "4.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "training_inputs",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you have explicitly opted in to share your data.",
+          "detail": "The quoted passage covers business data, which the page defines as inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and its API Platform. It states that if you have explicitly opted in to share your data, for example through opt-in feedback mechanisms, OpenAI may use the shared data to train its models.",
+          "quote": "By default, we do not use your business data for training our models. If you have explicitly opted in to share your data with us (for example, through our opt-in feedback mechanisms) to improve our services, then we may use the shared data to train our models.\nOur commitments provide you with ownership and control over your business data (inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and our API Platform)",
+          "clause_ref": "Our commitments; General FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, the agreement says OpenAI will not use Customer Content to develop or improve the Services unless the Customer explicitly agrees.",
+          "detail": "The terms state that OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. They state that OpenAI will not use Customer Content to develop or improve the Services unless Customer explicitly agrees to such use.",
+          "quote": "OpenAI will only use Customer Content as necessary to provide Customer with the Services, comply with applicable law, enforce the OpenAI Policies, and prevent abuse. OpenAI will not use Customer Content to develop or improve the Services, unless Customer explicitly agrees to such use.",
+          "clause_ref": "4.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "training_outputs",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, unless you have explicitly opted in to share your data.",
+          "detail": "The quoted passage lists ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers, and the API Platform (after March 1, 2023). The page defines business data as inputs and outputs from these products. It states that if you have explicitly opted in to share your data to improve the services, the data may be used.",
+          "quote": "By default, data from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers, and the API Platform (after March 1, 2023) isn't used for training our models, unless you have explicitly opted in to share your data with us to improve the services.\nOur commitments provide you with ownership and control over your business data (inputs and outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT for Healthcare, ChatGPT Edu, ChatGPT for Teachers and our API Platform)",
+          "clause_ref": "Our commitments; Model training FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "third_party_sharing",
+          "tier": "api",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, the limited permission granted to OpenAI extends to subcontractors or sub-processors, but only to the rights reasonably necessary to deliver the Services.",
+          "detail": "The terms state that Customer grants OpenAI only the limited rights that are reasonably necessary for OpenAI to deliver the Services. They state that this limited permission also extends to subcontractors or sub-processors.",
+          "quote": "Customer grants OpenAI only the limited rights that are reasonably necessary for OpenAI to deliver the Services. This limited permission also extends to subcontractors or sub-processors.",
+          "clause_ref": "9.2",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, to the extent permitted by applicable law, OpenAI assigns you all of its right, title, and interest, if any, in the output.",
+          "detail": "The terms state that, as between Customer and OpenAI, Customer retains all ownership rights in Input and owns all Output. This applies to the extent permitted by applicable law.",
+          "quote": "As between Customer and OpenAI, to the extent permitted by applicable law, Customer: (a) retains all ownership rights in Input; and (b) owns all Output. OpenAI hereby assigns to Customer all OpenAI's right, title, and interest, if any, in and to Output.",
+          "clause_ref": "4.1",
+          "source_url": "https://openai.com/policies/services-agreement/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d"
+        },
+        {
+          "dimension": "output_ownership",
+          "tier": "api",
+          "category": "not_permitted",
+          "answer": "Generally, no, you retain all rights to inputs and own any output you rightfully receive, to the extent permitted by law, and OpenAI receives only the rights in input and output necessary to provide the services, comply with applicable law, and enforce its policies.",
+          "detail": "The page states that OpenAI only receives rights in input and output necessary to provide you with its services, comply with applicable law, and enforce its policies. It states that you own any output you rightfully receive from its services to the extent permitted by law.",
+          "quote": "As between you and OpenAI: you retain all rights to the inputs you provide to our services and you own any output you rightfully receive from our services to the extent permitted by law. We only receive rights in input and output necessary to provide you with our services, comply with applicable law, and enforce our policies.",
+          "clause_ref": "General FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "user_controls",
+          "tier": "api",
+          "category": "permitted_default",
+          "answer": "Generally, yes, you can request zero data retention for eligible endpoints if you have a qualifying use case.",
+          "detail": "The API Platform FAQ states that zero data retention (ZDR) can be requested for eligible endpoints if you have a qualifying use-case. It also states that fine-tuned models are for your use alone and never served to or shared with other customers or used to train other models.",
+          "quote": "You can also request zero data retention (ZDR) for eligible endpoints if you have a qualifying use-case.\nYour fine-tuned models are for your use alone and never served to or shared with other customers or used to train other models.",
+          "clause_ref": "API Platform FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "human_review",
+          "tier": "api",
+          "category": "permitted_conditional",
+          "answer": "Generally, yes, but access is limited to authorized employees (for engineering support, investigating potential platform abuse and legal compliance) and confidentiality-bound third-party contractors (solely to review for abuse and misuse).",
+          "detail": "The quoted passage limits OpenAI's access to API business data stored on its systems to two groups. The first is authorized employees that require access for engineering support, investigating potential platform abuse, and legal compliance. The second is specialized third-party contractors who are bound by confidentiality and security obligations, solely to review for abuse and misuse.",
+          "quote": "Our access to API business data stored on our systems is limited to (1) authorized employees that require access for engineering support, investigating potential platform abuse, and legal compliance and (2) specialized third-party contractors who are bound by confidentiality and security obligations, solely to review for abuse and misuse.",
+          "clause_ref": "API Platform FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "retention_period",
+          "tier": "api",
+          "category": "stated",
+          "answer": "API inputs and outputs may be retained for up to 30 days, except for certain endpoints and features, then are removed unless a legal requirement applies; fine-tuning data is retained until you delete the files.",
+          "detail": "The quoted passage states that OpenAI may securely retain API inputs and outputs for up to 30 days to provide the services and to identify abuse. It states that this excludes certain endpoints and features listed in its platform documentation. After 30 days, API inputs and outputs are removed from its systems, unless it is legally required to retain them. The same FAQ states that data submitted to fine-tune a model is retained until the customer deletes the files.",
+          "quote": "Except for certain endpoints and features listed in our platform documentation, OpenAI may securely retain API inputs and outputs for up to 30 days to provide the services and to identify abuse. After 30 days, API inputs and outputs are removed from our systems, unless we are legally required to retain them.\nData submitted to fine-tune a model is retained until the customer deletes the files.",
+          "clause_ref": "API Platform FAQ",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        },
+        {
+          "dimension": "deletion_effective",
+          "tier": "api",
+          "category": "permitted_default",
+          "answer": "Generally, yes, API inputs and outputs are removed from OpenAI's systems after 30 days, except for certain endpoints and features and unless it is legally required to retain them.",
+          "detail": "The quoted passage states that you can also request zero data retention (ZDR) for eligible endpoints if you have a qualifying use-case. The FAQ's answer on fine-tuning states that data submitted to fine-tune a model is retained until the customer deletes the files.",
+          "quote": "Except for certain endpoints and features listed in our platform documentation, OpenAI may securely retain API inputs and outputs for up to 30 days to provide the services and to identify abuse.\nAfter 30 days, API inputs and outputs are removed from our systems, unless we are legally required to retain them. You can also request zero data retention (ZDR) for eligible endpoints if you have a qualifying use-case.\nData submitted to fine-tune a model is retained until the customer deletes the files.",
+          "clause_ref": "API Platform FAQ (data retention and monitoring; fine-tuning)",
+          "source_url": "https://openai.com/enterprise-privacy/",
+          "anchor": "",
+          "retrieved_at": "2026-11-30",
+          "verification_failed": false,
+          "checked_version_sha": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+        }
+      ]
+    }
+  },
+  "hashes": {
+    "https://openai.com/policies/terms-of-use/": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71",
+    "https://openai.com/policies/privacy-policy/": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e",
+    "https://openai.com/policies/services-agreement/": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d",
+    "https://openai.com/enterprise-privacy/": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16"
+  },
+  "snapshots": {
+    "https://openai.com/policies/terms-of-use/": {
+      "url": "https://openai.com/policies/terms-of-use/",
+      "hash": "77f8c08b789a11d1050dcf0f1e76bed8e599f0edcdca5c17cae9fda7ad5d6d71",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://openai.com/policies/terms-of-use/",
+      "scope": "full",
+      "version_marker": "Published: 1 January 2026"
+    },
+    "https://openai.com/policies/privacy-policy/": {
+      "url": "https://openai.com/policies/privacy-policy/",
+      "hash": "94cd7042b5d6e898254326cb86ad1ecaf00eaa25e21652f2690cf5de6aa7d31e",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://openai.com/policies/privacy-policy/",
+      "scope": "full",
+      "version_marker": "Updated: 10 September 2026"
+    },
+    "https://openai.com/policies/services-agreement/": {
+      "url": "https://openai.com/policies/services-agreement/",
+      "hash": "36b6a3ef0657b5ff2969c7e8b3351d1002786a934b5fb0491f4b980ee4d5696d",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://openai.com/policies/services-agreement/",
+      "scope": "full",
+      "version_marker": "Updated: 1 December 2025"
+    },
+    "https://openai.com/enterprise-privacy/": {
+      "url": "https://openai.com/enterprise-privacy/",
+      "hash": "d42a2cd590e0a730899f2deebafc8efb6c51ce59956d419e1a8eee823bdede16",
+      "retrieved_at": "2026-11-30",
+      "snapshot_path": "https://openai.com/enterprise-privacy/",
+      "scope": "full",
+      "version_marker": "Updated: January 8, 2026"
+    }
+  },
+  "retrieved_at": "2026-11-30",
+  "verification_summary": {
+    "total": 63,
+    "failed": 0,
+    "failed_dimensions": []
+  }
+}
